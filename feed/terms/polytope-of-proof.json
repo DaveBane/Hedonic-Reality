@@ -1,0 +1,6 @@
+{
+  "id": "polytope-of-proof",
+  "name": "Polytope of Proof",
+  "definition": "The conjectured geometric realization of Proofspace in which each realizable proof corresponds to a distinct nonempty face and the proof order corresponds to face inclusion.",
+  "route": "/wiki/polytope-of-proof"
+}

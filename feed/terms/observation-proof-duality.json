@@ -1,0 +1,6 @@
+{
+  "id": "observation-proof-duality",
+  "name": "Observation–Proof Duality",
+  "definition": "The conjecture that every observation is a constructive proof of its own existence, every realizable proof corresponds to an observation, and the correspondence preserves the order relations of Obserspace and Proofspace in both directions.",
+  "route": "/wiki/observation-proof-duality"
+}

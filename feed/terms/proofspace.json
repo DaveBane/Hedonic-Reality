@@ -1,0 +1,6 @@
+{
+  "id": "proofspace",
+  "name": "Proofspace",
+  "definition": "The partially ordered space of all realizable proofs, ordered by their composition and dependency relations.",
+  "route": "/wiki/proofspace"
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-16",
+  "terms": [
+    {
+      "id": "observation-proof-duality",
+      "name": "Observation–Proof Duality",
+      "definition": "The conjecture that every observation is a constructive proof of its own existence, every realizable proof corresponds to an observation, and the correspondence preserves the order relations of Obserspace and Proofspace in both directions.",
+      "status": "Conjecture"
+    },
+    {
+      "id": "proofspace",
+      "name": "Proofspace",
+      "definition": "The partially ordered space of all realizable proofs, ordered by their composition and dependency relations.",
+      "status": "Definition"
+    },
+    {
+      "id": "maxproof",
+      "name": "Maxproof",
+      "definition": "A realizable proof of maximum Assembly Index. Whether such a proof exists, whether it is unique and whether it corresponds to the Maxobserverse are open questions.",
+      "status": "Definition"
+    },
+    {
+      "id": "polytope-of-proof",
+      "name": "Polytope of Proof",
+      "definition": "The conjectured geometric realization of Proofspace in which each realizable proof corresponds to a distinct nonempty face and the proof order corresponds to face inclusion.",
+      "status": "Conjecture"
+    }
+  ],
+  "research": {
+    "title": "Observation–Proof Duality and the Geometry of Proof",
+    "paragraphs": [
+      "Does each observation provide a constructive witness to its own existence? Observation–Proof Duality proposes a one-to-one correspondence between observations and realizable proofs. Test whether one observerse is contained in another exactly when the corresponding proofs stand in the dependency order.",
+      "Proofspace Polytopality asks a separate question. Can the proof order be realized as the face lattice of a convex polytope, with the empty face added as a formal bottom element? If both conjectures hold, the Polytope of Proof and the Polytope of Reality have the same face structure.",
+      "Start with the pentagonal associahedron. Its five vertices, five edges and one interior give eleven nonempty faces. Use focused proofs for the corresponding Tamari intervals to test whether proof dependencies recover face inclusion and whether any proofs fall outside the correspondence.",
+      "Then compare Assembly Index with boundary circuit complexity and conscious bulk volume. A proof with maximum Assembly Index need not contain every other proof. Test separately whether a Maxproof corresponds to the Maxobserverse."
+    ]
+  }
+}

@@ -1,6 +1,46 @@
 [
   {
     "category": "Terms",
+    "title": "Observation–Proof Duality",
+    "summary": "The conjecture that every observation is a constructive proof of its own existence, every realizable proof corresponds to an observation, and the correspondence preserves the order relations of Obserspace and Proofspace in both directions.",
+    "route": "/wiki/observation-proof-duality",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observation-proof-duality.json",
+    "sha256": "fd4defcc1a1d82889cf4392cb4c70c1461da4ff891cbeaf9a99bd083b597f99d"
+  },
+  {
+    "category": "Terms",
+    "title": "Proofspace",
+    "summary": "The partially ordered space of all realizable proofs, ordered by their composition and dependency relations.",
+    "route": "/wiki/proofspace",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observation-proof-duality.json",
+    "sha256": "fd4defcc1a1d82889cf4392cb4c70c1461da4ff891cbeaf9a99bd083b597f99d"
+  },
+  {
+    "category": "Terms",
+    "title": "Maxproof",
+    "summary": "A realizable proof of maximum Assembly Index. Whether such a proof exists, whether it is unique and whether it corresponds to the Maxobserverse are open questions.",
+    "route": "/wiki/maxproof",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observation-proof-duality.json",
+    "sha256": "fd4defcc1a1d82889cf4392cb4c70c1461da4ff891cbeaf9a99bd083b597f99d"
+  },
+  {
+    "category": "Terms",
+    "title": "Polytope of Proof",
+    "summary": "The conjectured geometric realization of Proofspace in which each realizable proof corresponds to a distinct nonempty face and the proof order corresponds to face inclusion.",
+    "route": "/wiki/polytope-of-proof",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observation-proof-duality.json",
+    "sha256": "fd4defcc1a1d82889cf4392cb4c70c1461da4ff891cbeaf9a99bd083b597f99d"
+  },
+  {
+    "category": "Terms",
     "title": "Cosmological Tron Model",
     "summary": "A unified three-dimensional simulation of cosmic evolution, encompassing the formation of the cosmic web, galaxies, clusters and superclusters, the evolution of complexity, the emergence of technological singularities, and the expansion and internal evolution of Trons. The model incorporates the Hedonic Field, Complexity Field and Agent Field.",
     "route": "/wiki/cosmological-tron-model",
