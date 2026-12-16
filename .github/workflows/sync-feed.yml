@@ -1,12 +1,11 @@
 name: Sync public research feed
 on:
-  schedule:
-    - cron: '17 * * * *'
   workflow_dispatch:
   push:
     paths:
       - '.github/workflows/sync-feed.yml'
       - 'scripts/sync_feed.py'
+      - 'feed/publish-trigger.json'
 permissions:
   contents: write
 concurrency:
