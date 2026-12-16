@@ -1,0 +1,46 @@
+{
+  "terms": [
+    {
+      "id": "observerse-hyperbolicity",
+      "name": "Observerse Hyperbolicity",
+      "definition": "The hypothesized property of an observerse whose intrinsic bulk geometry is hyperbolic, either exactly or approximately in an appropriate geometric limit.",
+      "description": "Can Boundism and the combinatorial structure of an observerse together force Observerse Hyperbolicity? A bounded region can have many different geometries. The challenge is to derive distances from observerse relations and show why they yield negative curvature.\n\nOne test is to count how many bulk elements lie within a given intrinsic distance of the observer. In hyperbolic space, ball volume grows exponentially at large radii. A finite observerse could exhibit this growth over a range of scales. Growth alone would leave the curvature undetermined.\n\nCosmic MERA offers a possible source of radial depth through successive layers of coarse-graining. Whether those layers also allow the boundary to encode the bulk is a separate question about holography.",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "hyperbolic-big-bang-hypothesis",
+      "name": "Hyperbolic Big Bang Hypothesis",
+      "definition": "The hypothesis that the Big Bang arises from a boundary blow-up associated with Observerse Hyperbolicity.",
+      "description": "In this proposal, approaching the boundary of an observerse corresponds to looking further into its cosmic past. The central question is whether the geometry predicts the hot, dense early universe and its subsequent expansion.\n\nThe Poincaré ball illustrates how a metric factor can diverge while curvature remains constant. Connecting that divergence to cosmic history requires a physical relation between radial depth, time and observable quantities. In an ultrafinite model, the continuum divergence could approximate a large but finite boundary effect.",
+      "status": "Hypothesis"
+    }
+  ],
+  "formulations": {
+    "observerse-hyperbolicity": {
+      "label": "Poincaré ball with curvature radius L",
+      "equations": [
+        "D(r)=2L\\operatorname{artanh}(r)",
+        "ds^2=\\Omega(r)^2\\,d\\mathbf{x}^2,\\quad r=\\|\\mathbf{x}\\|<1",
+        "\\Omega(r)=\\frac{2L}{1-r^2},\\quad \\lim_{r\\to1^-}\\Omega(r)=+\\infty",
+        "K=-1/L^2,\\quad \\Omega(1-\\varepsilon)=\\frac{2L}{2\\varepsilon-\\varepsilon^2}"
+      ],
+      "note": "The conformal factor Ω and intrinsic distance D diverge as r approaches one. Sectional curvature K stays constant. At a last layer r = 1 − ε with 0 < ε < 1, both Ω and D remain finite. The Hyperbolic Big Bang Hypothesis requires a further explanation of how this geometry translates into observable temperature, density and expansion."
+    },
+    "hyperbolic-big-bang-hypothesis": {
+      "label": "A test along the past light cone",
+      "equations": [
+        "D(r)=2L\\operatorname{artanh}(r)",
+        "\\chi(t)=\\int_t^{t_0}\\frac{c\\,dt'}{a(t')}",
+        "a(t)=\\sqrt{t/t_0}\\ \\Longrightarrow\\ \\chi(0)=2ct_0"
+      ],
+      "note": "D is hyperbolic radial distance for curvature radius L. The comoving distance χ to light emitted at cosmic time t uses a scale factor normalized to one today at t₀. In this radiation-only example, identifying D with χ puts the earliest light at r = tanh(ct₀/L) < 1. A model placing the Big Bang at r = 1 must explain why the two distances differ or change the expansion history.",
+      "references": [
+        {
+          "title": "Cosmology lecture notes · Particle horizons",
+          "href": "https://munchmeyer.physics.wisc.edu/wp-content/uploads/2024/06/Cosmology_Lecture_Notes.pdf#page=35"
+        }
+      ]
+    }
+  },
+  "researchDirection": "/research/directions#big-bang-from-observerse-geometry"
+}

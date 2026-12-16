@@ -1,0 +1,352 @@
+[
+  {
+    "category": "Terms",
+    "title": "Historical Layering",
+    "summary": "The accumulation of successive discrete layers of history within an observerse.",
+    "route": "/wiki/historical-layering",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observerse-expansion.json",
+    "sha256": "2650615ef965b37fd3c13f8ac47e7a8cd795c73acbac4fd3c1670a9e4e4c413c"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Deepening",
+    "summary": "The increase in combinatorial bulk depth of an observerse through Historical Layering.",
+    "route": "/wiki/observerse-deepening",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observerse-expansion.json",
+    "sha256": "2650615ef965b37fd3c13f8ac47e7a8cd795c73acbac4fd3c1670a9e4e4c413c"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Volume",
+    "summary": "The geometric bulk volume of an observerse.",
+    "route": "/wiki/observerse-volume",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observerse-expansion.json",
+    "sha256": "2650615ef965b37fd3c13f8ac47e7a8cd795c73acbac4fd3c1670a9e4e4c413c"
+  },
+  {
+    "category": "Terms",
+    "title": "Conscious Volume",
+    "summary": "A measure of the amount of consciousness in an observerse, conjectured to correspond to quantum circuit complexity.",
+    "route": "/wiki/conscious-volume",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observerse-expansion.json",
+    "sha256": "2650615ef965b37fd3c13f8ac47e7a8cd795c73acbac4fd3c1670a9e4e4c413c"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Expansion Hypothesis",
+    "summary": "The hypothesis that spacetime expansion arises from Observerse Deepening as history accumulates.",
+    "route": "/wiki/observerse-expansion-hypothesis",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/observerse-expansion.json",
+    "sha256": "2650615ef965b37fd3c13f8ac47e7a8cd795c73acbac4fd3c1670a9e4e4c413c"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Hyperbolicity",
+    "summary": "Observerse Hyperbolicity now covers bulk curvature and volume growth. Boundary blow-up has its own section within the entry, linked to the Hyperbolic Big Bang Hypothesis.",
+    "route": "/wiki/observerse-hyperbolicity",
+    "action": "Renamed",
+    "date": "2026-12-16",
+    "asset": "/observerse-hyperbolicity.json",
+    "sha256": "5011aab36c32d76a262ef636f13bc52c77e80e1a4df3ec96eb2286d6a0dc69fc"
+  },
+  {
+    "category": "Terms",
+    "title": "Hyperbolic Big Bang Hypothesis",
+    "summary": "Two new definitions and a research direction ask whether hyperbolic boundary geometry can explain cosmic expansion. The downloadable record includes both definitions and their equations.",
+    "route": "/wiki/hyperbolic-big-bang-hypothesis",
+    "action": "Added",
+    "date": "2026-12-16",
+    "asset": "/hyperbolic-big-bang.json",
+    "sha256": "ed1c3db346a2a621bbf7a0b43497763662f2a89560b1384be9fc202ab5bd76fd"
+  },
+  {
+    "category": "Models",
+    "title": "Obserspace",
+    "summary": "Play an illustrative chain through 26 observerses and rotate each projected boundary and bulk. The checksum covers the original illustration.",
+    "route": "/obserspace",
+    "action": "Added",
+    "date": "2026-12-15",
+    "asset": "/obserspace.webp",
+    "sha256": "aa5b5a6819614d447b5cc394d123fd40d689e9e6413815989c6adfc192d43c4b"
+  },
+  {
+    "category": "Terms",
+    "title": "Encyclopedia term graph",
+    "summary": "Explore the links between concepts, or select one term to see its definition and immediate neighbors.",
+    "route": "/wiki/graph",
+    "action": "Added",
+    "date": "2026-12-15",
+    "revision": "b78f5f681e68fd83003f76695dac540a88fec5ed",
+    "recorded": "2026-12-15T05:05:38-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Computational and hedonic terminology",
+    "summary": "Six entries now live within their parent definitions. The HAEC entry explains when efficiency classes can be ordered.",
+    "route": "/wiki/hedonic-algorithmic-efficiency-class",
+    "action": "Merged",
+    "date": "2026-12-14",
+    "revision": "af64c3e97df416aeca026f2f87d054de918ad3c6",
+    "recorded": "2026-12-14T18:29:14-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Computationalism",
+    "summary": "Compare nine computational properties with their proposed hedonic counterparts and examine both directions of the universality conjecture.",
+    "route": "/wiki/hedonic-computationalism",
+    "action": "Added",
+    "date": "2026-12-14",
+    "revision": "9d1fb4ce50b54e8e95f74d87511c538223acffc9",
+    "recorded": "2026-12-14T18:16:33-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Computability–Efficiency Ascent Hypothesis",
+    "summary": "Could progress in computational generality give way to progress in efficiency? The entry sets out the proposed sequence and its hedonic implications.",
+    "route": "/wiki/computability-efficiency-ascent-hypothesis",
+    "action": "Added",
+    "date": "2026-12-14",
+    "revision": "9d1fb4ce50b54e8e95f74d87511c538223acffc9",
+    "recorded": "2026-12-14T18:16:33-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Computational Taxonomics",
+    "summary": "Finient, Stackient, Lineant and Sapient now have individual entries linked from the classification.",
+    "route": "/wiki/computational-taxonomics",
+    "action": "Updated",
+    "date": "2026-12-14",
+    "revision": "9d1fb4ce50b54e8e95f74d87511c538223acffc9",
+    "recorded": "2026-12-14T18:16:33-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Simplicial Observerses",
+    "summary": "Explore the hypothesis that observerse boundaries are simplicial and the problem of constructing a corresponding bulk.",
+    "route": "/wiki/simplicial-observerse",
+    "action": "Added",
+    "date": "2026-12-14",
+    "revision": "40a0a6721d120c85c2db6e4b178bdf8b9b307855",
+    "recorded": "2026-12-14T02:11:00-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Boundism",
+    "summary": "Observer Boundedness becomes Boundism. The original link still leads to the definition.",
+    "route": "/wiki/boundism",
+    "action": "Renamed",
+    "date": "2026-12-14",
+    "revision": "d7dede696fdb46dfc27e53198b42a6510976c7a7",
+    "recorded": "2026-12-14T01:47:01-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Axiom of Reality",
+    "summary": "The axiom brings together dependence, discernibility, observation and boundedness.",
+    "route": "/wiki/axiom-of-reality",
+    "action": "Added",
+    "date": "2026-12-14",
+    "revision": "51d37ccd5cc48e3911c889c2bd080f59c33f0093",
+    "recorded": "2026-12-14T01:30:43-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Wavefunction",
+    "summary": "Can the geometry associated with an observerse determine its cosmological wavefunction?",
+    "route": "/wiki/observerse-wavefunction",
+    "action": "Added",
+    "date": "2026-12-11",
+    "revision": "4d5791b52a0b5b69d4af99efdefc3dbf97e3d7ce",
+    "recorded": "2026-12-11T23:04:35-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Polytopal Reality",
+    "summary": "Explore the proposed relationship between the faces of a polytope and observerses.",
+    "route": "/wiki/polytopal-reality-conjecture",
+    "action": "Added",
+    "date": "2026-12-11",
+    "revision": "34c1dc4e37f2a2eef8930badc92c94c4079a491e",
+    "recorded": "2026-12-11T17:33:53-08:00"
+  },
+  {
+    "category": "Models",
+    "title": "Replicator Saturation Model",
+    "summary": "Machines consume local matter to reproduce. Follow the expanding region of fully converted matter and optionally collect the machines at the center.",
+    "route": "/models/replicator-saturation-model",
+    "action": "Updated",
+    "date": "2026-12-11",
+    "revision": "010cf4d046ad8fe3022f9128dcef4469cfabe47e",
+    "recorded": "2026-12-11T02:54:55-08:00"
+  },
+  {
+    "category": "Models",
+    "title": "Replicator Saturation Model",
+    "summary": "The first interactive version compares exponential replication with the growth of accessible volume.",
+    "route": "/models/replicator-saturation-model",
+    "action": "Added",
+    "date": "2026-12-11",
+    "revision": "18ffb8eaca311ddbb63bdb8511c48a08e9128dfd",
+    "recorded": "2026-12-11T01:09:04-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Tronverse Senescence",
+    "summary": "The entries on senescence and saturation distinguish stages in the evolution of a Tronverse.",
+    "route": "/wiki/tronverse-senescence",
+    "action": "Added",
+    "date": "2026-12-10",
+    "revision": "ae08dbbb73300fb43ed4ef807123d0f5a93daa67",
+    "recorded": "2026-12-10T17:29:55-08:00"
+  },
+  {
+    "category": "Models",
+    "title": "Assimilation Graph",
+    "summary": "Compare launches from stars with division in flight, and explore how seeder mass affects travel.",
+    "route": "/models/assimilation-graph",
+    "action": "Updated",
+    "date": "2026-12-09",
+    "revision": "20367173ae7de095144f94a04a345b3a2d1add0d",
+    "recorded": "2026-12-09T22:48:28-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Algorithmic Universality Conjecture",
+    "summary": "The conjecture assigns one universal hedonic algorithm to each evolutionary level.",
+    "route": "/wiki/hedonic-algorithmic-universality-conjecture",
+    "action": "Added",
+    "date": "2026-12-09",
+    "revision": "aa23fb383cf1847512993903c9dbd93596f988eb",
+    "recorded": "2026-12-09T21:54:57-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Anthropics",
+    "summary": "Explore how hedonic observer selection could affect what observers expect to experience.",
+    "route": "/wiki/hedonic-anthropics",
+    "action": "Added",
+    "date": "2026-12-05",
+    "revision": "49eb1c9be95b269aa4f50c4259ce935637b75023",
+    "recorded": "2026-12-05T13:19:32-08:00"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Unification Hypothesis",
+    "summary": "Could different descriptions of quantum gravity arise from the same underlying observerse structure?",
+    "route": "/wiki/observerse-unification-hypothesis",
+    "action": "Added",
+    "date": "2026-12-05",
+    "revision": "8d556b7fa31bcdc1c04e7d7f0f6cd0468ee97b01",
+    "recorded": "2026-12-05T10:12:52-08:00"
+  },
+  {
+    "category": "Models",
+    "title": "Local Computron Condensation",
+    "summary": "Explore how paths merge as matter moves toward a central computron.",
+    "route": "/models/local-computron-condensation",
+    "action": "Added",
+    "date": "2026-11-30",
+    "revision": "a5bc6ade92c7cdba9b710703c020e07214a316f9",
+    "recorded": "2026-11-30T15:56:46-08:00"
+  },
+  {
+    "category": "Models",
+    "title": "Computron Network Model",
+    "summary": "Toggle echoes to compare direct transmission with repeated signal exchanges between computrons.",
+    "route": "/models/computron-network-model",
+    "action": "Updated",
+    "date": "2026-11-29",
+    "revision": "4e8f4eb733fb1ec18f09edef45947216a1d3c17e",
+    "recorded": "2026-11-29T18:20:17-08:00"
+  },
+  {
+    "category": "Models",
+    "title": "Computron Network Model",
+    "summary": "Follow the expansion front and inspect which computrons can communicate as their horizons change.",
+    "route": "/models/computron-network-model",
+    "action": "Added",
+    "date": "2026-11-29",
+    "revision": "41f0ef6cf394f01326b58439b848c39266463d2e",
+    "recorded": "2026-11-29T17:13:44-08:00"
+  },
+  {
+    "category": "Models",
+    "title": "Tron Multiverse",
+    "summary": "Explore how varying physical conditions could affect the distribution of Trons.",
+    "route": "/models/tron-multiverse",
+    "action": "Added",
+    "date": "2026-11-19",
+    "revision": "cdb10d297d8fcf788dbc5d2bf77fa5a42ffb3b9d",
+    "recorded": "2026-11-19T11:11:22-08:00"
+  },
+  {
+    "category": "Papers",
+    "title": "Tron Theory: Hedonic Architecture of Minds — Part III",
+    "summary": "Conditional models of optimal physical mind size, discrete mind-partition transitions, and computron integration.",
+    "route": "/research/hedonic-architecture-iii",
+    "action": "Research note",
+    "date": "2026-10-08",
+    "asset": "/publications/hedonic-architecture-iii.md",
+    "sha256": "55586f5588cdc9cee161a18a43e1acfc11315fe93e90ca60c39ed1170cb126ce"
+  },
+  {
+    "category": "Papers",
+    "title": "Tron Theory: Hedonic Integration, Computron Spacing, and the Architecture of Minds",
+    "summary": "An initial resource-and-causality-constrained model of mind partitioning, with a saturating integration law and quantum entropy-base-polytope toy calculations.",
+    "route": "/research/hedonic-architecture-i",
+    "action": "Research note",
+    "date": "2026-10-08",
+    "asset": "/publications/hedonic-architecture-i.md",
+    "sha256": "cba2decd77ad08dadeaae557f24880940d0f5a91703cb206fd117ee7a04faf19"
+  },
+  {
+    "category": "Papers",
+    "title": "Hedonic Reality: Axioms, Canonical Observerse Geometry, and Intrinsic History Dynamics",
+    "summary": "A finite axiom package connecting canonical observerse geometry with allowed transitions and compositional exponential hedodynamic weights.",
+    "route": "/research/axioms-canonical-dynamics",
+    "action": "Research note",
+    "date": "2026-09-05",
+    "asset": "/publications/axioms-canonical-dynamics.md",
+    "sha256": "ffbfb601162006086fac71e2ace8e8b09968c2c0d4d2a8108def5bd7122befbf"
+  },
+  {
+    "category": "Papers",
+    "title": "Hedonic Reality",
+    "summary": "A working synthesis of Hedonic Reality, arranged as a connected architecture from observerse primacy and value geometry to cosmic optimization, conjectures, and research requirements.",
+    "route": "/research/hedonic-reality-monograph",
+    "action": "Monograph",
+    "date": "2026-09",
+    "asset": "/publications/hedonic-reality-monograph.pdf",
+    "sha256": "e250a87d85b5e3dd8ce9d84bd75f64204f398007a79a8d4a622cd87d2ff8ad36"
+  },
+  {
+    "category": "Papers",
+    "title": "Hedodynamics: Quantum Hedonic Action and Stochastic Value Selection",
+    "summary": "Introduces hedonic action and exponential reweighting of a decoherent quantum-history family.",
+    "route": "/research/quantum-hedodynamics",
+    "action": "Paper",
+    "date": "2026-08-30",
+    "asset": "/publications/quantum-hedodynamics.pdf",
+    "sha256": "bee69aa7aa60a43cc63b8c0f02eb3c464c5b37fc7f944d700a45107976f12658"
+  },
+  {
+    "category": "Papers",
+    "title": "Permutohedonism from the Axiom of Hedonic Reality",
+    "summary": "A conditional finite mathematical representation of intrinsically valenced observations using generalized permutohedral boundaries, reversal-complete conscious bulk, canonical amplitude, and stratified valence measure.",
+    "route": "/research/canonical-permutohedonism",
+    "action": "Paper",
+    "date": "2026-08-10",
+    "asset": "/publications/canonical-permutohedonism.md",
+    "sha256": "ddcc89646b27f2778e267f05a1593e93e77154e67371c8e088d5034804841e3d"
+  }
+]

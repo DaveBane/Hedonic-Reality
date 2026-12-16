@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-16",
+  "entries": [
+    {
+      "id": "historical-layering",
+      "name": "Historical Layering",
+      "definition": "The accumulation of successive discrete layers of history within an observerse.",
+      "description": "In the proposed model, each tick of time records a new increment of history in the combinatorial observerse. A layer need not be an external shell; it may be produced by a restructuring of the bulk.",
+      "status": "Proposed mechanism"
+    },
+    {
+      "id": "observerse-deepening",
+      "name": "Observerse Deepening",
+      "definition": "The increase in combinatorial bulk depth of an observerse through Historical Layering.",
+      "description": "As history accumulates, the observerse may restructure to accommodate additional depth. The proposed mechanism increases geometric bulk volume without assuming that the observerse grows into a preexisting external space.",
+      "status": "Proposed mechanism"
+    },
+    {
+      "id": "observerse-volume",
+      "name": "Observerse Volume",
+      "definition": "The geometric bulk volume of an observerse.",
+      "description": "The Observerse Expansion Hypothesis proposes that this volume grows as history accumulates. Observerse Volume is distinct from Conscious Volume; geometric growth need not imply increasing quantum computational complexity.",
+      "status": "Research terminology"
+    },
+    {
+      "id": "conscious-volume",
+      "name": "Conscious Volume",
+      "definition": "A measure of the amount of consciousness in an observerse, conjectured to correspond to quantum circuit complexity.",
+      "description": "Conscious Volume refers to the complexity-related conscious bulk in Consciousness–Volume Duality rather than the total geometric Observerse Volume. One conjectural evolutionary profile is hill-shaped: complexity rises, peaks and later declines, even while geometric volume continues to grow. The complexity measure and its relationship to consciousness remain to be established.",
+      "status": "Conjectural measure"
+    },
+    {
+      "id": "observerse-expansion-hypothesis",
+      "name": "Observerse Expansion Hypothesis",
+      "definition": "The hypothesis that spacetime expansion arises from Observerse Deepening as history accumulates.",
+      "description": "Each discrete increment of time is proposed to add a layer of history and increase the depth of the combinatorial observerse, with growth expressed in its dual bulk geometry. The research task is to derive the resulting intrinsic spatial metric and cosmological scale factor, distinguish metric expansion from observational horizon growth, and compare the predictions with cosmological observations. Observerse Hyperbolicity and Cosmic MERA may provide candidate geometric and hierarchical structures.",
+      "status": "Hypothesis"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "terms": [
+    {
+      "id": "hyperbolic-big-bang-hypothesis",
+      "name": "Hyperbolic Big Bang Hypothesis",
+      "definition": "The hypothesis that the Big Bang arises from a boundary blow-up in the hyperbolic geometry of bounded observerses.",
+      "description": "In this proposal, approaching the boundary of an observerse corresponds to looking further into its cosmic past. The central question is whether the geometry predicts the hot, dense early universe and its subsequent expansion.\n\nThe Poincaré ball illustrates how a metric factor can diverge while curvature remains constant. Connecting that divergence to cosmic history requires a physical relation between radial depth, time and observable quantities. In an ultrafinite model, the continuum divergence could approximate a large but finite boundary effect.",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "observerse-boundary-blow-up",
+      "name": "Observerse Boundary Blow-Up",
+      "definition": "The divergence of a specified geometric or physical quantity as the boundary of an observerse is approached in an effective continuous description.",
+      "description": "In a Poincaré ball of coordinate radius one, the conformal factor grows without bound as the radial coordinate approaches one. Intrinsic radial distance also diverges, while sectional curvature stays constant. The ball is bounded in coordinates and unbounded in intrinsic distance.\n\nA physical application must identify what an observer measures. If the underlying structure has a last radial layer, the continuous limit may describe growth up to a finite cutoff.",
+      "status": "Proposed terminology"
+    }
+  ],
+  "formulations": {
+    "hyperbolic-big-bang-hypothesis": {
+      "label": "A test along the past light cone",
+      "equations": [
+        "D(r)=2L\\operatorname{artanh}(r)",
+        "\\chi(t)=\\int_t^{t_0}\\frac{c\\,dt'}{a(t')}",
+        "a(t)=\\sqrt{t/t_0}\\ \\Longrightarrow\\ \\chi(0)=2ct_0"
+      ],
+      "note": "D is hyperbolic radial distance for curvature radius L. The comoving distance χ to light emitted at cosmic time t uses a scale factor normalized to one today at t₀. In this radiation-only example, identifying D with χ puts the earliest light at r = tanh(ct₀/L) < 1. A model placing the Big Bang at r = 1 must explain why the two distances differ or change the expansion history.",
+      "references": [
+        {
+          "title": "Cosmology lecture notes · Particle horizons",
+          "href": "https://munchmeyer.physics.wisc.edu/wp-content/uploads/2024/06/Cosmology_Lecture_Notes.pdf#page=35"
+        }
+      ]
+    },
+    "observerse-boundary-blow-up": {
+      "label": "Poincaré ball with curvature radius L",
+      "equations": [
+        "ds^2=\\Omega(r)^2\\,d\\mathbf{x}^2,\\quad r=\\|\\mathbf{x}\\|<1",
+        "\\Omega(r)=\\frac{2L}{1-r^2},\\quad \\lim_{r\\to1^-}\\Omega(r)=+\\infty",
+        "K=-1/L^2,\\quad \\Omega(1-\\varepsilon)=\\frac{2L}{2\\varepsilon-\\varepsilon^2}"
+      ],
+      "note": "The conformal factor Ω converts coordinate lengths into intrinsic lengths. K is sectional curvature. For an imposed cutoff at r = 1 − ε with 0 < ε < 1, the maximum factor remains finite. The example does not determine ε."
+    }
+  },
+  "researchDirection": "/research/directions#big-bang-from-observerse-geometry"
+}
