@@ -1,0 +1,6 @@
+{
+  "id": "affectable-universe",
+  "name": "Affectable Universe",
+  "definition": "The region a system can causally affect by sending an outward signal from a given origin and departure time, without requiring a reply.",
+  "route": "/wiki/affectable-universe"
+}

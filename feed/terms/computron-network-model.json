@@ -1,0 +1,6 @@
+{
+  "id": "computron-network-model",
+  "name": "Computron Network Model",
+  "definition": "A Tron Theory model of when computrons form on a hyperbolic lattice, which pairs can exchange information, and how repeated broadcasts propagate each computron’s state history.",
+  "route": "/wiki/computron-network-model"
+}

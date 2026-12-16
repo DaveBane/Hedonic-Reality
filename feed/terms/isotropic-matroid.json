@@ -1,0 +1,6 @@
+{
+  "id": "isotropic-matroid",
+  "name": "Isotropic Matroid",
+  "definition": "For a finite simple graph, the binary matroid with three labeled columns for each vertex, constructed from its adjacency matrix and the identity matrix.",
+  "route": "/wiki/isotropic-matroid"
+}

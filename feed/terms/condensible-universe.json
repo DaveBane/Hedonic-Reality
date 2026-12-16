@@ -1,0 +1,6 @@
+{
+  "id": "condensible-universe",
+  "name": "Condensible Universe",
+  "definition": "The region from which the origin can receive a reply to a fresh outbound signal, corresponding to one complete Causal Cycle.",
+  "route": "/wiki/condensible-universe"
+}

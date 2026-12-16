@@ -1,0 +1,6 @@
+{
+  "id": "normal-fan",
+  "name": "Normal Fan",
+  "definition": "The collection of cones of linear objectives that expose the faces of a polytope.",
+  "route": "/wiki/normal-fan"
+}

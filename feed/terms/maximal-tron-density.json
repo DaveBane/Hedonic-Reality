@@ -1,0 +1,6 @@
+{
+  "id": "maximal-tron-density",
+  "name": "Maximal Tron Density",
+  "definition": "The upper bound on the number of Trons per unit spatial volume across a specified family of conditions at a common epoch.",
+  "route": "/wiki/maximal-tron-density"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-gradient-ascent",
+  "name": "Hedonic Gradient Ascent",
+  "definition": "Movement through an accessible state space in directions that increase hedonic value or attainable future hedonic value.",
+  "route": "/wiki/hedonic-gradient-ascent"
+}

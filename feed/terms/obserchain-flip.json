@@ -1,0 +1,6 @@
+{
+  "id": "obserchain-flip",
+  "name": "Obserchain Flip",
+  "definition": "An elementary difference between two observerses on the same obsertree: one boundary bit differs, and exactly the bits on its path to the root differ.",
+  "route": "/wiki/obserchain-flip"
+}

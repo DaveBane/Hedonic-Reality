@@ -1,0 +1,6 @@
+{
+  "id": "tron-gap",
+  "name": "Tron Gap",
+  "definition": "The positive distance, if any, from zero to the global lower bound of scale or Maximum TFHV across all Trons in reality.",
+  "route": "/wiki/tron-gap"
+}

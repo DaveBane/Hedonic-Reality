@@ -1,0 +1,6 @@
+{
+  "id": "obsersembly-level",
+  "name": "Obsersembly Level",
+  "definition": "The class of distinct observations with a given obsersembly number under a common assembly rule.",
+  "route": "/wiki/obsersembly-level"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "tron-affectability-curve",
+  "name": "Tron Affectability Curve",
+  "definition": "The converted comoving volume within round-trip signal range of a specified point in Tron, as a function of time. It can peak and start declining while the total converted volume is still growing.",
+  "route": "/wiki/tron-affectability-curve"
+}

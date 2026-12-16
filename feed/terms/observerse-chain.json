@@ -1,0 +1,6 @@
+{
+  "id": "observerse-chain",
+  "name": "Observerse Chain",
+  "definition": "A sequence of distinct observerses ordered by a specified obserposet relation.",
+  "route": "/wiki/observerse-chain"
+}

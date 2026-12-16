@@ -1,0 +1,6 @@
+{
+  "id": "dyson-number",
+  "name": "Dyson Number",
+  "definition": "The total number of Dyson swarms a civilization constructs before Dyson swarm construction permanently ceases.",
+  "route": "/wiki/dyson-number"
+}

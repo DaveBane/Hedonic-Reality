@@ -1,0 +1,6 @@
+{
+  "id": "universal-hedonic-algorithm",
+  "name": "Universal Hedonic Algorithm",
+  "definition": "The canonical Abstract Hedonic Algorithm for a given hedonic level. Under HAUC, every metasystem at that level implements a specialization of it.",
+  "route": "/wiki/universal-hedonic-algorithm"
+}

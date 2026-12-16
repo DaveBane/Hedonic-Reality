@@ -1,0 +1,6 @@
+{
+  "id": "metaspace",
+  "name": "Metaspace",
+  "definition": "The space of all metasystem states.",
+  "route": "/wiki/metaspace"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "infon",
+  "name": "Infon",
+  "definition": "A structure that encodes information, such as a gene or a meme.",
+  "route": "/wiki/infon"
+}

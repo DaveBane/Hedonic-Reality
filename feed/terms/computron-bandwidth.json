@@ -1,0 +1,6 @@
+{
+  "id": "computron-bandwidth",
+  "name": "Computron Bandwidth",
+  "definition": "The maximum data rate a computron can handle across a specified internal or external interface.",
+  "route": "/wiki/computron-bandwidth"
+}

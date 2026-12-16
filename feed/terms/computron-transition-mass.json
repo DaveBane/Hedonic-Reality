@@ -1,0 +1,6 @@
+{
+  "id": "computron-transition-mass",
+  "name": "Computron Transition Mass",
+  "definition": "The mass at which the preferred architecture changes from Balltron to Cloudtron under specified local conditions and an optimization criterion.",
+  "route": "/wiki/computron-transition-mass"
+}

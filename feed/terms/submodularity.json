@@ -1,0 +1,6 @@
+{
+  "id": "submodularity",
+  "name": "Submodularity",
+  "definition": "A condition on a function of subsets under which adding an element gives a smaller or equal increment when more elements are already present.",
+  "route": "/wiki/submodularity"
+}

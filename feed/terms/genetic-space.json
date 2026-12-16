@@ -1,0 +1,6 @@
+{
+  "id": "genetic-space",
+  "name": "Genetic Space",
+  "definition": "The space of possible genetic configurations under a specified representation.",
+  "route": "/wiki/genetic-space"
+}

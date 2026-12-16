@@ -1,0 +1,6 @@
+{
+  "id": "amplitude-geometry",
+  "name": "Amplitude Geometry",
+  "definition": "A geometric or combinatorial structure from which a specified amplitude can be calculated using a stated rule and external data.",
+  "route": "/wiki/amplitude-geometry"
+}

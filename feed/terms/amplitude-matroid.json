@@ -1,0 +1,6 @@
+{
+  "id": "amplitude-matroid",
+  "name": "Amplitude Matroid",
+  "definition": "A matroid equipped, when necessary, with enough additional data and a rule to determine amplitudes for a specified family of states or processes. Dynamical Matroid is an alternative name when the rule describes transitions.",
+  "route": "/wiki/amplitude-matroid"
+}

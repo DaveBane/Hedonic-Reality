@@ -1,0 +1,6 @@
+{
+  "id": "computron-spin-lattice",
+  "name": "Computron Spin Lattice",
+  "definition": "A proposed arrangement of computron spins in which Voronoi neighbors preferentially counter-rotate, potentially canceling their contributions to the total angular momentum.",
+  "route": "/wiki/computron-spin-lattice"
+}

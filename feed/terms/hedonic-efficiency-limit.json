@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-efficiency-limit",
+  "name": "Hedonic Efficiency Limit",
+  "definition": "The highest attainable hedonic value per unit of a named resource under specified physical conditions.",
+  "route": "/wiki/hedonic-efficiency-limit"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "causal-cycle-horizon",
+  "name": "Causal Cycle Horizon",
+  "definition": "The boundary of the region reachable for a specified number of signal hops or cycles from a given origin and departure time. The half-cycle horizon bounds the Affectable Universe; the one-cycle horizon bounds the Condensible Universe in the ideal signal model.",
+  "route": "/wiki/causal-cycle-horizon"
+}

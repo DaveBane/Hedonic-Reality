@@ -1,0 +1,6 @@
+{
+  "id": "intertron-bandwidth",
+  "name": "Intertron Bandwidth",
+  "definition": "The maximum data transfer rate across a link or cut between Trons.",
+  "route": "/wiki/intertron-bandwidth"
+}

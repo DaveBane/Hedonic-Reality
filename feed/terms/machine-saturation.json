@@ -1,0 +1,6 @@
+{
+  "id": "machine-saturation",
+  "name": "Machine Saturation",
+  "definition": "The transition at which self-replicating machines fill the interior of their expanding sphere and further growth shifts from replication within it to conversion of fresh matter at its frontier.",
+  "route": "/wiki/machine-saturation"
+}

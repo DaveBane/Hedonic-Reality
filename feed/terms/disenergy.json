@@ -1,0 +1,6 @@
+{
+  "id": "disenergy",
+  "name": "Disenergy",
+  "definition": "The energy required to destroy a specified system under a specified process.",
+  "route": "/wiki/disenergy"
+}

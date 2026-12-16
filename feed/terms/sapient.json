@@ -1,0 +1,6 @@
+{
+  "id": "sapient",
+  "name": "Sapient",
+  "definition": "An agent capable of general-purpose universal computation given sufficient resources.",
+  "route": "/wiki/sapient"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "observerse-merging-degree",
+  "name": "Observerse Merging Degree",
+  "definition": "The number of distinct immediate predecessors of an observerse in the chosen order.",
+  "route": "/wiki/observerse-merging-degree"
+}

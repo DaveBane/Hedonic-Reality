@@ -1,0 +1,6 @@
+{
+  "id": "reachifold",
+  "name": "Reachifold",
+  "definition": "The set of spacetime events at which a relay can occur on a causally viable route through N required points in K hops, with K greater than N − 1.",
+  "route": "/wiki/reachifold"
+}

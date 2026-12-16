@@ -1,0 +1,6 @@
+{
+  "id": "total-future-hedonic-value",
+  "name": "Total Future Hedonic Value",
+  "definition": "The total hedonic value over one future trajectory, or the expected total across possible trajectories when applied to a metasystem or policy.",
+  "route": "/wiki/total-future-hedonic-value"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "computron-capture-speed",
+  "name": "Computron Capture Speed",
+  "definition": "The maximum speed relative to a computron at which it can accept incoming matter.",
+  "route": "/wiki/computron-capture-speed"
+}

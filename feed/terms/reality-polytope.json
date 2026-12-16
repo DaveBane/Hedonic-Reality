@@ -1,0 +1,6 @@
+{
+  "id": "reality-polytope",
+  "name": "Reality Polytope",
+  "definition": "A hypothetical convex polytope whose faces, ordered by inclusion, reproduce the canonical obserposet of Obserspace.",
+  "route": "/wiki/reality-polytope"
+}

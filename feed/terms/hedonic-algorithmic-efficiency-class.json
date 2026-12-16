@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-algorithmic-efficiency-class",
+  "name": "Hedonic Algorithmic Efficiency Class",
+  "definition": "A class of algorithms grouped by how the resources they need to achieve a specified hedonic gain scale with system size or target gain.",
+  "route": "/wiki/hedonic-algorithmic-efficiency-class"
+}

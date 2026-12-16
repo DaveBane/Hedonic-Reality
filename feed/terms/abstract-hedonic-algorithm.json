@@ -1,0 +1,6 @@
+{
+  "id": "abstract-hedonic-algorithm",
+  "name": "Abstract Hedonic Algorithm",
+  "definition": "A procedure for evaluating, producing, or optimizing hedonic value that fixes a common rule while leaving implementation choices open.",
+  "route": "/wiki/abstract-hedonic-algorithm"
+}

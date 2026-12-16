@@ -1,0 +1,6 @@
+{
+  "id": "transapient",
+  "name": "Transapient",
+  "definition": "An agent whose intelligence exceeds the Sapient range on a specified set of tasks.",
+  "route": "/wiki/transapient"
+}

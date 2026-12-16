@@ -1,0 +1,6 @@
+{
+  "id": "obserposet",
+  "name": "Obserposet",
+  "definition": "A partially ordered obserset.",
+  "route": "/wiki/obserposet"
+}

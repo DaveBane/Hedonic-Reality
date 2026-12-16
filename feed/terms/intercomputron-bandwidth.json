@@ -1,0 +1,6 @@
+{
+  "id": "intercomputron-bandwidth",
+  "name": "Intercomputron Bandwidth",
+  "definition": "The maximum data transfer rate across a link or cut between computrons.",
+  "route": "/wiki/intercomputron-bandwidth"
+}

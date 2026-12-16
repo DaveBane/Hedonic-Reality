@@ -1,0 +1,6 @@
+{
+  "id": "obsergraph-coarse-graining-axiom",
+  "name": "Obsergraph Coarse-Graining Axiom",
+  "definition": "Every composite node of an obsergraph encodes distinctions among the joint configurations of its immediate subnodes by coarse-graining them into records available at that node.",
+  "route": "/wiki/obsergraph-coarse-graining-axiom"
+}

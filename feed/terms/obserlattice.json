@@ -1,0 +1,6 @@
+{
+  "id": "obserlattice",
+  "name": "Obserlattice",
+  "definition": "An obserposet in which every pair of observerses has a unique greatest lower bound and a unique least upper bound.",
+  "route": "/wiki/obserlattice"
+}

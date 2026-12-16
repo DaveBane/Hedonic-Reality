@@ -1,0 +1,6 @@
+{
+  "id": "split-merge-assimilation-function",
+  "name": "Split–Merge Assimilation Function",
+  "definition": "A rule choosing whether to split or merge objects during assimilation.",
+  "route": "/wiki/split-merge-assimilation-function"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "computron-communication-register",
+  "name": "Computron Communication Register",
+  "definition": "A computron’s record of direct senders and causally inherited state changes. A broadcast carries a snapshot of that record at emission.",
+  "route": "/wiki/computron-communication-register"
+}

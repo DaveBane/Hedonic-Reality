@@ -1,0 +1,6 @@
+{
+  "id": "observerse-interval",
+  "name": "Observerse Interval",
+  "definition": "For A ≼ B, the set [A, B] of all observerses O satisfying A ≼ O ≼ B, including both endpoints.",
+  "route": "/wiki/observerse-interval"
+}

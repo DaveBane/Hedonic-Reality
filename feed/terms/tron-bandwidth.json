@@ -1,0 +1,6 @@
+{
+  "id": "tron-bandwidth",
+  "name": "Tron Bandwidth",
+  "definition": "The maximum rate at which a Tron can send data to surrounding Trons under specified operating conditions.",
+  "route": "/wiki/tron-bandwidth"
+}

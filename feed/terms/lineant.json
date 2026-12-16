@@ -1,0 +1,6 @@
+{
+  "id": "lineant",
+  "name": "Lineant",
+  "definition": "An agent whose working memory is bounded by a linear function of input length.",
+  "route": "/wiki/lineant"
+}

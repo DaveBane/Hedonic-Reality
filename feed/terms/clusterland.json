@@ -1,0 +1,6 @@
+{
+  "id": "clusterland",
+  "name": "Clusterland",
+  "definition": "A region in which strictly more than half of Trons belong to clusters.",
+  "route": "/wiki/clusterland"
+}

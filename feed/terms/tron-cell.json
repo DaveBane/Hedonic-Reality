@@ -1,0 +1,6 @@
+{
+  "id": "tron-cell",
+  "name": "Tron Cell",
+  "definition": "A local unit of Tron’s organization.",
+  "route": "/wiki/tron-cell"
+}

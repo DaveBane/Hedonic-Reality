@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-capacity",
+  "name": "Hedonic Capacity",
+  "definition": "The greatest hedonic value an agent can approach under specified constraints.",
+  "route": "/wiki/hedonic-capacity"
+}

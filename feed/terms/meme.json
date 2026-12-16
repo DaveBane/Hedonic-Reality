@@ -1,0 +1,6 @@
+{
+  "id": "meme",
+  "name": "Meme",
+  "definition": "An item of cultural information transmitted or reproduced among people or other cultural agents.",
+  "route": "/wiki/meme"
+}

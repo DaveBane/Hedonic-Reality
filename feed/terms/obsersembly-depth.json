@@ -1,0 +1,6 @@
+{
+  "id": "obsersembly-depth",
+  "name": "Obsersembly Depth",
+  "definition": "The minimum number of sequential stages needed to assemble an observerse when independent admissible steps may run in parallel.",
+  "route": "/wiki/obsersembly-depth"
+}

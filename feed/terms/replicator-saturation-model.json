@@ -1,0 +1,6 @@
+{
+  "id": "replicator-saturation-model",
+  "name": "Replicator Saturation Model",
+  "definition": "A Tron Theory model in which self-replicating machines fill the interior of an expanding sphere. Once the interior is saturated, further growth depends on the frontier reaching fresh matter.",
+  "route": "/wiki/replicator-saturation-model"
+}

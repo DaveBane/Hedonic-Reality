@@ -1,0 +1,6 @@
+{
+  "id": "tron-percolation-time",
+  "name": "Tron Percolation Time",
+  "definition": "The cosmic time when Tron domains first form a connected structure spanning the reference region under the model’s connectivity criterion.",
+  "route": "/wiki/tron-percolation-time"
+}

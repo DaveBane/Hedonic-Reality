@@ -1,0 +1,6 @@
+{
+  "id": "braid-fan",
+  "name": "Braid Fan",
+  "definition": "The fan that divides coordinate-weight space according to the ordering of the weights, including ties.",
+  "route": "/wiki/braid-fan"
+}

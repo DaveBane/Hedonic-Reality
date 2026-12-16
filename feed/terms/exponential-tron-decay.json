@@ -1,0 +1,6 @@
+{
+  "id": "exponential-tron-decay",
+  "name": "Exponential Tron Decay",
+  "definition": "The decline in the converted comoving volume that can still exchange fresh signals with a point in Tron after its round-trip horizon limits contact. In the constant-expansion model, a fully occupied local horizon volume decays as e^(−3Ht); total converted volume does not shrink.",
+  "route": "/wiki/exponential-tron-decay"
+}

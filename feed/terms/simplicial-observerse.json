@@ -1,0 +1,6 @@
+{
+  "id": "simplicial-observerse",
+  "name": "Simplicial Observerse",
+  "definition": "An observerse whose associated convex polytope is simplicial: each facet is a simplex.",
+  "route": "/wiki/simplicial-observerse"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "singletron",
+  "name": "Singletron",
+  "definition": "A Tron organized as a single metaagent.",
+  "route": "/wiki/singletron"
+}

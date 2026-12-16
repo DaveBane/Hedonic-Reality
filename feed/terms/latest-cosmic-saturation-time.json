@@ -1,0 +1,6 @@
+{
+  "id": "latest-cosmic-saturation-time",
+  "name": "Latest Cosmic Saturation Time",
+  "definition": "The latest cosmic time at which complete Tron coverage remains attainable under the model.",
+  "route": "/wiki/latest-cosmic-saturation-time"
+}

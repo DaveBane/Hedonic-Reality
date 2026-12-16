@@ -1,0 +1,6 @@
+{
+  "id": "chomsky-hierarchy",
+  "name": "Chomsky Hierarchy",
+  "definition": "The nested classification of formal languages into regular, context-free, context-sensitive, and recursively enumerable languages.",
+  "route": "/wiki/chomsky-hierarchy"
+}

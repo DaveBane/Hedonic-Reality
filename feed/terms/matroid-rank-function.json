@@ -1,0 +1,6 @@
+{
+  "id": "matroid-rank-function",
+  "name": "Matroid Rank Function",
+  "definition": "The function that counts the largest number of independent elements in each subset of a matroid.",
+  "route": "/wiki/matroid-rank-function"
+}

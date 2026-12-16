@@ -1,0 +1,6 @@
+{
+  "id": "condensation-luminosity",
+  "name": "Condensation Luminosity",
+  "definition": "The power escaping as condensation radiation.",
+  "route": "/wiki/condensation-luminosity"
+}

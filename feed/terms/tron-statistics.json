@@ -1,0 +1,6 @@
+{
+  "id": "tron-statistics",
+  "name": "Tron Statistics",
+  "definition": "Statistical values related to Trons, such as distributions of scale, value, density or birth time.",
+  "route": "/wiki/tron-statistics"
+}

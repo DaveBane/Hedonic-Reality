@@ -1,0 +1,6 @@
+{
+  "id": "hyperbolic-computron-lattice",
+  "name": "Hyperbolic Computron Lattice",
+  "definition": "A computron network whose sites or communication links are organized according to a geometry of negative curvature.",
+  "route": "/wiki/hyperbolic-computron-lattice"
+}

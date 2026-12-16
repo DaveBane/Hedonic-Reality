@@ -1,0 +1,6 @@
+{
+  "id": "observerse-rank-distribution",
+  "name": "Observerse Rank Distribution",
+  "definition": "The function W that counts distinct observerses at each rank of a graded obserposet.",
+  "route": "/wiki/observerse-rank-distribution"
+}

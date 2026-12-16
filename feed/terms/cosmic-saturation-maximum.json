@@ -1,0 +1,6 @@
+{
+  "id": "cosmic-saturation-maximum",
+  "name": "Cosmic Saturation Maximum",
+  "definition": "The most probable saturation time under a specified model and time binning or density convention.",
+  "route": "/wiki/cosmic-saturation-maximum"
+}

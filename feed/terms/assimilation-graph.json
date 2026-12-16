@@ -1,0 +1,6 @@
+{
+  "id": "assimilation-graph",
+  "name": "Assimilation Graph",
+  "definition": "A graph encoding possible assimilation operations and their dependencies.",
+  "route": "/wiki/assimilation-graph"
+}

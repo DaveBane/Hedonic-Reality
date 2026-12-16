@@ -1,0 +1,6 @@
+{
+  "id": "permutohedron",
+  "name": "Permutohedron",
+  "definition": "The convex hull of the vectors obtained by permuting the coordinates of (1, 2, …, n).",
+  "route": "/wiki/permutohedron"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "clustertron",
+  "name": "Clustertron",
+  "definition": "An individual Tron that belongs to a Tron Cluster.",
+  "route": "/wiki/clustertron"
+}

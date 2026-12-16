@@ -1,0 +1,6 @@
+{
+  "id": "horizon-depth",
+  "name": "Horizon Depth",
+  "definition": "The shortest spatial distance from a point to the past light-cone rim within the same time slice.",
+  "route": "/wiki/horizon-depth"
+}

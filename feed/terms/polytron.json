@@ -1,0 +1,6 @@
+{
+  "id": "polytron",
+  "name": "Polytron",
+  "definition": "A Tron organized as multiple constituent metaagents, called Partrons.",
+  "route": "/wiki/polytron"
+}

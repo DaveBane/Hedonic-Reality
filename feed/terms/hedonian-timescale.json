@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-timescale",
+  "name": "Hedonian Timescale",
+  "definition": "The time it takes for a Hedonian’s running average valence to settle near their lifetime baseline.",
+  "route": "/wiki/hedonian-timescale"
+}

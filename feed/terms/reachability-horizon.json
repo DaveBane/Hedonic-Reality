@@ -1,0 +1,6 @@
+{
+  "id": "reachability-horizon",
+  "name": "Reachability Horizon",
+  "definition": "The outer boundary of the comoving region that the expansion front can ever reach from its launch, given its propagation speed and the expansion of spacetime. It limits the total converted footprint, not the region that can still exchange signals.",
+  "route": "/wiki/reachability-horizon"
+}

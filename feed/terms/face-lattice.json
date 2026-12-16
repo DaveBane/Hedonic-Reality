@@ -1,0 +1,6 @@
+{
+  "id": "face-lattice",
+  "name": "Face Lattice",
+  "definition": "The partially ordered set of all faces of a polytope, ordered by inclusion and including the empty face and the polytope itself.",
+  "route": "/wiki/face-lattice"
+}

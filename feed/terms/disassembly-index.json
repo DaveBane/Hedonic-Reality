@@ -1,0 +1,6 @@
+{
+  "id": "disassembly-index",
+  "name": "Disassembly Index",
+  "definition": "For an ordered pair of observations, the minimum number of admissible observerse disassembly steps taking the source to the target.",
+  "route": "/wiki/disassembly-index"
+}

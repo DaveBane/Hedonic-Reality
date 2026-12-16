@@ -1,0 +1,6 @@
+{
+  "id": "obserposet-agent-hierarchy-correspondence",
+  "name": "Obserposet–Agent Hierarchy Correspondence",
+  "definition": "Constituent inclusion between observerses holds exactly when constituent inclusion holds between their corresponding agents.",
+  "route": "/wiki/obserposet-agent-hierarchy-correspondence"
+}

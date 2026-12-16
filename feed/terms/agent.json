@@ -1,0 +1,6 @@
+{
+  "id": "agent",
+  "name": "Agent",
+  "definition": "An observerse in its dynamical description.",
+  "route": "/wiki/agent"
+}

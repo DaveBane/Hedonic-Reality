@@ -1,0 +1,6 @@
+{
+  "id": "relaytron",
+  "name": "Relaytron",
+  "definition": "An xtron that relays information between other xtrons, primarily computrons.",
+  "route": "/wiki/relaytron"
+}

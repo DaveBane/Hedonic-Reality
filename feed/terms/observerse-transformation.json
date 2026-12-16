@@ -1,0 +1,6 @@
+{
+  "id": "observerse-transformation",
+  "name": "Observerse Transformation",
+  "definition": "A valid change in horizon data that takes one observerse to another.",
+  "route": "/wiki/observerse-transformation"
+}

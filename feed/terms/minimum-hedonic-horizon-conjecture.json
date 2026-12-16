@@ -1,0 +1,6 @@
+{
+  "id": "minimum-hedonic-horizon-conjecture",
+  "name": "Minimum Hedonic Horizon Conjecture",
+  "definition": "Every realizable hedonic algorithmic class has a smallest intrinsic observerse horizon capable of realizing it. Classes of strictly higher intrinsic hedonic value require strictly larger minimum horizons.",
+  "route": "/wiki/minimum-hedonic-horizon-conjecture"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "obsersembly-number",
+  "name": "Obsersembly Number",
+  "definition": "The minimum total number of assembly steps needed to construct a given observerse under a specified assembly rule.",
+  "route": "/wiki/obsersembly-number"
+}

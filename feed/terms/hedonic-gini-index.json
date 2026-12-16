@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-gini-index",
+  "name": "Hedonic Gini Index",
+  "definition": "A measure of how evenly hedonic value is distributed within a system.",
+  "route": "/wiki/hedonic-gini-index"
+}

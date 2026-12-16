@@ -1,0 +1,6 @@
+{
+  "id": "tron-number",
+  "name": "Tron Number",
+  "definition": "The number of distinct Trons in a given causal diamond.",
+  "route": "/wiki/tron-number"
+}

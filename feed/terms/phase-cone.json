@@ -1,0 +1,6 @@
+{
+  "id": "phase-cone",
+  "name": "Phase Cone",
+  "definition": "The set of states reachable from a phaseon toward the future or past under the model’s admissible transitions.",
+  "route": "/wiki/phase-cone"
+}

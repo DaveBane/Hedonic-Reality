@@ -1,0 +1,6 @@
+{
+  "id": "evotime",
+  "name": "Evotime",
+  "definition": "The time required to evolve or construct a system from a specified starting condition.",
+  "route": "/wiki/evotime"
+}

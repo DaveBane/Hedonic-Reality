@@ -1,0 +1,6 @@
+{
+  "id": "axiom-of-single-flip-discernibility",
+  "name": "Axiom of Single-Flip Discernibility",
+  "definition": "When two binary inputs are integrated into one bit, flipping either input alone must flip the integrated bit, regardless of the state of the other input.",
+  "route": "/wiki/axiom-of-single-flip-discernibility"
+}

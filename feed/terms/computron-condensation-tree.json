@@ -1,0 +1,6 @@
+{
+  "id": "computron-condensation-tree",
+  "name": "Computron Condensation Tree",
+  "definition": "A transport tree rooted at one computron, with matter sources as leaves, transportron mergers as junctions, and the trajectories of cargo-carrying transportrons as branches directed toward the root.",
+  "route": "/wiki/computron-condensation-tree"
+}

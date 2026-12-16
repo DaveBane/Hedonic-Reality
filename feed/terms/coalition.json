@@ -1,0 +1,6 @@
+{
+  "id": "coalition",
+  "name": "Coalition",
+  "definition": "A collection of agents considered together as constituents of a possible higher-level agent.",
+  "route": "/wiki/coalition"
+}

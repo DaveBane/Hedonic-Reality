@@ -1,0 +1,6 @@
+{
+  "id": "monotron",
+  "name": "Monotron",
+  "definition": "A Tron that forms a one-member group under the specified connectivity rule.",
+  "route": "/wiki/monotron"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "intertronnet",
+  "name": "Intertronnet",
+  "definition": "The portion of the Tronnet facilitating communication between distinct Trons.",
+  "route": "/wiki/intertronnet"
+}

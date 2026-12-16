@@ -1,0 +1,6 @@
+{
+  "id": "qubit",
+  "name": "Qubit",
+  "definition": "A quantum information unit whose state space has two dimensions.",
+  "route": "/wiki/qubit"
+}

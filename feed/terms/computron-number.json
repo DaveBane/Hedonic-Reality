@@ -1,0 +1,6 @@
+{
+  "id": "computron-number",
+  "name": "Computron Number",
+  "definition": "The optimal number of computrons a Tron can build under the objective and constraints in its model.",
+  "route": "/wiki/computron-number"
+}

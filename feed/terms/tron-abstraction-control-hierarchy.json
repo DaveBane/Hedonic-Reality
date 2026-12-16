@@ -1,0 +1,6 @@
+{
+  "id": "tron-abstraction-control-hierarchy",
+  "name": "Tron Abstraction Control Hierarchy",
+  "definition": "The hierarchy of world models used by Tron’s control agents, from the smallest local scales to the largest global scale.",
+  "route": "/wiki/tron-abstraction-control-hierarchy"
+}

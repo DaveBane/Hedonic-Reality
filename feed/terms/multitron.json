@@ -1,0 +1,6 @@
+{
+  "id": "multitron",
+  "name": "Multitron",
+  "definition": "A connected group of two or more distinct Trons under a specified connectivity rule.",
+  "route": "/wiki/multitron"
+}

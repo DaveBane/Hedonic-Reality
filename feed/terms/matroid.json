@@ -1,0 +1,6 @@
+{
+  "id": "matroid",
+  "name": "Matroid",
+  "definition": "A finite set of labels together with a family of subsets that specifies which collections are independent.",
+  "route": "/wiki/matroid"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-value",
+  "name": "Hedonic Value",
+  "definition": "The amount of valence realized by a system or history under a specified measure.",
+  "route": "/wiki/hedonic-value"
+}

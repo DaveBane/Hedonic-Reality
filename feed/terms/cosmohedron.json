@@ -1,0 +1,6 @@
+{
+  "id": "cosmohedron",
+  "name": "Cosmohedron",
+  "definition": "A polytope whose faces organize nested collections of subpolygons used to compute cosmological wavefunction coefficients in a cubic scalar field theory.",
+  "route": "/wiki/cosmohedron"
+}

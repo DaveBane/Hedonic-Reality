@@ -1,0 +1,6 @@
+{
+  "id": "observerse-dimension",
+  "name": "Observerse Dimension",
+  "definition": "The affine dimension of the face corresponding to an observerse.",
+  "route": "/wiki/observerse-dimension"
+}

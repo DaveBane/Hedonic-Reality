@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-observer-weight",
+  "name": "Hedonic Observer Weight",
+  "definition": "The statistical weight of an observational state or trajectory, potentially derived from hedonic amplitudes.",
+  "route": "/wiki/hedonic-observer-weight"
+}

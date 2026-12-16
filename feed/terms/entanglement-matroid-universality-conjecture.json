@@ -1,0 +1,6 @@
+{
+  "id": "entanglement-matroid-universality-conjecture",
+  "name": "Quantum Matroid Universality Conjecture",
+  "definition": "The conjecture that every physically admissible finite-qudit entanglement class has an intrinsic quantum matroid representation. For states on the same labeled parties, their quantum matroids are isomorphic exactly when the states are related by local unitaries.",
+  "route": "/wiki/entanglement-matroid-universality-conjecture"
+}

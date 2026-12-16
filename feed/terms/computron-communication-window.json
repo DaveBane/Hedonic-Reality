@@ -1,0 +1,6 @@
+{
+  "id": "computron-communication-window",
+  "name": "Computron Communication Window",
+  "definition": "The interval of times when one computron can emit a signal that will reach a specified receiving computron during its existence.",
+  "route": "/wiki/computron-communication-window"
+}

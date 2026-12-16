@@ -1,0 +1,6 @@
+{
+  "id": "associahedron",
+  "name": "Associahedron",
+  "definition": "A polytope whose vertices represent the triangulations of a convex polygon and whose edges represent flips of a single diagonal.",
+  "route": "/wiki/associahedron"
+}

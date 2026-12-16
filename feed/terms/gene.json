@@ -1,0 +1,6 @@
+{
+  "id": "gene",
+  "name": "Gene",
+  "definition": "A heritable unit of genetic information.",
+  "route": "/wiki/gene"
+}

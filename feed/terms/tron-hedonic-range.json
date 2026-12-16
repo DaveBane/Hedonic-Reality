@@ -1,0 +1,6 @@
+{
+  "id": "tron-hedonic-range",
+  "name": "Tron Hedonic Range",
+  "definition": "The span between the smallest and largest hedonic values of Trons in reality, if those bounds exist.",
+  "route": "/wiki/tron-hedonic-range"
+}

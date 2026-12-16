@@ -1,0 +1,6 @@
+{
+  "id": "observerse-time-slice",
+  "name": "Observerse Time Slice",
+  "definition": "A single spatial layer of an observerse’s causal past in a chosen foliation.",
+  "route": "/wiki/observerse-time-slice"
+}

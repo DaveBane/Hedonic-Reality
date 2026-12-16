@@ -1,0 +1,6 @@
+{
+  "id": "vanishing-star-correlation-function",
+  "name": "Vanishing Star Correlation Function",
+  "definition": "A statistic measuring how observed stellar disappearances are correlated across spatial separations, time lags or other specified variables.",
+  "route": "/wiki/vanishing-star-correlation-function"
+}

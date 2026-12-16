@@ -1,0 +1,6 @@
+{
+  "id": "cosmic-detection-zone",
+  "name": "Cosmic Detection Zone",
+  "definition": "A region from which a specified Tron signature could be detected by a specified observer or instrument.",
+  "route": "/wiki/cosmic-detection-zone"
+}

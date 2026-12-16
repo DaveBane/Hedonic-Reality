@@ -1,0 +1,6 @@
+{
+  "id": "computational-capacity",
+  "name": "Computational Capacity",
+  "definition": "The amount of computation an agent can perform within a specified resource budget.",
+  "route": "/wiki/computational-capacity"
+}

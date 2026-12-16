@@ -1,0 +1,6 @@
+{
+  "id": "observerse-volume",
+  "name": "Observerse Volume",
+  "definition": "The geometric bulk volume of an observerse.",
+  "route": "/wiki/observerse-volume"
+}

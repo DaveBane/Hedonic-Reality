@@ -1,0 +1,6 @@
+{
+  "id": "tron-cluster-distribution",
+  "name": "Tron Cluster Distribution",
+  "definition": "The distribution of Tron clusters over cosmic time, optionally resolved by size or other properties.",
+  "route": "/wiki/tron-cluster-distribution"
+}

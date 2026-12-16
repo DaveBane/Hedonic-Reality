@@ -1,0 +1,6 @@
+{
+  "id": "polytope-stratification",
+  "name": "Polytope Stratification",
+  "definition": "The partition of a polytope into the relative interiors of its nonempty faces, called its face stratification.",
+  "route": "/wiki/polytope-stratification"
+}

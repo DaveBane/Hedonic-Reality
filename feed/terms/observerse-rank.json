@@ -1,0 +1,6 @@
+{
+  "id": "observerse-rank",
+  "name": "Observerse Rank",
+  "definition": "The level of an observerse in a graded obserposet, increasing by one at each upward cover.",
+  "route": "/wiki/observerse-rank"
+}

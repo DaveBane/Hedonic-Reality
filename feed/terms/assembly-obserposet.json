@@ -1,0 +1,6 @@
+{
+  "id": "assembly-obserposet",
+  "name": "Assembly Obserposet",
+  "definition": "An obserposet ordered by observerse assembly reachability.",
+  "route": "/wiki/assembly-obserposet"
+}

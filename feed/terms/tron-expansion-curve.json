@@ -1,0 +1,6 @@
+{
+  "id": "tron-expansion-curve",
+  "name": "Tron Expansion Curve",
+  "definition": "The total comoving volume a Tron has converted over time. It grows approximately cubically early in the spherical frontier phase and approaches a finite ceiling at the Reachability Horizon in the constant-expansion model.",
+  "route": "/wiki/tron-expansion-curve"
+}

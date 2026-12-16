@@ -1,0 +1,6 @@
+{
+  "id": "computational-universality",
+  "name": "Computational Universality",
+  "definition": "The ability to simulate any Turing-computable procedure given sufficient resources.",
+  "route": "/wiki/computational-universality"
+}

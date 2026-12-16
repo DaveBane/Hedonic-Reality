@@ -1,0 +1,6 @@
+{
+  "id": "evolutionary-poset",
+  "name": "Evolutionary Poset",
+  "definition": "The partial order of structures required to evolve or construct a given structure.",
+  "route": "/wiki/evolutionary-poset"
+}

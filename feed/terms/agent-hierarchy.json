@@ -1,0 +1,6 @@
+{
+  "id": "agent-hierarchy",
+  "name": "Agent Hierarchy",
+  "definition": "The constituent partial order of an agent and all of its constituent agents.",
+  "route": "/wiki/agent-hierarchy"
+}

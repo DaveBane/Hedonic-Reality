@@ -1,0 +1,6 @@
+{
+  "id": "causal-cycle",
+  "name": "Causal Cycle",
+  "definition": "One complete round trip of a signal from an origin to a destination and back. A single outward hop is half a cycle.",
+  "route": "/wiki/causal-cycle"
+}

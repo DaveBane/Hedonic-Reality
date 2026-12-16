@@ -1,0 +1,6 @@
+{
+  "id": "computron-hedonic-range",
+  "name": "Computron Hedonic Range",
+  "definition": "The span between the lowest and highest hedonic values attainable by computrons under the specified comparison.",
+  "route": "/wiki/computron-hedonic-range"
+}

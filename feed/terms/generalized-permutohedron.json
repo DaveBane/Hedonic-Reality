@@ -1,0 +1,6 @@
+{
+  "id": "generalized-permutohedron",
+  "name": "Generalized Permutohedron",
+  "definition": "A polytope whose every edge is parallel to a difference of two coordinate unit vectors.",
+  "route": "/wiki/generalized-permutohedron"
+}

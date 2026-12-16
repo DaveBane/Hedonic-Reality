@@ -1,0 +1,6 @@
+{
+  "id": "hedomax",
+  "name": "Hedomax",
+  "definition": "A function that returns a most pleasant state or element in a given space.",
+  "route": "/wiki/hedomax"
+}

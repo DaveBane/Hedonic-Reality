@@ -1,0 +1,6 @@
+{
+  "id": "horizon-data",
+  "name": "Horizon Data",
+  "definition": "The information encoded on an observerse’s causal horizon.",
+  "route": "/wiki/horizon-data"
+}

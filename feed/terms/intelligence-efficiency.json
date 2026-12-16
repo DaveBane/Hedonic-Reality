@@ -1,0 +1,6 @@
+{
+  "id": "intelligence-efficiency",
+  "name": "Intelligence Efficiency",
+  "definition": "The intelligence realized per unit of a specified resource.",
+  "route": "/wiki/intelligence-efficiency"
+}

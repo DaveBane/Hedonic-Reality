@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-number",
+  "name": "Hedonian Number",
+  "definition": "The optimal number of Hedonians a Tron can make under its value objective and physical constraints.",
+  "route": "/wiki/hedonian-number"
+}

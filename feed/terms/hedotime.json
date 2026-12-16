@@ -1,0 +1,6 @@
+{
+  "id": "hedotime",
+  "name": "Hedotime",
+  "definition": "The time required to reach a given level of the hedonic scale from a specified starting condition.",
+  "route": "/wiki/hedotime"
+}

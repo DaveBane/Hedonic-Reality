@@ -1,0 +1,6 @@
+{
+  "id": "memespace",
+  "name": "Memespace",
+  "definition": "The space of all memes.",
+  "route": "/wiki/memespace"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "tron-constants",
+  "name": "Tron Constants",
+  "definition": "Quantities taken as fixed in a specified Tron model, such as its expansion speed or hedonic efficiency.",
+  "route": "/wiki/tron-constants"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "polymatroid",
+  "name": "Polymatroid",
+  "definition": "A finite set with a rank function that starts at zero, never decreases as elements are added, and has diminishing increments.",
+  "route": "/wiki/polymatroid"
+}

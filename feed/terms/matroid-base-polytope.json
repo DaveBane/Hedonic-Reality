@@ -1,0 +1,6 @@
+{
+  "id": "matroid-base-polytope",
+  "name": "Matroid Base Polytope",
+  "definition": "The convex hull of the indicator vectors of all bases of a matroid.",
+  "route": "/wiki/matroid-base-polytope"
+}

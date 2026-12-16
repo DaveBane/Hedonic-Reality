@@ -1,0 +1,6 @@
+{
+  "id": "finient",
+  "name": "Finient",
+  "definition": "An agent modeled by a finite-state automaton.",
+  "route": "/wiki/finient"
+}

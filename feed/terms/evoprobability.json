@@ -1,0 +1,6 @@
+{
+  "id": "evoprobability",
+  "name": "Evoprobability",
+  "definition": "The probability that a system evolves into a specified target state under stated conditions and time horizon.",
+  "route": "/wiki/evoprobability"
+}

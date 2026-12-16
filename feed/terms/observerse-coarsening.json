@@ -1,0 +1,6 @@
+{
+  "id": "observerse-coarsening",
+  "name": "Observerse Coarsening",
+  "definition": "A transformation that consolidates distinctions within an observerse’s dependence structure.",
+  "route": "/wiki/observerse-coarsening"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "vanishing-galaxy",
+  "name": "Vanishing Galaxy",
+  "definition": "A galaxy that ceases to be detectable in a specified survey after having been observed.",
+  "route": "/wiki/vanishing-galaxy"
+}

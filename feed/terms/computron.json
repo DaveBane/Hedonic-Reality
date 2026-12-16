@@ -1,0 +1,6 @@
+{
+  "id": "computron",
+  "name": "Computron",
+  "definition": "A physically allocated computational unit in a Tron.",
+  "route": "/wiki/computron"
+}

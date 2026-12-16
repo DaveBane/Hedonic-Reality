@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-density-limit",
+  "name": "Hedonic Density Limit",
+  "definition": "The highest attainable hedonic value per unit physical volume under specified conditions. The spacetime version measures cumulative hedonic value per unit spacetime volume.",
+  "route": "/wiki/hedonic-density-limit"
+}

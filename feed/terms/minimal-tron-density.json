@@ -1,0 +1,6 @@
+{
+  "id": "minimal-tron-density",
+  "name": "Minimal Tron Density",
+  "definition": "The lower bound on the number of Trons per unit spatial volume across a specified family of conditions at a common epoch.",
+  "route": "/wiki/minimal-tron-density"
+}

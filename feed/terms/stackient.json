@@ -1,0 +1,6 @@
+{
+  "id": "stackient",
+  "name": "Stackient",
+  "definition": "An agent modeled by a finite controller with a last-in, first-out stack.",
+  "route": "/wiki/stackient"
+}

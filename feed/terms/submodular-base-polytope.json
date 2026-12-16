@@ -1,0 +1,6 @@
+{
+  "id": "submodular-base-polytope",
+  "name": "Base Polytope",
+  "definition": "The polytope of coordinate assignments whose sum on each subset is bounded above by a submodular function and whose total sum attains the bound for the full set.",
+  "route": "/wiki/submodular-base-polytope"
+}

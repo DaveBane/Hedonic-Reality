@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-baseline",
+  "name": "Hedonian Baseline",
+  "definition": "A Hedonian’s average valence over their lifetime.",
+  "route": "/wiki/hedonian-baseline"
+}

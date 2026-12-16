@@ -1,0 +1,6 @@
+{
+  "id": "tron-overlap-partitioning",
+  "name": "Tron Overlap Partitioning",
+  "definition": "Partitioning space into regions labeled by the exact set of Trons that cover them.",
+  "route": "/wiki/tron-overlap-partitioning"
+}

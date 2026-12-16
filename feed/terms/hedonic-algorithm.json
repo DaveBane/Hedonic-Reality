@@ -1,0 +1,6 @@
+{
+  "id": "hedonic-algorithm",
+  "name": "Hedonic Algorithm",
+  "definition": "An algorithm that evaluates, produces or optimizes hedonic value.",
+  "route": "/wiki/hedonic-algorithm"
+}

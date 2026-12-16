@@ -1,0 +1,6 @@
+{
+  "id": "tron-origin-distance",
+  "name": "Tron Origin Distance",
+  "definition": "The distance between Tron origins under a specified spatial metric and epoch.",
+  "route": "/wiki/tron-origin-distance"
+}

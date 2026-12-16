@@ -1,0 +1,6 @@
+{
+  "id": "observerse-distance",
+  "name": "Observerse Distance",
+  "definition": "The minimum number of valid elementary transformations connecting two observerses, allowing steps in either direction.",
+  "route": "/wiki/observerse-distance"
+}

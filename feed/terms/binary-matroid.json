@@ -1,0 +1,6 @@
+{
+  "id": "binary-matroid",
+  "name": "Binary Matroid",
+  "definition": "A matroid whose independence relations can be represented by columns of a matrix over the two-element field.",
+  "route": "/wiki/binary-matroid"
+}

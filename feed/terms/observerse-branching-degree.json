@@ -1,0 +1,6 @@
+{
+  "id": "observerse-branching-degree",
+  "name": "Observerse Branching Degree",
+  "definition": "The number of distinct observerses that immediately succeed a given observerse in the chosen order.",
+  "route": "/wiki/observerse-branching-degree"
+}

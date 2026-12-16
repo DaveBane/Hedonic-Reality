@@ -1,0 +1,6 @@
+{
+  "id": "obserset",
+  "name": "Obserset",
+  "definition": "A set whose elements are observerses.",
+  "route": "/wiki/obserset"
+}
