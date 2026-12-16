@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "terms": [
+    {
+      "id": "cosmological-tron-model",
+      "name": "Cosmological Tron Model",
+      "definition": "A unified three-dimensional simulation of cosmic evolution, encompassing the formation of the cosmic web, galaxies, clusters and superclusters, the evolution of complexity, the emergence of technological singularities, and the expansion and internal evolution of Trons. The model incorporates the Hedonic Field, Complexity Field and Agent Field.",
+      "status": "Research direction"
+    },
+    {
+      "id": "complexity-field",
+      "name": "Complexity Field",
+      "definition": "A spatially distributed measure of complexity that evolves stochastically and hyperbolically toward technological singularity. Complexity is instrumental to the maximization of total future hedonic value."
+    },
+    {
+      "id": "agent-field",
+      "name": "Agent Field",
+      "definition": "A spatially distributed field of agency emerging at technological singularity and expanding spherically, through which everything in the domain of Tron acts to maximize total future hedonic value."
+    },
+    {
+      "id": "hedonic-field",
+      "name": "Hedonic Field",
+      "definition": "An assignment of hedonic value across a specified domain. In the Cosmological Tron Model, the Hedonic Field is fundamental, reflecting pleasure as the ultimate telos of reality.",
+      "description": "The domain can be an obserset in Observerse Theory or a region of effective spacetime in Cosmic Hedonic Field Theory. Under the proposed valence\u2013amplitude correspondence, a hedonic field may be represented by an assignment of hedonic amplitudes."
+    }
+  ],
+  "research": [
+    "Develop a physically constrained cosmological simulation unifying the existing models of Tron Theory, including cosmic structure formation and cosmological expansion, stochastic hyperbolic complexity growth, technological singularities and agent-field emergence.",
+    "Model Tron expansion, interaction and percolation, matter assimilation, transportation, acceleration and deceleration, radiation and momentum transfer, Computron condensation and hyperbolic Computron lattice formation. Test how distributed optimization of total future hedonic value throughout the entire domain of Tron shapes its internal organization.",
+    "The objective is to derive the macroscopic evolution and internal organization of Trons from their underlying physical and agentic dynamics."
+  ],
+  "route": "/research/directions#cosmological-tron-model"
+}
