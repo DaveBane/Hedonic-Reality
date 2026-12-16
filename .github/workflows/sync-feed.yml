@@ -1,0 +1,38 @@
+name: Sync public research feed
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/sync-feed.yml'
+      - 'scripts/sync_feed.py'
+permissions:
+  contents: write
+concurrency:
+  group: hedonic-reality-feed-sync
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - run: python scripts/sync_feed.py
+      - name: Commit changed public records and assets
+        run: |
+          git add feed/
+          if git diff --cached --quiet; then
+            echo "Feed unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mirror published Hedonic Reality feed"
+          git push
