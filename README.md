@@ -16,8 +16,10 @@ Official site: [HedonicReality.com](https://hedonicreality.com/)
 
 - [2026-12-16 — Observerse expansion and historical layering](records/2026-12-16-observerse-expansion.md)
 
-## Recordkeeping
+## Automatic feed mirror
 
-The archive is intended to preserve public research materials with revision histories. The first record reproduces five published feed definitions, and is not yet a complete archive. GitHub commits record repository changes separately from website publication dates. They do not establish independent discovery or constitute an immutable timestamp.
+The [sync workflow](.github/workflows/sync-feed.yml) is configured to retrieve the public site's complete downloadable feed every hour (at minute 17), or on manual dispatch. It writes the feed export to `feed/records.json`, downloads only explicitly listed public assets, validates their SHA-256 checksums, and retains verified files under digest-specific paths in `feed/assets/`. It commits only when the content changes. Private site source and unpublished research are excluded.
+
+The website remains the authoritative source. A feed mirror is not a complete encyclopedia or manuscript archive of material not listed in the feed. GitHub commits record repository changes separately from website publication dates. They do not establish independent discovery or constitute an immutable timestamp.
 
 Research hypotheses are distinguished from proven mathematical results and established physical evidence.
