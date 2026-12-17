@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Symmetry",
+    "summary": "A nontrivial symmetry is a discernible transformation whose input and output are indiscernible under the chosen criterion.",
+    "route": "/wiki/symmetry",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/symmetry.json",
+    "sha256": "e57e0fa640b73b5a8a82287b8afe4a840e0ab1e9cad53f32c097db302e34d255"
+  },
+  {
+    "category": "Terms",
+    "title": "Center-Out Observerse Growth",
+    "summary": "A proposed form of Historical Layering in which the present forms at the observerse center and earlier layers of history occupy progressively more outward positions.",
+    "route": "/wiki/center-out-observerse-growth",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/center-out-observerse-growth.json",
+    "sha256": "f01f8572e1729fcf45c77def2e91241d7a46df629257da52a3dbdfd767347be8"
+  },
+  {
+    "category": "Terms",
     "title": "Discernism",
     "summary": "Every observation is relatively discernible, and observations are related through discernments.",
     "route": "/wiki/discernism",

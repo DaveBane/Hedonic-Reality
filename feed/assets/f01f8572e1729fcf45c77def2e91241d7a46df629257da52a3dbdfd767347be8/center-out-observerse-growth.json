@@ -1,0 +1,19 @@
+{
+  "terms": [
+    {
+      "id": "center-out-observerse-growth",
+      "name": "Center-Out Observerse Growth",
+      "definition": "A proposed form of Historical Layering in which the present forms at the observerse center and earlier layers of history occupy progressively more outward positions.",
+      "description": "Compare successive observerses along a worldline. An event represented at the center in one observation appears in a surrounding layer in the next. As new history forms at the center, the older record lies farther out toward the horizon. Like growth rings in a tree, the layers record successive stages. Here the youngest layer lies innermost.\n\nThe outward shift describes where history is represented in the bulk. It leaves open how physical distances and the horizon radius change. A test would track the same recorded events across successive observerses and check whether their depth from the center increases in order of age.",
+      "status": "Proposed mechanism"
+    }
+  ],
+  "related": [
+    "historical-layering",
+    "observerse-deepening",
+    "observerse-expansion-hypothesis",
+    "observerse-center",
+    "observerse-worldline",
+    "observerse-foliation"
+  ]
+}

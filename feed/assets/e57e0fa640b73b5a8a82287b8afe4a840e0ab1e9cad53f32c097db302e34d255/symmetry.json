@@ -1,0 +1,18 @@
+{
+  "terms": [
+    {
+      "id": "symmetry",
+      "name": "Symmetry",
+      "definition": "A nontrivial symmetry is a discernible transformation whose input and output are indiscernible under the chosen criterion.",
+      "description": "A quarter-turn of an unmarked square can be distinguished from doing nothing by watching the motion. Comparing only the initial and final outlines reveals no change. Marking a corner makes the difference visible if the comparison includes the mark.\n\nFor a group acting on an observation, the transformations that fix it form its stabilizer, including the identity. If the comparison ignores some features, a match on a single input establishes invariance only under that comparison. A symmetry of the entire structure must preserve its specified relations.",
+      "status": "Definition"
+    }
+  ],
+  "related": [
+    "symmetries-of-reality",
+    "symmetry-group-of-reality",
+    "discernism",
+    "identity-of-indiscernibles",
+    "leibniz-transformation"
+  ]
+}
