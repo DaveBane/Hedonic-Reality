@@ -1,6 +1,366 @@
 [
   {
     "category": "Terms",
+    "title": "Quantum Gravity",
+    "summary": "The field investigating how quantum theory and gravitational spacetime geometry fit together.",
+    "route": "/wiki/quantum-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Causal Set Theory",
+    "summary": "A discrete approach in which elements represent spacetime events and a locally finite partial order records causal precedence.",
+    "route": "/wiki/causal-set-theory",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Regge Calculus",
+    "summary": "A discrete formulation of general relativity that joins flat simplices and encodes curvature in angle deficits.",
+    "route": "/wiki/regge-calculus",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Euclidean Dynamical Triangulations",
+    "summary": "A path integral approach that sums over ways of joining standard simplices into Euclidean geometries.",
+    "route": "/wiki/euclidean-dynamical-triangulations",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Causal Dynamical Triangulations",
+    "summary": "A sum over triangulated spacetime histories with restrictions on how simplices can connect causally.",
+    "route": "/wiki/causal-dynamical-triangulations",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Canonical Quantum Gravity",
+    "summary": "A family of approaches that quantize gravitational variables on spatial slices subject to the constraints of general relativity.",
+    "route": "/wiki/canonical-quantum-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Loop Quantum Gravity",
+    "summary": "A canonical approach to quantum geometry in which states can be represented by labeled graphs called spin networks.",
+    "route": "/wiki/loop-quantum-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Spin Foam Models",
+    "summary": "A covariant approach that assigns quantum amplitudes to labeled two-dimensional complexes interpolating between boundary spin networks.",
+    "route": "/wiki/spin-foam-models",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Group Field Theory",
+    "summary": "A quantum field theory on group variables in which field quanta can represent elementary pieces of geometry.",
+    "route": "/wiki/group-field-theory",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Random Tensor Models",
+    "summary": "Statistical and quantum models whose tensor contractions generate ensembles of discrete geometries.",
+    "route": "/wiki/random-tensor-models",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Loop Quantum Cosmology",
+    "summary": "A symmetry-reduced program applying loop quantization techniques to cosmological models.",
+    "route": "/wiki/loop-quantum-cosmology",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Euclidean Quantum Gravity",
+    "summary": "An approach that studies gravitational path integrals over positive-definite geometries.",
+    "route": "/wiki/euclidean-quantum-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "String Theory",
+    "summary": "A framework in which quantized one-dimensional strings have different particle excitations, including a massless spin-two state in the closed-string spectrum.",
+    "route": "/wiki/string-theory",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "M-Theory",
+    "summary": "A proposed framework relating superstring theories through dualities, with eleven-dimensional supergravity as a low-energy limit.",
+    "route": "/wiki/m-theory",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Supergravity",
+    "summary": "A family of gravitational field theories with local supersymmetry, relating the graviton to a spin-three-halves gravitino.",
+    "route": "/wiki/supergravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "BFSS Matrix Model",
+    "summary": "A proposal to describe a regime of M-theory using supersymmetric quantum mechanics of large matrices.",
+    "route": "/wiki/bfss-matrix-model",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "IKKT Matrix Model",
+    "summary": "A proposed nonperturbative formulation of type IIB string theory using a reduced supersymmetric matrix model.",
+    "route": "/wiki/ikkt-matrix-model",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Holographic Principle",
+    "summary": "The idea that gravitational systems can admit a description in terms of boundary data, motivated by entropy bounds that scale with area.",
+    "route": "/wiki/holographic-principle",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Holographic Tensor Networks",
+    "summary": "Tensor networks that model how information about a bulk can be encoded in boundary degrees of freedom.",
+    "route": "/wiki/holographic-tensor-networks",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Celestial Holography",
+    "summary": "A program that expresses scattering in asymptotically flat spacetime using conformal data on the celestial sphere.",
+    "route": "/wiki/celestial-holography",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Gravity from Entanglement",
+    "summary": "A research program asking how gravitational geometry and dynamics can follow from quantum entanglement.",
+    "route": "/wiki/gravity-from-entanglement",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Thermodynamic Gravity",
+    "summary": "An approach that derives gravitational field equations from thermodynamic relations for horizons.",
+    "route": "/wiki/thermodynamic-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Entropic Gravity",
+    "summary": "A proposal that gravitational attraction can arise as an effective force associated with changes in entropy.",
+    "route": "/wiki/entropic-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Gravity as an Effective Field Theory",
+    "summary": "A low-energy treatment of general relativity that organizes quantum corrections by powers of energy and momentum.",
+    "route": "/wiki/gravity-as-an-effective-field-theory",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Asymptotic Safety in Quantum Gravity",
+    "summary": "The proposal that gravitational couplings approach an interacting fixed point at high energies with finitely many independent parameters needed for predictions.",
+    "route": "/wiki/asymptotic-safety-in-quantum-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Hořava–Lifshitz Gravity",
+    "summary": "An approach allowing time and space to scale differently at short distances, with a preferred foliation.",
+    "route": "/wiki/horava-lifshitz-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Quadratic Gravity",
+    "summary": "A gravity theory that adds terms quadratic in spacetime curvature to the Einstein action.",
+    "route": "/wiki/quadratic-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Noncommutative Geometry and Gravity",
+    "summary": "A framework describing geometry through an algebra of observables and operators that encode metric information.",
+    "route": "/wiki/noncommutative-geometry-and-gravity",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Twistor Theory",
+    "summary": "A geometric framework that describes spacetime and fields through complex geometry closely tied to light rays.",
+    "route": "/wiki/twistor-theory",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Shape Dynamics",
+    "summary": "A reformulation of gravitational dynamics emphasizing spatial conformal geometry and a different treatment of time slicing.",
+    "route": "/wiki/shape-dynamics",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Causal Fermion Systems",
+    "summary": "A framework in which a measure on a space of operators determines spacetime points and their relations.",
+    "route": "/wiki/causal-fermion-systems",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "General Boundary Formulation",
+    "summary": "A formulation of quantum theory that assigns states to boundaries and amplitudes to regions.",
+    "route": "/wiki/general-boundary-formulation",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Decoherent Histories",
+    "summary": "A framework assigning probabilities to collections of alternative histories when interference between the alternatives is sufficiently suppressed.",
+    "route": "/wiki/decoherent-histories",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "String Field Theory",
+    "summary": "A formulation in which a field describes configurations of strings and interaction terms describe processes including splitting and joining.",
+    "route": "/wiki/string-field-theory",
+    "action": "Added",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Face",
+    "summary": "Choose one square facet of a cube. Its four vertices, four edges and the square itself survive in the larger interval. The cube adds four vertices, eight edges, five other square faces and the cube itself. Only the cube occupies the new highest rank. The other additions fill earlier ranks.",
+    "route": "/wiki/observerse-face",
+    "action": "Updated",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
+    "title": "AdS/CFT Duality",
+    "summary": "Choose one bulk observable and reconstruct it from boundary data in two ways. To apply the result to an observerse, specify which boundary conditions reproduce the anti-de Sitter setting and which would change for a cosmic horizon.",
+    "route": "/wiki/ads-cft-duality",
+    "action": "Updated",
+    "date": "2026-12-17",
+    "asset": "/quantum-gravity-guide.json",
+    "sha256": "15501899d4e5e1e0b334bb536d51933f356e32d9c832cc785ffb08abdce1c4fb"
+  },
+  {
+    "category": "Terms",
     "title": "Symmetry",
     "summary": "A nontrivial symmetry is a discernible transformation whose input and output are indiscernible under the chosen criterion.",
     "route": "/wiki/symmetry",

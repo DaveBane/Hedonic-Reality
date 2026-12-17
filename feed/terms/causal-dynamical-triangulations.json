@@ -1,0 +1,6 @@
+{
+  "id": "causal-dynamical-triangulations",
+  "name": "Causal Dynamical Triangulations",
+  "definition": "A sum over triangulated spacetime histories with restrictions on how simplices can connect causally.",
+  "route": "/wiki/causal-dynamical-triangulations"
+}

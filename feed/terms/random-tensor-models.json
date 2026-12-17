@@ -1,0 +1,6 @@
+{
+  "id": "random-tensor-models",
+  "name": "Random Tensor Models",
+  "definition": "Statistical and quantum models whose tensor contractions generate ensembles of discrete geometries.",
+  "route": "/wiki/random-tensor-models"
+}

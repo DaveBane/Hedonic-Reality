@@ -1,0 +1,6 @@
+{
+  "id": "quadratic-gravity",
+  "name": "Quadratic Gravity",
+  "definition": "A gravity theory that adds terms quadratic in spacetime curvature to the Einstein action.",
+  "route": "/wiki/quadratic-gravity"
+}

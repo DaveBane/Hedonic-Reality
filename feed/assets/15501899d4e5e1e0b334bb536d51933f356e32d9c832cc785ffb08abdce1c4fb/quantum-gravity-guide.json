@@ -1,0 +1,778 @@
+{
+  "terms": [
+    {
+      "id": "quantum-gravity",
+      "name": "Quantum Gravity",
+      "definition": "The field investigating how quantum theory and gravitational spacetime geometry fit together.",
+      "description": "When two quantum states describe different geometries, what determines the amplitude for a transition between them? The approaches below use different starting points, including fields, causal events, strings and boundary information. Some describe particular limits or supply mathematical tools. They do not all claim to give a complete microscopic theory.\n\nThe Observerse Unification Hypothesis proposes a common origin for these descriptions. Each entry separates the published framework from a specific test of that proposal.",
+      "status": "Research field"
+    },
+    {
+      "id": "causal-set-theory",
+      "name": "Causal Set Theory",
+      "definition": "A discrete approach in which elements represent spacetime events and a locally finite partial order records causal precedence.",
+      "description": "An interval contains finitely many intervening events. In suitable continuum approximations, counts estimate spacetime volume and long chains can estimate elapsed proper time.\n\nProposed connection to Hedonic Reality. A constituent and its composite can coexist. Try ordering assembly events by which outputs later events require. Test whether the resulting intervals give consistent estimates of both dimension and duration.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "regge-calculus",
+      "name": "Regge Calculus",
+      "definition": "A discrete formulation of general relativity that joins flat simplices and encodes curvature in angle deficits.",
+      "description": "On a triangulated surface, the angles around a vertex can sum to less than a full turn. In four dimensions the analogous curvature lies at triangles. Quantum versions assign amplitudes to such geometries.\n\nProposed connection to Hedonic Reality. Give neighboring observerse simplices consistent edge lengths. Calculate the deficit at a shared triangle and test whether it survives a change of triangulation. Face incidence alone leaves the lengths open.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "euclidean-dynamical-triangulations",
+      "name": "Euclidean Dynamical Triangulations",
+      "definition": "A path integral approach that sums over ways of joining standard simplices into Euclidean geometries.",
+      "description": "Changing the gluing changes the geometry even when edge lengths stay fixed. The number of possible gluings competes with their weights in the sum.\n\nProposed connection to Hedonic Reality. For a fixed observerse boundary, count inequivalent bulk fillings. Compare their typical depths after removing redundant descriptions, and check whether a preferred dimension emerges.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "causal-dynamical-triangulations",
+      "name": "Causal Dynamical Triangulations",
+      "definition": "A sum over triangulated spacetime histories with restrictions on how simplices can connect causally.",
+      "description": "In the standard foliated construction, simplices join successive spatial slices. One can measure how spatial volume varies across those slices in the resulting ensemble.\n\nProposed connection to Hedonic Reality. Treat successive observerse layers as candidate slices. Specify the allowed connections between layers and compare their volume profile with the profile obtained from unrestricted gluing. A rank by itself supplies no causal rule.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "canonical-quantum-gravity",
+      "name": "Canonical Quantum Gravity",
+      "definition": "A family of approaches that quantize gravitational variables on spatial slices subject to the constraints of general relativity.",
+      "description": "In quantum geometrodynamics, the Wheeler–DeWitt equation constrains a wavefunctional of spatial geometry. Describing change without an external time parameter leads to the problem of time.\n\nProposed connection to Hedonic Reality. Use observerse depth as a candidate internal clock. Compare the same observable at successive depths and check whether the prediction depends on an arbitrary choice of slicing.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "loop-quantum-gravity",
+      "name": "Loop Quantum Gravity",
+      "definition": "A canonical approach to quantum geometry in which states can be represented by labeled graphs called spin networks.",
+      "description": "Edges carry representations of SU(2). At nodes, invariant tensors combine the incident representations. These data enter the spectra of geometric operators such as area and volume.\n\nProposed connection to Hedonic Reality. A face lattice supplies adjacency. To recover a spin network, derive the edge labels and node tensors from quantum dependence, then compute the area of a surface crossing one edge.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "spin-foam-models",
+      "name": "Spin Foam Models",
+      "definition": "A covariant approach that assigns quantum amplitudes to labeled two-dimensional complexes interpolating between boundary spin networks.",
+      "description": "Faces and edges of the complex carry algebraic labels. Internal labels are summed over when calculating a transition amplitude for prescribed boundary data.\n\nProposed connection to Hedonic Reality. Represent two stages of assembly by boundary networks. Glue their histories along a shared state and check whether summing over intermediate labels reproduces the amplitude of the combined history.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "group-field-theory",
+      "name": "Group Field Theory",
+      "definition": "A quantum field theory on group variables in which field quanta can represent elementary pieces of geometry.",
+      "description": "In simplicial models, interactions specify how pieces glue together. Perturbative diagrams generate complexes that can carry spin foam amplitudes.\n\nProposed connection to Hedonic Reality. Specify one building block for a subobserverse and one interaction for gluing compatible blocks. Check whether the generated complexes obey the proposed constituent order and how repeated occurrences are counted.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "random-tensor-models",
+      "name": "Random Tensor Models",
+      "definition": "Statistical and quantum models whose tensor contractions generate ensembles of discrete geometries.",
+      "description": "Tensor indices encode ways to join building blocks. The dominant diagrams at large index size can select a particular geometry, including highly branched structures.\n\nProposed connection to Hedonic Reality. Measure layer sizes and graph distances in the dominant diagrams. A large branching degree alone cannot establish the spatial dimension of an observerse.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "loop-quantum-cosmology",
+      "name": "Loop Quantum Cosmology",
+      "definition": "A symmetry-reduced program applying loop quantization techniques to cosmological models.",
+      "description": "In widely studied homogeneous models, quantum corrections replace the classical big-bang singularity with a bounce. The result depends on the model and its quantization.\n\nProposed connection to Hedonic Reality. Compare a dynamical bounce with the observerse proposal for a boundary limit. A useful discriminator is the behavior of density and curvature at a finite reading of an internal clock.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "euclidean-quantum-gravity",
+      "name": "Euclidean Quantum Gravity",
+      "definition": "An approach that studies gravitational path integrals over positive-definite geometries.",
+      "description": "Boundary conditions specify what is held fixed as one sums over interior metrics. The conformal part of the gravitational action makes a naive real integral problematic.\n\nProposed connection to Hedonic Reality. Specify which observerse boundary data remain fixed across possible fillings. Derive a weight and show that the resulting sum is defined before interpreting it as a wavefunction.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "string-theory",
+      "name": "String Theory",
+      "definition": "A framework in which quantized one-dimensional strings have different particle excitations, including a massless spin-two state in the closed-string spectrum.",
+      "description": "A moving string traces a two-dimensional worldsheet. The consistency conditions on the worldsheet theory constrain the spacetime background. The spin-two state supplies a candidate graviton.\n\nProposed connection to Hedonic Reality. Construct a two-dimensional history from relations among observerses. A meaningful comparison would recover a massless spin-two excitation with gravitational couplings. A closed loop in a dependence graph alone does not imply that spectrum.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "m-theory",
+      "name": "M-Theory",
+      "definition": "A proposed framework relating superstring theories through dualities, with eleven-dimensional supergravity as a low-energy limit.",
+      "description": "The strong-coupling limit of type IIA string theory motivates an additional dimension. Extended objects include membranes and five-branes.\n\nProposed connection to Hedonic Reality. Test whether two different descriptions of one dependence structure yield matching spectra after a precise change of variables. An increase in face dimension alone does not establish an extra spacetime dimension.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "supergravity",
+      "name": "Supergravity",
+      "definition": "A family of gravitational field theories with local supersymmetry, relating the graviton to a spin-three-halves gravitino.",
+      "description": "Supergravity theories occur as low-energy limits of string and M-theory models. The symmetry links bosonic and fermionic fields.\n\nProposed connection to Hedonic Reality. Identify candidate bosonic and fermionic observables and derive transformations that close into the required local symmetry algebra. An order-reversing face duality by itself gives no such algebra.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "bfss-matrix-model",
+      "name": "BFSS Matrix Model",
+      "definition": "A proposal to describe a regime of M-theory using supersymmetric quantum mechanics of large matrices.",
+      "description": "Matrix blocks can describe separated objects. The interactions between blocks provide a test against long-distance gravitational physics.\n\nProposed connection to Hedonic Reality. Represent weakly coupled subobserverses by blocks of an operator. Derive the interaction between blocks and ask how it scales with their emergent separation.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "ikkt-matrix-model",
+      "name": "IKKT Matrix Model",
+      "definition": "A proposed nonperturbative formulation of type IIB string theory using a reduced supersymmetric matrix model.",
+      "description": "There is no prescribed spacetime lattice. The matrices and their correlations are studied for evidence of extended spacetime dimensions.\n\nProposed connection to Hedonic Reality. Compare dimensions inferred from matrix correlations with those inferred from the growth of neighborhoods in an observerse graph. Agreement would require a map between the two data sets.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "holographic-principle",
+      "name": "Holographic Principle",
+      "definition": "The idea that gravitational systems can admit a description in terms of boundary data, motivated by entropy bounds that scale with area.",
+      "description": "Covariant entropy bounds concern light-sheets associated with surfaces. A complete boundary description additionally needs a rule translating boundary data into bulk observables.\n\nProposed connection to Hedonic Reality. For an observerse face, separate the incidence structure of its boundary from the information stored there. Specify which bulk observables can be reconstructed and whether two distinct bulks could share the supplied data.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "holographic-tensor-networks",
+      "name": "Holographic Tensor Networks",
+      "definition": "Tensor networks that model how information about a bulk can be encoded in boundary degrees of freedom.",
+      "description": "A logical bulk operator can sometimes be represented on several boundary regions. Erasing a region tests which information the remaining boundary can recover.\n\nProposed connection to Hedonic Reality. Assign a map to each step from facets to their parent face. Remove one facet and determine whether the center can still be reconstructed, taking shared subfaces into account.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "celestial-holography",
+      "name": "Celestial Holography",
+      "definition": "A program that expresses scattering in asymptotically flat spacetime using conformal data on the celestial sphere.",
+      "description": "A change of basis can organize four-dimensional scattering amplitudes as two-dimensional correlators. The celestial sphere labels asymptotic null directions.\n\nProposed connection to Hedonic Reality. Clarify how a bounded observer’s sky could approach asymptotic data. A first test is whether directions and energies reconstructed from a boundary transform correctly under boosts.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "gravity-from-entanglement",
+      "name": "Gravity from Entanglement",
+      "definition": "A research program asking how gravitational geometry and dynamics can follow from quantum entanglement.",
+      "description": "For suitable holographic conformal field theories, the entanglement first law for ball-shaped regions constrains small perturbations of anti-de Sitter geometry through the linearized Einstein equations.\n\nProposed connection to Hedonic Reality. Perturb a boundary dependence structure slightly. Calculate changes of entropy for overlapping regions and test whether one consistent bulk metric perturbation explains them all.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "thermodynamic-gravity",
+      "name": "Thermodynamic Gravity",
+      "definition": "An approach that derives gravitational field equations from thermodynamic relations for horizons.",
+      "description": "Jacobson’s argument imposes a heat–entropy relation on local causal horizons with entropy proportional to area. It recovers Einstein’s equation under those assumptions.\n\nProposed connection to Hedonic Reality. Define energy flux and temperature for a local observerse horizon. Check whether the same proportionality constant relates area and entropy for different observers.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "entropic-gravity",
+      "name": "Entropic Gravity",
+      "definition": "A proposal that gravitational attraction can arise as an effective force associated with changes in entropy.",
+      "description": "In Verlinde’s construction a displacement changes the entropy assigned to a screen. Additional assumptions about temperature and energy enter the force law.\n\nProposed connection to Hedonic Reality. Specify the entropy of a dependence structure as a function of displacement. Test the direction and distance dependence of the resulting force before connecting it to hedonic value.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "gravity-as-an-effective-field-theory",
+      "name": "Gravity as an Effective Field Theory",
+      "definition": "A low-energy treatment of general relativity that organizes quantum corrections by powers of energy and momentum.",
+      "description": "Some long-distance corrections follow from the low-energy fields and symmetries even when microscopic dynamics are unknown.\n\nProposed connection to Hedonic Reality. Derive the interaction between two slowly moving sources from an observerse model. The Newtonian limit and its leading quantum corrections give independent checks.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "asymptotic-safety-in-quantum-gravity",
+      "name": "Asymptotic Safety in Quantum Gravity",
+      "definition": "The proposal that gravitational couplings approach an interacting fixed point at high energies with finitely many independent parameters needed for predictions.",
+      "description": "A renormalization group flow compares effective descriptions at different resolutions. The fixed point concerns dimensionless couplings as the resolution changes.\n\nProposed connection to Hedonic Reality. Define coarse-graining on the observerse bulk and follow dimensionless observables across scales. With a finite depth bound, one can test approximate scaling over a finite range. An exact ultraviolet limit needs a separate argument.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "horava-lifshitz-gravity",
+      "name": "Hořava–Lifshitz Gravity",
+      "definition": "An approach allowing time and space to scale differently at short distances, with a preferred foliation.",
+      "description": "Higher spatial derivatives modify short-distance behavior while the theory controls the order of time derivatives. Recovering approximate Lorentz symmetry at accessible energies is a key issue.\n\nProposed connection to Hedonic Reality. Ask whether the proposed layers select a physical slicing or only organize one observation. A physical slicing would need quantitative limits on any preferred-frame effects.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "quadratic-gravity",
+      "name": "Quadratic Gravity",
+      "definition": "A gravity theory that adds terms quadratic in spacetime curvature to the Einstein action.",
+      "description": "These terms can improve high-energy behavior. In standard perturbative formulations an additional spin-two mode poses a problem for unitarity.\n\nProposed connection to Hedonic Reality. If coarse-graining the observerse induces curvature corrections, compute their coefficients and the propagating modes. Test the sign of each mode’s contribution.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "noncommutative-geometry-and-gravity",
+      "name": "Noncommutative Geometry and Gravity",
+      "definition": "A framework describing geometry through an algebra of observables and operators that encode metric information.",
+      "description": "In the spectral action approach, information about a Dirac operator enters a candidate physical action. An algebra alone leaves much of the geometry unspecified.\n\nProposed connection to Hedonic Reality. Start with the operator algebra of a quantum dependence structure. Construct a candidate distance operator and compare the resulting distances with observerse transformation distances.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "twistor-theory",
+      "name": "Twistor Theory",
+      "definition": "A geometric framework that describes spacetime and fields through complex geometry closely tied to light rays.",
+      "description": "In the nonlinear graviton construction, suitable complex geometries encode a restricted class of self-dual gravitational solutions. Extending this to a complete quantum theory is a separate problem.\n\nProposed connection to Hedonic Reality. Recover a family of null directions and their incidence relations from observerse data. Gravitational self-duality and reversal of a face order have different mathematical meanings.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "shape-dynamics",
+      "name": "Shape Dynamics",
+      "definition": "A reformulation of gravitational dynamics emphasizing spatial conformal geometry and a different treatment of time slicing.",
+      "description": "In appropriate sectors it trades the freedom to refoliate spacetime for a local spatial symmetry. Its classical relation to general relativity motivates work on quantization.\n\nProposed connection to Hedonic Reality. Separate observable ratios of distances from the overall scale of an observerse. Test which quantities survive a local change of scale and which require a clock.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "causal-fermion-systems",
+      "name": "Causal Fermion Systems",
+      "definition": "A framework in which a measure on a space of operators determines spacetime points and their relations.",
+      "description": "Spectral properties of products of operators distinguish causal types. A variational principle constrains which measures occur.\n\nProposed connection to Hedonic Reality. Map observerse boundary states to operators. Check whether the resulting causal classifications agree with predictions obtained from assembly events.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "general-boundary-formulation",
+      "name": "General Boundary Formulation",
+      "definition": "A formulation of quantum theory that assigns states to boundaries and amplitudes to regions.",
+      "description": "Rather than requiring an initial and final spatial slice, the framework can describe a region through its entire boundary. Joining regions requires compatible amplitudes on the shared part.\n\nProposed connection to Hedonic Reality. Take two observerse faces sharing a subface. Specify its state space, contract the common data once and check that the resulting amplitude is independent of the order of gluing.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "decoherent-histories",
+      "name": "Decoherent Histories",
+      "definition": "A framework assigning probabilities to collections of alternative histories when interference between the alternatives is sufficiently suppressed.",
+      "description": "In quantum cosmology the histories can include the geometry itself. Coarse-graining groups detailed histories into alternatives for which interference can be tested.\n\nProposed connection to Hedonic Reality. Group observerse chains by recorded outcomes. Calculate interference between groups before assigning classical probabilities. Sharing an endpoint does not guarantee decoherence.",
+      "status": "Quantum gravity research"
+    },
+    {
+      "id": "string-field-theory",
+      "name": "String Field Theory",
+      "definition": "A formulation in which a field describes configurations of strings and interaction terms describe processes including splitting and joining.",
+      "description": "It supplies tools for studying string dynamics beyond on-shell scattering states. Gauge consistency restricts which interaction rules work.\n\nProposed connection to Hedonic Reality. Test whether observerse merging can define a consistent interaction on a space of states. Counting incoming edges specifies no interaction amplitude by itself.",
+      "status": "Quantum gravity research"
+    }
+  ],
+  "related": {
+    "quantum-gravity": [
+      "observerse-unification-hypothesis",
+      "observerse-face",
+      "center-out-observerse-growth",
+      "cosmic-mera"
+    ],
+    "causal-set-theory": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "obserposet",
+      "observerse-worldline",
+      "regge-calculus"
+    ],
+    "regge-calculus": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "simplicial-observerse",
+      "causal-set-theory",
+      "euclidean-dynamical-triangulations"
+    ],
+    "euclidean-dynamical-triangulations": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "simplicial-observerse-hypothesis",
+      "regge-calculus",
+      "causal-dynamical-triangulations"
+    ],
+    "causal-dynamical-triangulations": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-foliation",
+      "historical-layering",
+      "euclidean-dynamical-triangulations"
+    ],
+    "canonical-quantum-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-wavefunction",
+      "observerse-deepening",
+      "loop-quantum-gravity"
+    ],
+    "loop-quantum-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "quantum-dependence-structure",
+      "observerse-face",
+      "canonical-quantum-gravity",
+      "spin-foam-models"
+    ],
+    "spin-foam-models": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-chain",
+      "loop-quantum-gravity",
+      "group-field-theory"
+    ],
+    "group-field-theory": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "subobserverse",
+      "leibnizian-quotient",
+      "spin-foam-models",
+      "random-tensor-models"
+    ],
+    "random-tensor-models": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-branching-degree",
+      "observerse-rank-distribution",
+      "group-field-theory",
+      "loop-quantum-cosmology"
+    ],
+    "loop-quantum-cosmology": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "hyperbolic-big-bang-hypothesis",
+      "random-tensor-models",
+      "euclidean-quantum-gravity"
+    ],
+    "euclidean-quantum-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-wavefunction-reconstruction-conjecture",
+      "loop-quantum-cosmology"
+    ],
+    "string-theory": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "cosmic-mera",
+      "m-theory"
+    ],
+    "m-theory": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "symmetries-of-reality",
+      "string-theory",
+      "supergravity"
+    ],
+    "supergravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "symmetry-group-of-reality",
+      "m-theory",
+      "bfss-matrix-model"
+    ],
+    "bfss-matrix-model": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-distance",
+      "supergravity",
+      "ikkt-matrix-model"
+    ],
+    "ikkt-matrix-model": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-dimension",
+      "bfss-matrix-model",
+      "string-field-theory"
+    ],
+    "holographic-principle": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "boundism",
+      "cosmic-mera",
+      "ads-cft-duality"
+    ],
+    "holographic-tensor-networks": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "cosmic-mera",
+      "quantum-dependence-structure",
+      "ads-cft-duality",
+      "celestial-holography"
+    ],
+    "celestial-holography": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-center",
+      "holographic-tensor-networks",
+      "gravity-from-entanglement"
+    ],
+    "gravity-from-entanglement": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "quantum-dependence-structure",
+      "entanglement-dependence",
+      "celestial-holography",
+      "thermodynamic-gravity"
+    ],
+    "thermodynamic-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-center",
+      "gravity-from-entanglement",
+      "entropic-gravity"
+    ],
+    "entropic-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "hedonic-gravity",
+      "thermodynamic-gravity"
+    ],
+    "gravity-as-an-effective-field-theory": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "hedonic-gravity",
+      "asymptotic-safety-in-quantum-gravity"
+    ],
+    "asymptotic-safety-in-quantum-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-coarsening",
+      "fixed-point-reality-theory",
+      "gravity-as-an-effective-field-theory",
+      "horava-lifshitz-gravity"
+    ],
+    "horava-lifshitz-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-foliation",
+      "asymptotic-safety-in-quantum-gravity",
+      "quadratic-gravity"
+    ],
+    "quadratic-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-coarsening",
+      "horava-lifshitz-gravity"
+    ],
+    "noncommutative-geometry-and-gravity": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-distance",
+      "quantum-dependence-structure",
+      "twistor-theory"
+    ],
+    "twistor-theory": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "reality-self-duality-conjecture",
+      "noncommutative-geometry-and-gravity",
+      "shape-dynamics"
+    ],
+    "shape-dynamics": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-foliation",
+      "twistor-theory",
+      "causal-fermion-systems"
+    ],
+    "causal-fermion-systems": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "quantum-dependence-structure",
+      "shape-dynamics",
+      "general-boundary-formulation"
+    ],
+    "general-boundary-formulation": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-face",
+      "causal-fermion-systems",
+      "decoherent-histories"
+    ],
+    "decoherent-histories": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-chain",
+      "general-boundary-formulation"
+    ],
+    "string-field-theory": [
+      "quantum-gravity",
+      "observerse-unification-hypothesis",
+      "observerse-merging-degree",
+      "ikkt-matrix-model"
+    ]
+  },
+  "groups": {
+    "Order and discrete spacetime": [
+      [
+        "causal-set-theory",
+        "Causal Set Theory"
+      ],
+      [
+        "regge-calculus",
+        "Regge Calculus"
+      ],
+      [
+        "euclidean-dynamical-triangulations",
+        "Euclidean Dynamical Triangulations"
+      ],
+      [
+        "causal-dynamical-triangulations",
+        "Causal Dynamical Triangulations"
+      ]
+    ],
+    "Quantum states and histories of geometry": [
+      [
+        "canonical-quantum-gravity",
+        "Canonical Quantum Gravity"
+      ],
+      [
+        "loop-quantum-gravity",
+        "Loop Quantum Gravity"
+      ],
+      [
+        "spin-foam-models",
+        "Spin Foam Models"
+      ],
+      [
+        "group-field-theory",
+        "Group Field Theory"
+      ],
+      [
+        "random-tensor-models",
+        "Random Tensor Models"
+      ],
+      [
+        "loop-quantum-cosmology",
+        "Loop Quantum Cosmology"
+      ],
+      [
+        "euclidean-quantum-gravity",
+        "Euclidean Quantum Gravity"
+      ]
+    ],
+    "Strings, branes and matrices": [
+      [
+        "string-theory",
+        "String Theory"
+      ],
+      [
+        "m-theory",
+        "M-Theory"
+      ],
+      [
+        "supergravity",
+        "Supergravity"
+      ],
+      [
+        "bfss-matrix-model",
+        "BFSS Matrix Model"
+      ],
+      [
+        "ikkt-matrix-model",
+        "IKKT Matrix Model"
+      ],
+      [
+        "string-field-theory",
+        "String Field Theory"
+      ]
+    ],
+    "Holography and emergent gravity": [
+      [
+        "holographic-principle",
+        "Holographic Principle"
+      ],
+      [
+        "ads-cft-duality",
+        "AdS/CFT Duality"
+      ],
+      [
+        "holographic-tensor-networks",
+        "Holographic Tensor Networks"
+      ],
+      [
+        "celestial-holography",
+        "Celestial Holography"
+      ],
+      [
+        "gravity-from-entanglement",
+        "Gravity from Entanglement"
+      ],
+      [
+        "thermodynamic-gravity",
+        "Thermodynamic Gravity"
+      ],
+      [
+        "entropic-gravity",
+        "Entropic Gravity"
+      ]
+    ],
+    "Quantum fields and short-distance behavior": [
+      [
+        "gravity-as-an-effective-field-theory",
+        "Gravity as an Effective Field Theory"
+      ],
+      [
+        "asymptotic-safety-in-quantum-gravity",
+        "Asymptotic Safety in Quantum Gravity"
+      ],
+      [
+        "horava-lifshitz-gravity",
+        "Hořava–Lifshitz Gravity"
+      ],
+      [
+        "quadratic-gravity",
+        "Quadratic Gravity"
+      ]
+    ],
+    "Alternative geometric formulations": [
+      [
+        "noncommutative-geometry-and-gravity",
+        "Noncommutative Geometry and Gravity"
+      ],
+      [
+        "twistor-theory",
+        "Twistor Theory"
+      ],
+      [
+        "shape-dynamics",
+        "Shape Dynamics"
+      ],
+      [
+        "causal-fermion-systems",
+        "Causal Fermion Systems"
+      ],
+      [
+        "general-boundary-formulation",
+        "General Boundary Formulation"
+      ],
+      [
+        "decoherent-histories",
+        "Decoherent Histories"
+      ]
+    ]
+  },
+  "info": {
+    "causal-set-theory": {
+      "ref": "1903.11544",
+      "test": "A constituent and its composite can coexist. Try ordering assembly events by which outputs later events require. Test whether the resulting intervals give consistent estimates of both dimension and duration."
+    },
+    "regge-calculus": {
+      "ref": "gr-qc/9805049",
+      "test": "Give neighboring observerse simplices consistent edge lengths. Calculate the deficit at a shared triangle and test whether it survives a change of triangulation. Face incidence alone leaves the lengths open."
+    },
+    "euclidean-dynamical-triangulations": {
+      "ref": "gr-qc/9805049",
+      "test": "For a fixed observerse boundary, count inequivalent bulk fillings. Compare their typical depths after removing redundant descriptions, and check whether a preferred dimension emerges."
+    },
+    "causal-dynamical-triangulations": {
+      "ref": "1905.08669",
+      "test": "Treat successive observerse layers as candidate slices. Specify the allowed connections between layers and compare their volume profile with the profile obtained from unrestricted gluing. A rank by itself supplies no causal rule."
+    },
+    "canonical-quantum-gravity": {
+      "ref": "0812.0295",
+      "test": "Use observerse depth as a candidate internal clock. Compare the same observable at successive depths and check whether the prediction depends on an arbitrary choice of slicing."
+    },
+    "loop-quantum-gravity": {
+      "ref": "2104.04394",
+      "test": "A face lattice supplies adjacency. To recover a spin network, derive the edge labels and node tensors from quantum dependence, then compute the area of a surface crossing one edge."
+    },
+    "spin-foam-models": {
+      "ref": "gr-qc/0301113",
+      "test": "Represent two stages of assembly by boundary networks. Glue their histories along a shared state and check whether summing over intermediate labels reproduces the amplitude of the combined history."
+    },
+    "group-field-theory": {
+      "ref": "gr-qc/0512048",
+      "test": "Specify one building block for a subobserverse and one interaction for gluing compatible blocks. Check whether the generated complexes obey the proposed constituent order and how repeated occurrences are counted."
+    },
+    "random-tensor-models": {
+      "ref": "2401.13510",
+      "test": "Measure layer sizes and graph distances in the dominant diagrams. A large branching degree alone cannot establish the spatial dimension of an observerse."
+    },
+    "loop-quantum-cosmology": {
+      "ref": "1108.0893",
+      "test": "Compare a dynamical bounce with the observerse proposal for a boundary limit. A useful discriminator is the behavior of density and curvature at a finite reading of an internal clock."
+    },
+    "euclidean-quantum-gravity": {
+      "ref": "gr-qc/9710114",
+      "test": "Specify which observerse boundary data remain fixed across possible fillings. Derive a weight and show that the resulting sum is defined before interpreting it as a wavefunction."
+    },
+    "string-theory": {
+      "ref": "0908.0333",
+      "test": "Construct a two-dimensional history from relations among observerses. A meaningful comparison would recover a massless spin-two excitation with gravitational couplings. A closed loop in a dependence graph alone does not imply that spectrum."
+    },
+    "m-theory": {
+      "ref": "hep-th/9503124",
+      "test": "Test whether two different descriptions of one dependence structure yield matching spectra after a precise change of variables. An increase in face dimension alone does not establish an extra spacetime dimension."
+    },
+    "supergravity": {
+      "ref": "1112.3502",
+      "test": "Identify candidate bosonic and fermionic observables and derive transformations that close into the required local symmetry algebra. An order-reversing face duality by itself gives no such algebra."
+    },
+    "bfss-matrix-model": {
+      "ref": "hep-th/9610043",
+      "test": "Represent weakly coupled subobserverses by blocks of an operator. Derive the interaction between blocks and ask how it scales with their emergent separation."
+    },
+    "ikkt-matrix-model": {
+      "ref": "hep-th/9612115",
+      "test": "Compare dimensions inferred from matrix correlations with those inferred from the growth of neighborhoods in an observerse graph. Agreement would require a map between the two data sets."
+    },
+    "holographic-principle": {
+      "ref": "hep-th/0203101",
+      "test": "For an observerse face, separate the incidence structure of its boundary from the information stored there. Specify which bulk observables can be reconstructed and whether two distinct bulks could share the supplied data."
+    },
+    "holographic-tensor-networks": {
+      "ref": "1503.06237",
+      "test": "Assign a map to each step from facets to their parent face. Remove one facet and determine whether the center can still be reconstructed, taking shared subfaces into account."
+    },
+    "celestial-holography": {
+      "ref": "2606.24285",
+      "test": "Clarify how a bounded observer’s sky could approach asymptotic data. A first test is whether directions and energies reconstructed from a boundary transform correctly under boosts."
+    },
+    "gravity-from-entanglement": {
+      "ref": "1312.7856",
+      "test": "Perturb a boundary dependence structure slightly. Calculate changes of entropy for overlapping regions and test whether one consistent bulk metric perturbation explains them all."
+    },
+    "thermodynamic-gravity": {
+      "ref": "gr-qc/9504004",
+      "test": "Define energy flux and temperature for a local observerse horizon. Check whether the same proportionality constant relates area and entropy for different observers."
+    },
+    "entropic-gravity": {
+      "ref": "1001.0785",
+      "test": "Specify the entropy of a dependence structure as a function of displacement. Test the direction and distance dependence of the resulting force before connecting it to hedonic value."
+    },
+    "gravity-as-an-effective-field-theory": {
+      "ref": "gr-qc/9405057",
+      "test": "Derive the interaction between two slowly moving sources from an observerse model. The Newtonian limit and its leading quantum corrections give independent checks."
+    },
+    "asymptotic-safety-in-quantum-gravity": {
+      "ref": "2302.14152",
+      "test": "Define coarse-graining on the observerse bulk and follow dimensionless observables across scales. With a finite depth bound, one can test approximate scaling over a finite range. An exact ultraviolet limit needs a separate argument."
+    },
+    "horava-lifshitz-gravity": {
+      "ref": "0901.3775",
+      "test": "Ask whether the proposed layers select a physical slicing or only organize one observation. A physical slicing would need quantitative limits on any preferred-frame effects."
+    },
+    "quadratic-gravity": {
+      "ref": "1804.09944",
+      "test": "If coarse-graining the observerse induces curvature corrections, compute their coefficients and the propagating modes. Test the sign of each mode’s contribution."
+    },
+    "noncommutative-geometry-and-gravity": {
+      "ref": "1004.0464",
+      "test": "Start with the operator algebra of a quantum dependence structure. Construct a candidate distance operator and compare the resulting distances with observerse transformation distances."
+    },
+    "twistor-theory": {
+      "ref": "1704.07464",
+      "test": "Recover a family of null directions and their incidence relations from observerse data. Gravitational self-duality and reversal of a face order have different mathematical meanings."
+    },
+    "shape-dynamics": {
+      "ref": "1302.6264",
+      "test": "Separate observable ratios of distances from the overall scale of an observerse. Test which quantities survive a local change of scale and which require a clock."
+    },
+    "causal-fermion-systems": {
+      "ref": "2411.06450",
+      "test": "Map observerse boundary states to operators. Check whether the resulting causal classifications agree with predictions obtained from assembly events."
+    },
+    "general-boundary-formulation": {
+      "ref": "hep-th/0306025",
+      "test": "Take two observerse faces sharing a subface. Specify its state space, contract the common data once and check that the resulting amplitude is independent of the order of gluing."
+    },
+    "decoherent-histories": {
+      "ref": "gr-qc/9304006",
+      "test": "Group observerse chains by recorded outcomes. Calculate interference between groups before assigning classical probabilities. Sharing an endpoint does not guarantee decoherence."
+    },
+    "string-field-theory": {
+      "ref": "2405.19421",
+      "test": "Test whether observerse merging can define a consistent interaction on a space of states. Counting incoming edges specifies no interaction amplitude by itself."
+    },
+    "ads-cft-duality": {
+      "ref": "hep-th/9711200",
+      "test": "Choose one bulk observable and reconstruct it from boundary data in two ways. To apply the result to an observerse, specify which boundary conditions reproduce the anti-de Sitter setting and which would change for a cosmic horizon."
+    }
+  },
+  "notes": [
+    "A face and its boundary",
+    "For a face F, the interval from the empty face through F contains the whole face lattice of F. Its nonempty proper faces describe the boundary. The facets sit one dimension below F and meet along shared subfaces. The lattice records how they fit together. Lengths, angles and physical distances need extra data.",
+    "From a square to a cube",
+    "Choose one square facet of a cube. Its four vertices, four edges and the square itself survive in the larger interval. The cube adds four vertices, eight edges, five other square faces and the cube itself. Only the cube occupies the new highest rank. The other additions fill earlier ranks.",
+    "A candidate rule for the center",
+    "In the proposed observerse model, combine data from all facets, requiring agreement on shared subfaces. A successful coarse-graining rule would produce one state for F and give the same result for every allowed order of assembly. The combinatorial join gives F, but leaves this physical map unspecified.",
+    "From rank to a time layer",
+    "For a retained face X, count its depth from F by the rank difference r(F) − r(X). Passing to a face that covers F increases that depth by one. This supplies an ordering of layers. Identifying each layer with a cosmic time requires an independent clock and a causal rule."
+  ]
+}

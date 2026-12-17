@@ -1,0 +1,6 @@
+{
+  "id": "spin-foam-models",
+  "name": "Spin Foam Models",
+  "definition": "A covariant approach that assigns quantum amplitudes to labeled two-dimensional complexes interpolating between boundary spin networks.",
+  "route": "/wiki/spin-foam-models"
+}
