@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Discernism",
+    "summary": "Every observation is relatively discernible, and observations are related through discernments.",
+    "route": "/wiki/discernism",
+    "action": "Updated",
+    "date": "2026-12-16",
+    "asset": "/discernism-relations.json",
+    "sha256": "f1f6761b1f2b0fb319bcdcf85de5f4fbba377b589855f3846cc84da6e6fce056"
+  },
+  {
+    "category": "Terms",
     "title": "Hedonic Reality",
     "summary": "Reality is the complete structure of mathematics. Under the Polytopal Reality Conjecture, the faces of the Reality Polytope represent all observerses and face inclusion records their constituent relations.",
     "route": "/wiki/hedonic-reality",

@@ -1,0 +1,31 @@
+{
+  "id": "discernism",
+  "name": "Discernism",
+  "domain": "hedohedral-geometry",
+  "definition": "Every observation is relatively discernible, and observations are related through discernments.",
+  "description": "The Axiom of Discernibility expresses the principle as “Reality is the structure of observable discernments.” Discernism is one of the four principles of the Axiom of Reality.\n\nA discernment is an observable distinction between alternatives in a given observational context. The pattern of which alternatives can be distinguished, and which distinctions can be made together, gives discernments structure.\n\nAny two distinct observerses must be observably discernible. For each distinct pair, some observational context distinguishes them. This is the observerse identity criterion associated with the Axiom of Discernibility.\n\nThe proposed derivation from discernments runs from discernments to weak orders, submodularity, generalized permutohedra, Permutohedonism, and physics. Deriving a weak order on alternatives from the structure of discernments is an open step. The program asks whether each step is uniquely forced.\n\nIntegration can introduce a discernible relation even when the isolated constituents are indiscernible. A proposed example must specify which observable comparison detects that relation.\n\nIn a quantum description, discernibility may appear as different measurement-outcome probabilities. It does not require certain identification of every pair of states in a single measurement.",
+  "status": "Foundational philosophical proposal",
+  "related": [
+    "dual-distinguishability",
+    "relational-differentiation-hypothesis",
+    "leibniz-transformation",
+    "permutohedonism",
+    "dependencism",
+    "correlationism",
+    "observational-invariance",
+    "observerse",
+    "axiomatic-monism",
+    "identity-of-indiscernibles",
+    "axiom-of-single-flip-discernibility",
+    "hierarchical-discernibility",
+    "xor-ontology",
+    "axiom-of-reality",
+    "boundism",
+    "idealism"
+  ],
+  "route": "/wiki/discernism",
+  "equation": null,
+  "sources": [],
+  "inventionDate": null,
+  "image": null
+}
