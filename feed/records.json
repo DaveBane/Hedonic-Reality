@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Hedonic Reality",
+    "summary": "Reality is the complete structure of mathematics. Under the Polytopal Reality Conjecture, the faces of the Reality Polytope represent all observerses and face inclusion records their constituent relations.",
+    "route": "/wiki/hedonic-reality",
+    "action": "Updated",
+    "date": "2026-12-16",
+    "asset": "/hedonic-reality-mathematics.json",
+    "sha256": "c659a81af19daefbec5a8fd37c3d7044bc245ed7c4ec386b87dc0358751d95bd"
+  },
+  {
+    "category": "Terms",
     "title": "Observation–Proof Duality",
     "summary": "The conjecture that every observation is a constructive proof of its own existence, every realizable proof corresponds to an observation, and the correspondence preserves the order relations of Obserspace and Proofspace in both directions.",
     "route": "/wiki/observation-proof-duality",

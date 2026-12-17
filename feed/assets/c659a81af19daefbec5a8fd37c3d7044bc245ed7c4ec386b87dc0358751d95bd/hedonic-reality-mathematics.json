@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-16",
+  "terms": [
+    {
+      "id": "hedonic-reality",
+      "name": "Hedonic Reality",
+      "domain": "hedonic-reality",
+      "definition": "Hedonic Reality is David Banik’s proposed theory of everything. Reality is the complete structure of mathematics. In an observerse, the observer and the universe they experience form one conscious whole.",
+      "description": "Axiom of Reality: Reality is the structure of all discernible bounded observable dependence. Its four principles are Dependencism, Discernism, Boundism, and Idealism.\n\nThe Polytopal Reality Conjecture assigns each observerse a unique face of the Reality Polytope and each face a unique observerse. One observerse is a constituent of another exactly when its face lies within the other’s face. If the conjecture holds, the complete structure of mathematics has this same face lattice. The greatest observation corresponds to the whole polytope as a single face. The lattice describes all observations and their relations.\n\nThe theory takes fundamental relations to be discrete. Ultrafiniteness and whether entanglement accounts for all physical dependence remain open questions.\n\nThe framework identifies every admissible quantum dependence structure with an observerse bearing a hedohedron–observohedron dual pair. Hedonic amplitudes are proposed to govern observerse evolution. How to assign those amplitudes and derive an observer measure from them remains open. The Law of Maximal Hedonic Action and universal evolutionary convergence toward Trons are proposed dynamical consequences.",
+      "equation": null,
+      "sources": [
+        {
+          "sourceId": "hedonic-reality-textbook",
+          "location": "Preface; PDF pp. 8–9, 88"
+        }
+      ],
+      "related": [
+        "observerse",
+        "reality-polytope",
+        "polytopal-reality-conjecture",
+        "obserspace",
+        "hedohedron",
+        "hedodynamics",
+        "tron-theory",
+        "hedonic-amplitudes",
+        "fixed-point-reality-theory",
+        "quantum-dependence-structure",
+        "dependencism",
+        "discernism",
+        "discretism",
+        "ultrafinitism",
+        "combinatorial-obserbit",
+        "axiomatic-monism",
+        "axiom-of-reality",
+        "boundism",
+        "idealism"
+      ],
+      "status": "Proposed framework",
+      "inventionDate": null,
+      "inventionDateStatus": "Not established by the inspected manuscripts",
+      "route": "/wiki/hedonic-reality",
+      "image": "/brand/hedonic-reality-logo-20261024.jpg",
+      "imageHint": "Cosmic system diagram"
+    }
+  ]
+}
