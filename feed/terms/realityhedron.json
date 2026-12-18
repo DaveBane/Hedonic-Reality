@@ -1,0 +1,6 @@
+{
+  "id": "realityhedron",
+  "name": "Realityhedron",
+  "definition": "A hypothetical convex polytope whose faces, ordered by inclusion, reproduce the canonical obserposet of Obserspace.",
+  "route": "/wiki/realityhedron"
+}

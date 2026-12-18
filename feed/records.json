@@ -1,5 +1,35 @@
 [
   {
+    "category": "Models",
+    "title": "Obserspace",
+    "summary": "Select a face on the rotating Realityhedron, inspect its bulk and boundary, and play any of the 144 maximal chains in the 3D permutohedron’s face lattice. Compare three other solids.",
+    "route": "/obserspace",
+    "action": "Updated",
+    "date": "2026-12-18",
+    "asset": "/obserspace-face-lattices.json",
+    "sha256": "3ed34adbad7818c1dd3d4b400c1006722c2d058f284a7a4ff50324fbbc249f7c"
+  },
+  {
+    "category": "Terms",
+    "title": "Realityhedron",
+    "summary": "A hypothetical convex polytope whose faces, ordered by inclusion, reproduce the canonical obserposet of Obserspace.",
+    "route": "/wiki/realityhedron",
+    "action": "Renamed",
+    "date": "2026-12-18",
+    "asset": "/realityhedron-lexicon.json",
+    "sha256": "6afb1a608dde9ebd86d7efe7865617c3e7088d90eb12d0bfb000006c9037df8f"
+  },
+  {
+    "category": "Terms",
+    "title": "Permutohedronism",
+    "summary": "The philosophical doctrine that reality has the mathematical structure of a generalized permutohedron.",
+    "route": "/wiki/permutohedronism",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/realityhedron-lexicon.json",
+    "sha256": "6afb1a608dde9ebd86d7efe7865617c3e7088d90eb12d0bfb000006c9037df8f"
+  },
+  {
     "category": "Terms",
     "title": "Observer Locus",
     "summary": "Observer Locus now includes the geometric center and the hypothesis that it uniquely maximizes informational integration.",

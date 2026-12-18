@@ -1,0 +1,72 @@
+{
+  "terms": [
+    {
+      "id": "realityhedron",
+      "name": "Realityhedron",
+      "domain": "hedohedral-geometry",
+      "definition": "A hypothetical convex polytope whose faces, ordered by inclusion, reproduce the canonical obserposet of Obserspace.",
+      "description": "The Polytopal Reality Conjecture assigns one observerse to every face, including the empty face and the whole Realityhedron. Face inclusion records which observerses are constituents of others. Many shapes can share a face lattice, so this order alone leaves lengths, angles and conscious volume undetermined.\n\nThe Permutohedral Reality Conjecture makes a more specific proposal. A single submodular dependence function generates the Realityhedron as a generalized permutohedron. The three-dimensional permutohedron in the Obserspace model illustrates this possibility. The actual dimension and the dependence function remain open questions.\n\nGeometric symmetries induce permutations of faces that preserve inclusion. Central inversion, when present, pairs opposite faces of equal dimension. A self-duality reverses inclusion and pairs complementary ranks.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "face-lattice",
+        "symmetries-of-reality",
+        "reality-self-duality-conjecture",
+        "polytopal-reality-conjecture",
+        "obserspace",
+        "observerse-face",
+        "reality-dimension",
+        "permutohedral-reality-conjecture",
+        "permutohedronism"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/realityhedron",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    },
+    {
+      "id": "permutohedronism",
+      "name": "Permutohedronism",
+      "domain": "hedohedral-geometry",
+      "definition": "The philosophical doctrine that reality has the mathematical structure of a generalized permutohedron.",
+      "description": "Permutohedronism identifies a single global object, the Realityhedron. The Permutohedral Reality Conjecture gives this doctrine a mathematical test. Can a dependence function constructed independently of the desired face order generate exactly the constituent relations of Obserspace?\n\nThe Hopf monoid of generalized permutohedra describes how members of this family combine and split. Choosing one member to represent reality is a separate step.\n\nPermutohedronism concerns the geometry itself. Permutohedonism also asks how that geometry could encode conscious organization and hedonic value. Assigning value or a purpose to the geometry requires additional assumptions.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realityhedron",
+        "permutohedral-reality-conjecture",
+        "permutohedonism",
+        "generalized-permutohedron",
+        "polytopal-reality-conjecture",
+        "submodular-base-polytope",
+        "hopf-monoid-of-generalized-permutohedra"
+      ],
+      "status": "Philosophical doctrine",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/permutohedronism",
+      "image": null
+    }
+  ],
+  "formulations": {
+    "realityhedron": {
+      "label": "Proposed correspondence with Obserspace",
+      "equations": [
+        "\\varphi:(\\mathcal O,\\preceq)\\xrightarrow{\\sim}(\\mathcal F(P_R),\\subseteq)",
+        "A\\preceq B\\iff\\varphi(A)\\subseteq\\varphi(B)"
+      ],
+      "note": "P_R denotes the Realityhedron. Its face lattice includes the empty face and the entire polytope. The proposed bijection φ matches the constituent order in both directions. A separate function assigns conscious volume to each observerse."
+    },
+    "permutohedronism": {
+      "label": "Proposed geometric realization",
+      "equations": [
+        "f(\\varnothing)=0,\\quad f:2^E\\to\\mathbb R",
+        "f(A)+f(B)\\ge f(A\\cup B)+f(A\\cap B)",
+        "P_R=B(f)=\\{x\\in\\mathbb R^E:x(E)=f(E),\\ x(S)\\le f(S)\\ \\forall S\\subseteq E\\}"
+      ],
+      "note": "E is a finite label set and x(S) sums the coordinates indexed by S. The inequality holds for all subsets A and B. It makes B(f) a generalized permutohedron. For example, on four labels, taking f(S) = k(9 − k)/2 for k = |S| produces the convex hull of all permutations of (1, 2, 3, 4). The coordinates sum to ten. Swapping the first coordinate with each of the other three gives three independent directions, so the affine hull is that three-dimensional hyperplane."
+    }
+  }
+}
