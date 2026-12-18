@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Holographic Quantum Integrated Information Theory",
+    "summary": "A proposed theory of consciousness in which the bulk of an observerse integrates quantum information distributed across its boundary into a unified observation at the observer locus.",
+    "route": "/wiki/holographic-quantum-integrated-information-theory",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observer-locus.json",
+    "sha256": "e0123351697c767605de6c86f87ff609f8db6cb62c182d2dfb7c0db468ca0ada"
+  },
+  {
+    "category": "Terms",
+    "title": "Observer Locus",
+    "summary": "A point in an observerse’s bulk where informational integration reaches its maximum and distributed boundary information comes together in a unified observation.",
+    "route": "/wiki/observer-locus",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observer-locus.json",
+    "sha256": "e0123351697c767605de6c86f87ff609f8db6cb62c182d2dfb7c0db468ca0ada"
+  },
+  {
+    "category": "Terms",
     "title": "Quantum Gravity",
     "summary": "The field investigating how quantum theory and gravitational spacetime geometry fit together.",
     "route": "/wiki/quantum-gravity",
