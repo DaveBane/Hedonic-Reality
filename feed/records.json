@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Observer Locus",
+    "summary": "Observer Locus now includes the geometric center and the hypothesis that it uniquely maximizes informational integration.",
+    "route": "/wiki/observer-locus",
+    "action": "Updated",
+    "date": "2026-12-18",
+    "asset": "/observer-locus-unified.json",
+    "sha256": "3b0b2d02f746db224987fa3f234f64dc5a16739df767b0775d7e74cae7c49f18"
+  },
+  {
+    "category": "Terms",
     "title": "Holographic Quantum Integrated Information Theory",
     "summary": "A proposed theory of consciousness in which the bulk of an observerse integrates quantum information distributed across its boundary into a unified observation at the observer locus.",
     "route": "/wiki/holographic-quantum-integrated-information-theory",

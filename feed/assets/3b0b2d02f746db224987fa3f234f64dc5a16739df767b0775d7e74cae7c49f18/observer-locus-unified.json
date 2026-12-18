@@ -1,0 +1,18 @@
+{
+  "term": {
+    "id": "observer-locus",
+    "name": "Observer Locus",
+    "definition": "The center of an observerse’s bulk, where informational integration is maximal and the defining observation occurs.",
+    "description": "In the proposed causal geometry, the locus lies at the apex of the observerse’s past light cone. The definition brings together two ways of locating the observer, through bulk geometry and through informational integration.\n\nObserver Locus Hypothesis (OLH) — Every observerse has exactly one such locus. Its geometric center uniquely maximizes integration, and information from the entire boundary contributes to the unified observation there. This correspondence is conjectural.\n\nEvery part of a boundary can influence a result even when the result retains only some distinctions. For example, changing any one bit changes the parity of a bit string, yet parity alone cannot recover the string. Whether the locus must preserve enough information to reconstruct the boundary remains open.",
+    "status": "Definition"
+  },
+  "formulation": {
+    "label": "Geometric center and maximal integration",
+    "equations": [
+      "L_O=\\operatorname*{arg\\,max}_{v\\in B_O} I_O(v)",
+      "\\forall O\\in\\mathcal O,\\quad \\operatorname{Center}(B_O)=L_O=\\{\\ell_O\\}"
+    ],
+    "note": "B_O is the reconstructed bulk. I_O(v) measures integration at a node using the substructure it integrates. The first line collects all maximizers. Center denotes the set of geometric centers determined independently from the bulk metric. The hypothesis says both sets contain exactly the same single point. A nonempty finite bulk guarantees a maximum for a real-valued score, but ties are possible. Whole-boundary participation requires a separate test."
+  },
+  "researchDirection": "/research/directions#observer-locus-from-polytopal-reality"
+}
