@@ -1,5 +1,55 @@
 [
   {
+    "category": "Terms",
+    "title": "Polytopal Quantum Spacetime Hypothesis",
+    "summary": "The hypothesis that the face lattice of the Realityhedron encodes the causal structure of emergent spacetime and that admissible chains through it carry the amplitudes of quantum histories.",
+    "route": "/wiki/polytopal-quantum-spacetime-hypothesis",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/polytopal-quantum-spacetime.json",
+    "sha256": "77bf665844621ac216c33ae3f12db8b1dacec03d78b90186d28fb85bb1979e6c"
+  },
+  {
+    "category": "Terms",
+    "title": "Subobserposet",
+    "summary": "The set of all constituents of a given observerse, including the observerse itself, ordered by constituent inclusion.",
+    "route": "/wiki/subobserposet",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/polytopal-quantum-spacetime.json",
+    "sha256": "77bf665844621ac216c33ae3f12db8b1dacec03d78b90186d28fb85bb1979e6c"
+  },
+  {
+    "category": "Terms",
+    "title": "Superobserposet",
+    "summary": "The set of all observerses that contain a given observerse as a constituent, including itself, ordered by constituent inclusion.",
+    "route": "/wiki/superobserposet",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/polytopal-quantum-spacetime.json",
+    "sha256": "77bf665844621ac216c33ae3f12db8b1dacec03d78b90186d28fb85bb1979e6c"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Shell",
+    "summary": "The set of constituent observerses at a fixed rank depth below a given observerse in a graded inclusion order.",
+    "route": "/wiki/observerse-shell",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/polytopal-quantum-spacetime.json",
+    "sha256": "77bf665844621ac216c33ae3f12db8b1dacec03d78b90186d28fb85bb1979e6c"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Path Integral",
+    "summary": "A proposed sum of complex amplitudes over admissible observerse histories connecting two observations in Obserspace.",
+    "route": "/wiki/observerse-path-integral",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/polytopal-quantum-spacetime.json",
+    "sha256": "77bf665844621ac216c33ae3f12db8b1dacec03d78b90186d28fb85bb1979e6c"
+  },
+  {
     "category": "Models",
     "title": "Obserspace",
     "summary": "Select a face on the rotating Realityhedron, inspect its bulk and boundary, and play any of the 144 maximal chains in the 3D permutohedron’s face lattice. Compare three other solids.",

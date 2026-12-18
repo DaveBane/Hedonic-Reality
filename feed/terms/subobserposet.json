@@ -1,0 +1,6 @@
+{
+  "id": "subobserposet",
+  "name": "Subobserposet",
+  "definition": "The set of all constituents of a given observerse, including the observerse itself, ordered by constituent inclusion.",
+  "route": "/wiki/subobserposet"
+}

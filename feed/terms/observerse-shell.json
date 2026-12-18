@@ -1,0 +1,6 @@
+{
+  "id": "observerse-shell",
+  "name": "Observerse Shell",
+  "definition": "The set of constituent observerses at a fixed rank depth below a given observerse in a graded inclusion order.",
+  "route": "/wiki/observerse-shell"
+}

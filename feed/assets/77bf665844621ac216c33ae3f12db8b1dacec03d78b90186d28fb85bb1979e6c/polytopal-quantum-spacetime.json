@@ -1,0 +1,185 @@
+{
+  "terms": [
+    {
+      "id": "subobserposet",
+      "name": "Subobserposet",
+      "definition": "The set of all constituents of a given observerse, including the observerse itself, ordered by constituent inclusion.",
+      "description": "Starting with an observerse O, follow every downward inclusion link. The resulting lower interval records everything that constitutes O. Viewed upward from the least observation, it describes possible routes of emergence from elementary conscious quantum information. Which routes are valid assemblies depends on the assembly rule.\n\nIn the Obserspace model, a hexagonal face has 14 elements in its Subobserposet. They are the empty face, six vertices, six edges and the hexagon itself.",
+      "status": "Definition",
+      "related": [
+        "superobserposet",
+        "observerse-shell",
+        "polytopal-quantum-spacetime-hypothesis",
+        "observerse",
+        "obserposet",
+        "observerse-assembly",
+        "obserbit",
+        "observerse-foliation"
+      ]
+    },
+    {
+      "id": "superobserposet",
+      "name": "Superobserposet",
+      "definition": "The set of all observerses that contain a given observerse as a constituent, including itself, ordered by constituent inclusion.",
+      "description": "Follow all upward inclusion links from O to find the observerses that encompass it. Read downward from the Maxobserverse, this upper interval describes possible routes of demergence toward O. Interpreting each downward step as disassembly requires an admissible operation.\n\nUnder PQSH, the upper interval describes candidate futures in Obserspace. A future observerse can include the present observation without being observable from it. Each encompassing observerse has its own perspective. There is no need to assign a second, future observerse to the present observer.",
+      "status": "Definition",
+      "related": [
+        "subobserposet",
+        "observerse-shell",
+        "polytopal-quantum-spacetime-hypothesis",
+        "obserspace",
+        "obserposet",
+        "disassembly-index",
+        "observerse-disassembly"
+      ]
+    },
+    {
+      "id": "observerse-shell",
+      "name": "Observerse Shell",
+      "definition": "The set of constituent observerses at a fixed rank depth below a given observerse in a graded inclusion order.",
+      "description": "Depth zero contains the defining observation. Moving down one rank gives the immediate constituents. The proposed bulk reconstruction places progressively deeper shells farther from the observer locus. The interpretation of each shell as a common cosmic epoch requires a relation between rank and time.\n\nFor a hexagon in the Realityhedron model, shell sizes from depth zero outward are 1, 6, 6 and 1. The last shell contains the empty face. These counts alone do not determine the physical area or shape of a cosmic horizon.",
+      "status": "Definition",
+      "related": [
+        "subobserposet",
+        "superobserposet",
+        "polytopal-quantum-spacetime-hypothesis",
+        "observerse-rank",
+        "observerse-foliation",
+        "observer-locus",
+        "cosmic-mera",
+        "observerse-hyperbolicity",
+        "obsersembly-number"
+      ]
+    },
+    {
+      "id": "polytopal-quantum-spacetime-hypothesis",
+      "name": "Polytopal Quantum Spacetime Hypothesis",
+      "definition": "The hypothesis that the face lattice of the Realityhedron encodes the causal structure of emergent spacetime and that admissible chains through it carry the amplitudes of quantum histories.",
+      "description": "The Observerse Spacetime Emergence Hypothesis asks how spacetime could arise from observerse order. PQSH proposes a specific geometry and a quantum description of paths through that order. It leaves open which chains are physically admissible and how to assign their amplitudes.\n\nObserverse Causal Correspondence Hypothesis (OCCH) — Constituent inclusion induces causal precedence in a suitable representation of observerses as events. Under this hypothesis, lower and upper intervals represent causal past and future, including their common event. Recovering light-cone boundaries and identifying spacelike separation require a faithful causal representation.\n\nObserverse Temporal Correspondence Hypothesis (OTCH) — Rank depth within an observerse corresponds to cosmic lookback time. Equal-depth shells represent equal reconstructed emission times for that observer. Each future layer describes encompassing observerses. Time remains relational in this proposal.",
+      "status": "Hypothesis",
+      "related": [
+        "subobserposet",
+        "superobserposet",
+        "observerse-shell",
+        "observerse-path-integral",
+        "observerse-spacetime-emergence-hypothesis",
+        "polytopal-reality-conjecture",
+        "causal-set-theory",
+        "realityhedron",
+        "obserspace",
+        "obserchain",
+        "observerse-assembly",
+        "disassembly-index",
+        "observer-locus",
+        "observerse-hyperbolicity",
+        "cosmic-mera",
+        "obserposet"
+      ]
+    },
+    {
+      "id": "observerse-path-integral",
+      "name": "Observerse Path Integral",
+      "definition": "A proposed sum of complex amplitudes over admissible observerse histories connecting two observations in Obserspace.",
+      "description": "A minimal model assigns each allowed inclusion step a complex amplitude. Multiply step amplitudes along each history, then add the histories before taking a squared magnitude. In a diamond interval, two paths with amplitudes +1/2 and −1/2 cancel even though both paths exist.\n\nIn a finite face lattice the sum can be computed one rank at a time when the transition rule depends only on the current step. The Obserspace explorer displays possible chains. It does not yet assign physical amplitudes to them.",
+      "status": "Proposed formalism",
+      "related": [
+        "polytopal-quantum-spacetime-hypothesis",
+        "obserchain",
+        "hedonic-amplitudes",
+        "hedodynamics",
+        "realityhedron",
+        "obserspace"
+      ]
+    }
+  ],
+  "formulations": {
+    "subobserposet": {
+      "label": "Principal order ideal",
+      "equations": [
+        "\\downarrow O=\\{X\\in\\mathcal O:X\\preceq O\\}=[\\hat 0,O]"
+      ],
+      "note": "The interval notation assumes a least element. In the full face lattice the empty face plays this role. Its identification with the Obserbit is conjectural."
+    },
+    "superobserposet": {
+      "label": "Principal order filter",
+      "equations": [
+        "\\uparrow O=\\{X\\in\\mathcal O:O\\preceq X\\}=[O,\\hat 1]",
+        "\\downarrow O\\cap\\uparrow O=\\{O\\}"
+      ],
+      "note": "The interval uses a greatest element. Antisymmetry ensures the two intervals share only O. Observerses incomparable with O belong to neither interval."
+    },
+    "observerse-shell": {
+      "label": "Rank shells relative to O",
+      "equations": [
+        "S_k^-(O)=\\{X\\preceq O:r(O)-r(X)=k\\}",
+        "S_k^+(O)=\\{X\\succeq O:r(X)-r(O)=k\\}",
+        "S_0^-(O)=S_0^+(O)=\\{O\\}"
+      ],
+      "note": "Here r is rank and k is a nonnegative integer. The minus family partitions the Subobserposet. The plus family groups the Superobserposet into candidate future layers, outside the present observation for k > 0."
+    },
+    "polytopal-quantum-spacetime-hypothesis": {
+      "label": "Two proposed correspondences",
+      "equations": [
+        "X\\preceq O\\ \\Longrightarrow\\ F(X)\\in J^-(F(O))",
+        "t_O(O)-t_O(X)=g_O\\!\\left(r(O)-r(X)\\right)"
+      ],
+      "note": "F maps observerses to events. The causal past J⁻ includes timelike and null relations. For a constituent X, t_O is the cosmic time reconstructed by O. The increasing function g_O vanishes at zero. Its form, scale and consistency between observers remain open."
+    },
+    "observerse-path-integral": {
+      "label": "A discrete sum over histories",
+      "equations": [
+        "\\mathcal A(X,Y)=\\sum_{\\gamma\\in\\Gamma(X,Y)}\\prod_{(U,V)\\in\\gamma}a(U,V)",
+        "\\mathcal A(X,X)=1"
+      ],
+      "note": "Γ denotes the allowed paths, with successive steps (U,V). The empty path has unit weight. A physical model needs a rule for amplitudes, normalization and observable predictions. Their relationship to hedonic amplitudes remains open."
+    }
+  },
+  "extensions": {
+    "observerse": "An observerse includes its constituents through its Subobserposet. Observerses that later incorporate it can belong to Obserspace without entering the present observation.",
+    "obserspace": "PQSH asks whether this single global order can encode quantum spacetime. Relative to a chosen observation, its lower interval describes constituents, its upper interval describes encompassing observations, and the rest are incomparable.",
+    "obserposet": "In the inclusion order, the Subobserposet and Superobserposet of O are its lower and upper intervals. Incomparability means neither contains the other. Interpreting that relation as spacelike separation requires a causal model.",
+    "obserchain": "In the Obserspace model, an inclusion chain is a candidate history. An Obserchain in an obsertree can represent a worldline only if its integration steps map to causally ordered events. Distinct histories may connect the same endpoints in a face lattice.",
+    "observer-locus": "In the proposed shell reconstruction, the present observation occupies depth zero. Increasing rank depth toward the past is represented by increasing distance from the locus.",
+    "observerse-assembly": "The assembly index could equal rank above the least face if valid construction steps coincide with upward covers along a single chain. Reusing intermediates or building branches in parallel can separate operation count, sequential depth and face rank.",
+    "obsersembly-number": "The proposed comparison with cosmic time requires testing whether this assembly index agrees with rank. Counting all operations can differ from the number of layers traversed by one chain.",
+    "disassembly-index": "In a D-dimensional face lattice, disassembly from the whole Realityhedron to O takes D + 1 − r(O) steps if each downward cover is admissible and no steps skip ranks. This is the corank of O. Its interpretation as future temporal depth is conjectural.",
+    "observerse-foliation": "Observerse Shells group constituents by rank depth relative to the defining observation. They give a candidate slicing of the causal past if rank determines reconstructed cosmic time. A spatial slice and a light-cone boundary need separate geometric constructions.",
+    "realityhedron": "Under PQSH the face lattice provides candidate histories as chains of nested faces. A theory of quantum spacetime must also determine which chains contribute and how their amplitudes interfere.",
+    "observerse-hyperbolicity": "A proposed reconstruction places successive Observerse Shells outward from the observer locus. Testing hyperbolicity requires an intrinsic metric and a curvature test. Shell counts alone cannot establish either.",
+    "cosmic-mera": "Compare the number of coarse-graining layers separating a constituent from the root with its rank depth. A match would motivate testing whether equal-depth constituents share a reconstructed emission time.",
+    "hedodynamics": "The Observerse Path Integral offers a candidate description of transitions through Obserspace. Complex transition amplitudes may interfere. A relation to hedonic realization weights requires a separate derivation.",
+    "observerse-spacetime-emergence-hypothesis": "The Polytopal Quantum Spacetime Hypothesis specializes this proposal to the face lattice of the Realityhedron and adds a sum over admissible quantum histories."
+  },
+  "directions": [
+    {
+      "id": "pqsh-causal-spacetime",
+      "title": "Deriving causal spacetime from the Realityhedron",
+      "question": "Construct a map from faces to events. Test whether inclusion preserves and reflects causal precedence, whether intervals are locally finite and whether incomparable faces map to spacelike separation. Identify what distinguishes null from timelike relations.",
+      "term": "subobserposet"
+    },
+    {
+      "id": "pqsh-shell-geometry",
+      "title": "Reconstructing hyperbolic bulk geometry from shells",
+      "question": "Assign distances from the dependence structure independently of shell rank. Measure curvature and radial growth over several depths. Compare with a flat construction that has the same incidence data. Account for the final shell containing only the empty face.",
+      "term": "observerse-shell"
+    },
+    {
+      "id": "pqsh-quantum-dynamics",
+      "title": "Deriving quantum dynamics from observerse paths",
+      "question": "Start with the two routes from a vertex to a polygon containing it through the two incident edges of that polygon. Derive their relative phase and test interference. Specify an inner product and check whether the resulting evolution preserves probability.",
+      "term": "observerse-path-integral"
+    },
+    {
+      "id": "pqsh-assembly-and-time",
+      "title": "Relating assembly index, face rank, bulk depth and cosmic time",
+      "question": "Compute each quantity separately on the same observations. Compare serial and parallel assembly and test whether equal rank depth predicts equal emission time. All saturated chains between fixed faces have the same length, so differing proper times would require additional data.",
+      "term": "obsersembly-number"
+    },
+    {
+      "id": "pqsh-hedonic-transitions",
+      "title": "Relating hedonic amplitudes to transition amplitudes",
+      "question": "Can the proposed hedohedral volume constrain the phase or magnitude of a transition? Compare histories with equal endpoint values but different intermediate faces. Derive an observable distinction before identifying statistical weight with a squared amplitude.",
+      "term": "hedonic-amplitudes"
+    }
+  ]
+}

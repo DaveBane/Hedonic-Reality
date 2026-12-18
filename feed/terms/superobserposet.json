@@ -1,0 +1,6 @@
+{
+  "id": "superobserposet",
+  "name": "Superobserposet",
+  "definition": "The set of all observerses that contain a given observerse as a constituent, including itself, ordered by constituent inclusion.",
+  "route": "/wiki/superobserposet"
+}
