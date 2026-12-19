@@ -1,0 +1,6 @@
+{
+  "id": "observerse-depth",
+  "name": "Observerse Depth",
+  "definition": "The number of successive layers from the elementary observation to a given observerse in a graded model.",
+  "route": "/wiki/observerse-depth"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "hubble-parameter",
+  "name": "Hubble Parameter",
+  "definition": "The fractional rate of change of the cosmic scale factor.",
+  "route": "/wiki/hubble-parameter"
+}

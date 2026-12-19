@@ -1,0 +1,6 @@
+{
+  "id": "horizon-entropy",
+  "name": "Horizon Entropy",
+  "definition": "The entropy associated with a gravitational horizon, proportional to its area in semiclassical Einstein gravity.",
+  "route": "/wiki/horizon-entropy"
+}

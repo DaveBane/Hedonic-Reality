@@ -1,0 +1,367 @@
+{
+  "terms": [
+    {
+      "id": "observerse-depth",
+      "name": "Observerse Depth",
+      "definition": "The number of successive layers from the elementary observation to a given observerse in a graded model.",
+      "description": "In the Realityhedron model, count cover steps from the least face to the observerse face. An edge has depth two when the empty face has depth zero. A shell counts steps back from the selected observerse instead. Horizon Depth measures a spatial distance.",
+      "status": "Proposed correspondence"
+    },
+    {
+      "id": "observerse-scale-factor",
+      "name": "Observerse Scale Factor",
+      "definition": "The relative spatial scale reconstructed from an observerse at a given depth.",
+      "description": "Compare the separation of the same pair of comoving markers across layers. A single scale factor works only if representative pairs yield the same ratio at the scale studied.",
+      "status": "Proposed correspondence"
+    },
+    {
+      "id": "cosmic-time",
+      "name": "Cosmic Time",
+      "definition": "The proper time measured by observers moving with the homogeneous cosmic flow.",
+      "description": "In a homogeneous and isotropic universe these clocks define a common time coordinate. OEH asks how much time elapses between successive ranks. Cosmic time emerges from relations among observations in this proposal.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "cosmic-expansion",
+      "name": "Cosmic Expansion",
+      "definition": "The increase of the cosmic scale factor with cosmic time.",
+      "description": "Cosmic acceleration occurs when the expansion rate ȧ increases. The Friedmann equations below relate expansion and acceleration to energy content and spatial curvature. OEH asks whether historical layering can reproduce both equations.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "cosmic-scale-factor",
+      "name": "Cosmic Scale Factor",
+      "definition": "The relative scale of spatial separations between comoving points in a homogeneous and isotropic universe.",
+      "description": "With today’s scale set to one, light emitted at half that scale has cosmological redshift one. Redshift measurements can test the scale reconstructed from observerse depth.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "hubble-parameter",
+      "name": "Hubble Parameter",
+      "definition": "The fractional rate of change of the cosmic scale factor.",
+      "description": "The Hubble constant is the present value of H. The Hubble radius is the distance at which the instantaneous recession speed equals c in an expanding universe. Light can cross this radius as it evolves.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "cosmological-constant",
+      "name": "Cosmological Constant",
+      "definition": "The constant Λ multiplying the metric in Einstein’s field equations.",
+      "description": "A positive Λ acts like a uniform vacuum energy density. The cosmological constant problem asks why the inferred vacuum contribution is so small compared with many theoretical estimates. A horizon capacity bound could constrain Λ without fixing its measured value.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "dark-energy",
+      "name": "Dark Energy",
+      "definition": "The component invoked in standard cosmological models to account for late-time accelerated expansion.",
+      "description": "A cosmological constant gives a constant density. Dynamical dark energy allows the density to evolve. To test OEH, first account for matter, radiation and curvature in the reconstructed expansion history.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "de-sitter-space",
+      "name": "de Sitter Space",
+      "definition": "A maximally symmetric spacetime with positive constant curvature, realized in vacuum with a positive cosmological constant.",
+      "description": "The expanding flat slicing has exponential expansion. An asymptotically de Sitter universe approaches this geometry at late times. It provides a model of a finite limiting horizon for Boundism. Other expansion histories can also have event horizons.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "cosmic-event-horizon",
+      "name": "Cosmic Event Horizon",
+      "definition": "The limit on the comoving distance from which a signal emitted now can ever reach a given comoving observer.",
+      "description": "The particle horizon instead measures how far signals could have traveled since the initial epoch. The distinction matters for the observerse. A boundary of accumulated history and a boundary of future communication answer different questions.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "horizon-entropy",
+      "name": "Horizon Entropy",
+      "definition": "The entropy associated with a gravitational horizon, proportional to its area in semiclassical Einstein gravity.",
+      "description": "In de Sitter space, the horizon area varies inversely with Λ. A universal ceiling on this entropy would set a lower bound on positive Λ within that model. Ordering observations by entropy need not reproduce their face ranks.",
+      "status": "Standard cosmology"
+    }
+  ],
+  "formulations": {
+    "observerse-depth": {
+      "label": "Proposed model",
+      "equations": [
+        "D(O)=r(F_O)-r(F_{\\min})"
+      ],
+      "note": "Every saturated chain between these endpoints has the same length. Identifying this length with physical bulk depth is a hypothesis."
+    },
+    "observerse-scale-factor": {
+      "label": "Proposed model",
+      "equations": [
+        "A(D)=\\ell(D)/\\ell(D_0)",
+        "a(T(D))=A(D)"
+      ],
+      "note": "The reference depth D₀ fixes the normalization. The second equation is the proposed cosmological correspondence."
+    },
+    "cosmic-time": {
+      "label": "Cosmology",
+      "equations": [
+        "d\\tau=dt\\quad(d\\chi=d\\theta=d\\phi=0)"
+      ],
+      "note": "The comoving coordinates remain fixed. A proposed clock T(D) must be calibrated independently of the expansion it seeks to explain."
+    },
+    "cosmic-expansion": {
+      "label": "Cosmology",
+      "equations": [
+        "\\dot a>0,\\qquad \\ddot a>0\\ \\text{for acceleration}",
+        "H^2=\\frac{8\\pi G\\rho}{3}-\\frac{kc^2}{a^2}+\\frac{\\Lambda c^2}{3}",
+        "\\frac{\\ddot a}{a}=-\\frac{4\\pi G}{3}(\\rho+3p/c^2)+\\frac{\\Lambda c^2}{3}"
+      ],
+      "note": "Here k is spatial curvature at unit scale. Mass density ρ and pressure p exclude the explicit Λ term. Expansion can accelerate while H decreases."
+    },
+    "cosmic-scale-factor": {
+      "label": "Cosmology",
+      "equations": [
+        "\\ell(t)=a(t)\\ell(t_0),\\quad a(t_0)=1",
+        "1+z=1/a(t_{\\rm em})"
+      ],
+      "note": "For pure cosmological redshift, tₑₘ is the emission time and t₀ the reception time."
+    },
+    "hubble-parameter": {
+      "label": "Cosmology",
+      "equations": [
+        "H=\\dot a/a,\\quad H_0=H(t_0),\\quad R_H=c/H"
+      ],
+      "note": "OEH relates H to the fractional scale change per layer divided by the time per layer in a smooth limit."
+    },
+    "cosmological-constant": {
+      "label": "Cosmology",
+      "equations": [
+        "G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\frac{8\\pi G}{c^4}T_{\\mu\\nu}",
+        "\\rho_\\Lambda=\\frac{\\Lambda c^2}{8\\pi G}"
+      ],
+      "note": "ρΛ is the equivalent mass density. An evolving effective contribution requires a separate dynamical model."
+    },
+    "dark-energy": {
+      "label": "Cosmology",
+      "equations": [
+        "w(a)=p_{\\rm DE}/(\\rho_{\\rm DE}c^2)",
+        "\\frac{d\\rho_{\\rm DE}}{d\\ln a}=-3(1+w)\\rho_{\\rm DE}"
+      ],
+      "note": "The equation of state w relates pressure to energy density. The second relation assumes separate conservation. A changing H alone does not establish evolving dark energy."
+    },
+    "de-sitter-space": {
+      "label": "Cosmology",
+      "equations": [
+        "a(t)=a_0 e^{H(t-t_0)},\\quad H=c\\sqrt{\\Lambda/3}",
+        "R_e=c/H=\\sqrt{3/\\Lambda}"
+      ],
+      "note": "These identities apply to four-dimensional de Sitter spacetime in the expanding flat slicing."
+    },
+    "cosmic-event-horizon": {
+      "label": "Cosmology",
+      "equations": [
+        "R_e(t)=a(t)\\int_t^\\infty\\frac{c\\,du}{a(u)}",
+        "R_p(t)=a(t)\\int_{t_i}^t\\frac{c\\,du}{a(u)}"
+      ],
+      "note": "These are proper radial distances in a spatially flat model with an infinite future. A finite event horizon requires convergence of the first integral. For a proportional to t², it gives Rₑ = ct, a growing horizon."
+    },
+    "horizon-entropy": {
+      "label": "Cosmology",
+      "equations": [
+        "S=\\frac{k_B A_h}{4\\ell_P^2}",
+        "S_{\\rm dS}=\\frac{3\\pi k_B}{\\Lambda\\ell_P^2}"
+      ],
+      "note": "Aₕ is horizon area and ℓₚ is Planck length. The second expression uses a spherical de Sitter horizon in four spacetime dimensions."
+    },
+    "observerse-expansion-hypothesis": {
+      "label": "Proposed rank, clock and scale correspondence",
+      "equations": [
+        "D=r(F_O)-r(F_{\\min}),\\quad t=T(D),\\quad a=A(D)",
+        "\\overline H_n=\\frac{\\ln[A(n+1)/A(n)]}{T(n+1)-T(n)}",
+        "H=\\frac{A^\\prime(D)}{A(D)T^\\prime(D)}"
+      ],
+      "note": "The middle expression gives the mean fractional expansion rate over one layer for a strictly increasing clock. The last uses a smooth interpolation with positive clock derivative. If T is linear and A exponential, H is constant."
+    },
+    "observerse-deepening": {
+      "label": "Discrete rate and smooth approximation",
+      "equations": [
+        "v_n=\\frac{D_{n+1}-D_n}{t_{n+1}-t_n}",
+        "v_D=\\dot D,\\quad a_D=\\ddot D",
+        "\\ddot a=A^{\\prime\\prime}(D)v_D^2+A^\\prime(D)a_D"
+      ],
+      "note": "Dots denote cosmic time derivatives and primes denote depth derivatives. The final two equations assume a smooth interpolation."
+    }
+  },
+  "links": {
+    "observerse-depth": [
+      "observerse-expansion-hypothesis",
+      "observerse-rank",
+      "observerse-shell",
+      "horizon-depth",
+      "observerse-deepening",
+      "historical-layering",
+      "realityhedron",
+      "observerse",
+      "obserspace",
+      "cosmic-time",
+      "polytopal-quantum-spacetime-hypothesis"
+    ],
+    "observerse-scale-factor": [
+      "observerse-expansion-hypothesis",
+      "observerse-depth",
+      "cosmic-scale-factor",
+      "observerse-deepening",
+      "hubble-parameter",
+      "observerse-hyperbolicity"
+    ],
+    "cosmic-time": [
+      "observerse-expansion-hypothesis",
+      "observerse-depth",
+      "observerse-rank",
+      "observerse-time-slice",
+      "historical-layering",
+      "observerse-shell",
+      "cosmic-scale-factor"
+    ],
+    "cosmic-expansion": [
+      "observerse-expansion-hypothesis",
+      "cosmic-scale-factor",
+      "hubble-parameter",
+      "dark-energy",
+      "observerse-deepening",
+      "hyperbolic-big-bang-hypothesis"
+    ],
+    "cosmic-scale-factor": [
+      "observerse-expansion-hypothesis",
+      "cosmic-time",
+      "cosmic-expansion",
+      "observerse-scale-factor"
+    ],
+    "hubble-parameter": [
+      "observerse-expansion-hypothesis",
+      "cosmic-scale-factor",
+      "cosmic-event-horizon",
+      "observerse-scale-factor"
+    ],
+    "cosmological-constant": [
+      "observerse-expansion-hypothesis",
+      "dark-energy",
+      "de-sitter-space",
+      "cosmological-constant-lower-bound-hypothesis"
+    ],
+    "dark-energy": [
+      "observerse-expansion-hypothesis",
+      "cosmological-constant",
+      "cosmic-expansion",
+      "hubble-parameter"
+    ],
+    "de-sitter-space": [
+      "observerse-expansion-hypothesis",
+      "cosmic-event-horizon",
+      "cosmological-constant",
+      "boundism",
+      "horizon-entropy"
+    ],
+    "cosmic-event-horizon": [
+      "observerse-expansion-hypothesis",
+      "boundism",
+      "horizon-entropy",
+      "de-sitter-space",
+      "hubble-parameter",
+      "observerse-time-slice"
+    ],
+    "horizon-entropy": [
+      "observerse-expansion-hypothesis",
+      "cosmological-constant-lower-bound-hypothesis",
+      "cosmic-event-horizon",
+      "de-sitter-space",
+      "obserspace",
+      "horizon-data"
+    ]
+  },
+  "extensions": {
+    "observerse-expansion-hypothesis": "A cover step increases rank by one. Under the proposed identification it adds one layer of depth. The duration of that layer depends on a clock. For example, ranks 0, 1 and 2 could correspond to ages 0, 1 and 4 in chosen units. The second step then lasts three times as long as the first.",
+    "polytopal-quantum-spacetime-hypothesis": "OTCH gives the proposed temporal interpretation of rank. OEH adds a separate requirement. The same layers must recover the change in distances between comoving markers.",
+    "observerse-rank": "With a common zero at the least face, OEH identifies face rank with depth. Equal elapsed time per step would require a linear clock.",
+    "observerse-deepening": "The deepening rate counts layers per unit of cosmic time. Deepening acceleration measures the change in that rate. Even a constant rate can produce accelerated expansion if scale grows exponentially with depth.",
+    "observerse-shell": "For a reference observation of depth ten, a shell three steps back lies at depth seven. Its lookback time is T(10) − T(7) if a common depth clock exists.",
+    "observerse-time-slice": "A rank shell models a cosmic time slice only if its members share the same reconstructed time in the chosen foliation.",
+    "historical-layering": "One new historical layer marks one discrete tick in this model. Its duration in cosmic time must be determined by the clock correspondence.",
+    "observerse-hyperbolicity": "Radial growth within a single hyperbolic slice differs from expansion between slices. OEH needs a rule for comparing the same markers across depths.",
+    "hyperbolic-big-bang-hypothesis": "An early boundary limit must agree with the scale factor reconstructed from later layers. Diverging radial distances alone do not determine that history.",
+    "cosmological-constant-lower-bound-hypothesis": "In exact de Sitter space the entropy ceiling gives a lower bound on positive Λ. The existence of a finite event horizon alone neither selects this geometry nor predicts Λ.",
+    "boundism": "A cosmological realization must specify which boundary limits dependence. The particle horizon concerns signals already able to arrive. The event horizon limits future contact. A fixed de Sitter radius requires additional assumptions.",
+    "realityhedron": "OEH uses face rank to count layers. Reconstructing expansion also requires a clock and a spatial metric on successive layers.",
+    "obserspace": "Two observerses of equal rank can have different horizon entropies. A common time assignment across histories requires a consistency test.",
+    "observerse": "Within OEH, the observation selects the depth from which earlier shells are counted. Its cosmic age follows from the proposed clock for that history."
+  },
+  "correspondences": [
+    [
+      "Face rank above the minimum",
+      "Observerse Depth",
+      "Cosmic Time"
+    ],
+    [
+      "Rank stratum below a face",
+      "Observerse Shell",
+      "Observerse Time Slice"
+    ],
+    [
+      "Upward cover step",
+      "Observerse Deepening",
+      "Cosmic Expansion"
+    ],
+    [
+      "Scale at each rank",
+      "Observerse Scale Factor",
+      "Cosmic Scale Factor"
+    ],
+    [
+      "Log scale change per rank",
+      "Scale change per elapsed time in logarithmic units",
+      "Hubble Parameter"
+    ]
+  ],
+  "directions": [
+    {
+      "id": "oeh-0",
+      "title": "Calibrate cosmic time",
+      "question": "Can independent physical clocks assign consistent durations to rank steps on different chains?",
+      "term": "cosmic-time"
+    },
+    {
+      "id": "oeh-1",
+      "title": "Recover expansion from depth",
+      "question": "Track comoving distances across layers. Test whether a common scale factor survives changes in the chosen markers.",
+      "term": "observerse-scale-factor"
+    },
+    {
+      "id": "oeh-2",
+      "title": "Predict the Hubble parameter",
+      "question": "Infer the clock and scale from geometry, then compare the resulting H at each redshift with independent measurements.",
+      "term": "hubble-parameter"
+    },
+    {
+      "id": "oeh-3",
+      "title": "Explain cosmic acceleration",
+      "question": "Separate the effect of a changing layer duration from the effect of changing scale per layer. Which contribution sets the sign of the acceleration?",
+      "term": "observerse-deepening"
+    },
+    {
+      "id": "oeh-4",
+      "title": "Constrain the cosmological constant",
+      "question": "Derive a capacity ceiling from face incidence and test whether it fixes a value or only a bound in the de Sitter limit.",
+      "term": "cosmological-constant"
+    },
+    {
+      "id": "oeh-5",
+      "title": "Test dynamical dark energy",
+      "question": "Subtract matter, radiation and curvature from the reconstructed expansion history. Is the residual consistent with a constant density?",
+      "term": "dark-energy"
+    },
+    {
+      "id": "oeh-6",
+      "title": "Compare observerses",
+      "question": "Compare histories at matched matter density and curvature. Can different horizon capacities yield distinct inferred vacuum densities under one rule?",
+      "term": "horizon-entropy"
+    },
+    {
+      "id": "oeh-7",
+      "title": "Recover the Friedmann equations",
+      "question": "Derive both expansion and acceleration from assembly rules and check consistency with local energy conservation.",
+      "term": "cosmic-expansion"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "observerse-scale-factor",
+  "name": "Observerse Scale Factor",
+  "definition": "The relative spatial scale reconstructed from an observerse at a given depth.",
+  "route": "/wiki/observerse-scale-factor"
+}

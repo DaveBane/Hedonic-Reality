@@ -1,6 +1,126 @@
 [
   {
     "category": "Terms",
+    "title": "Observerse Expansion Hypothesis",
+    "summary": "Compare Realityhedron rank, observerse depth and cosmic time. Eight research directions test expansion, horizons and dark energy.",
+    "route": "/wiki/observerse-expansion-hypothesis",
+    "action": "Updated",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Depth",
+    "summary": "The number of successive layers from the elementary observation to a given observerse in a graded model.",
+    "route": "/wiki/observerse-depth",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Scale Factor",
+    "summary": "The relative spatial scale reconstructed from an observerse at a given depth.",
+    "route": "/wiki/observerse-scale-factor",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmic Time",
+    "summary": "The proper time measured by observers moving with the homogeneous cosmic flow.",
+    "route": "/wiki/cosmic-time",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmic Expansion",
+    "summary": "The increase of the cosmic scale factor with cosmic time.",
+    "route": "/wiki/cosmic-expansion",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmic Scale Factor",
+    "summary": "The relative scale of spatial separations between comoving points in a homogeneous and isotropic universe.",
+    "route": "/wiki/cosmic-scale-factor",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Hubble Parameter",
+    "summary": "The fractional rate of change of the cosmic scale factor.",
+    "route": "/wiki/hubble-parameter",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmological Constant",
+    "summary": "The constant Λ multiplying the metric in Einstein’s field equations.",
+    "route": "/wiki/cosmological-constant",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Dark Energy",
+    "summary": "The component invoked in standard cosmological models to account for late-time accelerated expansion.",
+    "route": "/wiki/dark-energy",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "de Sitter Space",
+    "summary": "A maximally symmetric spacetime with positive constant curvature, realized in vacuum with a positive cosmological constant.",
+    "route": "/wiki/de-sitter-space",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmic Event Horizon",
+    "summary": "The limit on the comoving distance from which a signal emitted now can ever reach a given comoving observer.",
+    "route": "/wiki/cosmic-event-horizon",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
+    "title": "Horizon Entropy",
+    "summary": "The entropy associated with a gravitational horizon, proportional to its area in semiclassical Einstein gravity.",
+    "route": "/wiki/horizon-entropy",
+    "action": "Added",
+    "date": "2026-12-18",
+    "asset": "/observerse-expansion-cosmology.json",
+    "sha256": "68a1c35226291944a046010d32c3706e0fd8d86802ef058d9e5e55fabcc83e84"
+  },
+  {
+    "category": "Terms",
     "title": "Polytopal Quantum Spacetime Hypothesis",
     "summary": "The hypothesis that the face lattice of the Realityhedron encodes the causal structure of emergent spacetime and that admissible chains through it carry the amplitudes of quantum histories.",
     "route": "/wiki/polytopal-quantum-spacetime-hypothesis",
