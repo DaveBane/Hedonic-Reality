@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-19",
+  "terms": [
+    {
+      "id": "tron-percolation-surface",
+      "name": "Tron Percolation Surface",
+      "definition": "The critical hypersurface in CUPT parameter space separating regimes in which Tron domains form a spanning connected structure from those in which they do not.",
+      "description": "A chain of touching or overlapping domains can span a region while leaving gaps. For a finite region, fix a spanning criterion and a time horizon, then estimate the probability of spanning over repeated runs. A chosen probability level gives an operational boundary.",
+      "status": "Proposed CUPT geometry"
+    },
+    {
+      "id": "tron-saturation-surface",
+      "name": "Tron Saturation Surface",
+      "definition": "The critical hypersurface in CUPT parameter space separating regimes in which Tron domains achieve complete spatial coverage from those in which they do not.",
+      "description": "Saturation requires every point of the reference region to be covered. Even one uncovered pocket prevents saturation. In a finite experiment, the boundary depends on the region, time horizon and chosen probability level. Coverage at every sampled point alone cannot certify saturation.",
+      "status": "Proposed CUPT geometry"
+    }
+  ],
+  "guide": "/tron-geometry#parameter-space-geometry"
+}

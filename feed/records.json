@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Tron Percolation Surface",
+    "summary": "The critical hypersurface in CUPT parameter space separating regimes in which Tron domains form a spanning connected structure from those in which they do not.",
+    "route": "/wiki/tron-percolation-surface",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/cupt-thresholds.json",
+    "sha256": "43bb077c0408fe0a2327a63a140ae06d97a88c28b73c587d416a02456694d209"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Saturation Surface",
+    "summary": "The critical hypersurface in CUPT parameter space separating regimes in which Tron domains achieve complete spatial coverage from those in which they do not.",
+    "route": "/wiki/tron-saturation-surface",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/cupt-thresholds.json",
+    "sha256": "43bb077c0408fe0a2327a63a140ae06d97a88c28b73c587d416a02456694d209"
+  },
+  {
+    "category": "Terms",
     "title": "Surface Modeling",
     "summary": "A method of representing three-dimensional objects through their two-dimensional surfaces. In Hedonia, surface modeling can improve hedonic computational efficiency by eliminating the need to simulate experientially irrelevant interiors and internal processes.",
     "route": "/wiki/surface-modeling",
