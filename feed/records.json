@@ -2,6 +2,16 @@
   {
     "category": "Models",
     "title": "Computronium Universe Percolation in Expanding Spacetime",
+    "summary": "Watch Tron Foam grow in expanding space. Switch to Tron Arrangement to compare first arrivals with overlapping spheres, then slice through both at the same cosmic time.",
+    "route": "/models/expanding-computronium-universe-percolation",
+    "action": "Updated",
+    "date": "2026-12-19",
+    "asset": "/tron-foam-arrangement.json",
+    "sha256": "472f73524ca63baa346f125e95ab33290991d57176a64230d8b6d4fb8d9478df"
+  },
+  {
+    "category": "Models",
+    "title": "Computronium Universe Percolation in Expanding Spacetime",
     "summary": "Watch Trons nucleate in an exponentially expanding universe. Switch to the Tron Arrangement to see how far each can ever reach and which regions they share.",
     "route": "/models/expanding-computronium-universe-percolation",
     "action": "Added",
