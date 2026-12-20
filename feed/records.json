@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Surface Modeling",
+    "summary": "A method of representing three-dimensional objects through their two-dimensional surfaces. In Hedonia, surface modeling can improve hedonic computational efficiency by eliminating the need to simulate experientially irrelevant interiors and internal processes.",
+    "route": "/wiki/surface-modeling",
+    "action": "Updated",
+    "date": "2026-12-19",
+    "asset": "/surface-modeling.json",
+    "sha256": "678ab1b76c6b6db08bd386b0eb6641875e70e87d19432ebc7e13c9cd6ee2e28f"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Efficiency Principle",
+    "summary": "Surface Modeling illustrates the principle. If two designs provide the same experience, omitting unnecessary detail inside a virtual object can free resources for other experiences. The comparison includes the cost of sustaining memory, relationships, and future experiences.",
+    "route": "/wiki/hedonian-efficiency-principle",
+    "action": "Updated",
+    "date": "2026-12-19",
+    "asset": "/surface-modeling.json",
+    "sha256": "678ab1b76c6b6db08bd386b0eb6641875e70e87d19432ebc7e13c9cd6ee2e28f"
+  },
+  {
+    "category": "Terms",
     "title": "Conic Section",
     "summary": "A curve obtained by intersecting a plane with a double cone. The nondegenerate conic sections are the ellipse, including the circle, the parabola, and the hyperbola. In Tron Foam, Tron Lines generally lie on conic sections.",
     "route": "/wiki/conic-section",

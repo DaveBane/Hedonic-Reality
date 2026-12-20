@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19",
+  "terms": [
+    {
+      "id": "surface-modeling",
+      "name": "Surface Modeling",
+      "definition": "A method of representing three-dimensional objects through their two-dimensional surfaces. In Hedonia, surface modeling can improve hedonic computational efficiency by eliminating the need to simulate experientially irrelevant interiors and internal processes.",
+      "description": "An apple can be represented by its skin until someone cuts it. The simulation can then generate the exposed flesh and seeds. A Hedonian can experience the taste, texture and feeling of fullness without simulating digestion.",
+      "status": "Computer graphics"
+    },
+    {
+      "id": "hedonian-efficiency-principle",
+      "name": "Hedonian Efficiency Principle",
+      "definition": "Hedonians are organized to maximize pleasure for their allocated resources, eliminating unnecessary processes and optimizing those that contribute to pleasurable experience.",
+      "description": "Surface Modeling illustrates the principle. If two designs provide the same experience, omitting unnecessary detail inside a virtual object can free resources for other experiences. The comparison includes the cost of sustaining memory, relationships, and future experiences.",
+      "status": "Proposed design principle"
+    }
+  ]
+}

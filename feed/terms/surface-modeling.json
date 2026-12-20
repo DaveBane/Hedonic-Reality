@@ -1,0 +1,6 @@
+{
+  "id": "surface-modeling",
+  "name": "Surface Modeling",
+  "definition": "A method of representing three-dimensional objects through their two-dimensional surfaces. In Hedonia, surface modeling can improve hedonic computational efficiency by eliminating the need to simulate experientially irrelevant interiors and internal processes.",
+  "route": "/wiki/surface-modeling"
+}
