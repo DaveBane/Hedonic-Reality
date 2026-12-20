@@ -1,5 +1,25 @@
 [
   {
+    "category": "Terms",
+    "title": "Hyperboloid",
+    "summary": "A quadric surface with one or two sheets. In Tron Foam, two distinct Trons born at different times and expanding at the same positive speed can share a boundary on one sheet of a two-sheeted hyperboloid.",
+    "route": "/wiki/hyperboloid",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hyperboloid-tron-wall.json",
+    "sha256": "8e35c861da22e46c2c72d37ffc93901027fbcf8a986fb5eb0a033aba854bea53"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Wall",
+    "summary": "In Tron Foam, a wall consists of points where two Trons arrive together before any other Tron. In flat, nonexpanding spacetime, unequal birth times give a wall on one sheet of a two-sheeted hyperboloid. In spatially flat, exponentially expanding spacetime, the same geometry holds in comoving coordinates, but finite reach bounds the wall. Simultaneous births give a planar wall in either case.",
+    "route": "/wiki/tron-wall",
+    "action": "Updated",
+    "date": "2026-12-19",
+    "asset": "/hyperboloid-tron-wall.json",
+    "sha256": "8e35c861da22e46c2c72d37ffc93901027fbcf8a986fb5eb0a033aba854bea53"
+  },
+  {
     "category": "Models",
     "title": "Computronium Universe Percolation in Expanding Spacetime",
     "summary": "Explore Tron Foam and Tron Arrangement with the original CUPT graphics and controls. Adjust cosmic expansion, rotate translucent territories and compare cross-sections at the same time.",

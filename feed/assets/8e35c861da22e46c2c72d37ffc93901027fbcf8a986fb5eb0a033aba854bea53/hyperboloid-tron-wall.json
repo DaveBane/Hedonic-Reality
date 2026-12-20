@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-19",
+  "terms": [
+    {
+      "id": "hyperboloid",
+      "name": "Hyperboloid",
+      "definition": "A quadric surface with one or two sheets. In Tron Foam, two distinct Trons born at different times and expanding at the same positive speed can share a boundary on one sheet of a two-sheeted hyperboloid.",
+      "description": "Picture two fixed centers. Keeping the absolute difference between the distances to them constant traces two sheets when the difference is positive and smaller than the distance between the centers. Specifying which center is nearer selects one sheet.",
+      "status": "Mathematical geometry",
+      "mathematics": {
+        "label": "One sheet or two",
+        "equations": [
+          "\\frac{x^2}{a^2}+\\frac{y^2}{b^2}-\\frac{z^2}{c^2}=1",
+          "\\frac{z^2}{c^2}-\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1"
+        ],
+        "note": "For positive a, b and c, the first equation gives a connected surface with a waist. The second gives two disconnected sheets. The two-center distance construction gives the rotationally symmetric case of the second equation, with a = b.",
+        "references": [
+          {
+            "title": "Tron Wall",
+            "href": "/wiki/tron-wall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tron-wall",
+      "name": "Tron Wall",
+      "definition": "The two-dimensional interface where two Tron domains meet in a spatial partition.",
+      "description": "In Tron Foam, a wall consists of points where two Trons arrive together before any other Tron. In flat, nonexpanding spacetime, unequal birth times give a wall on one sheet of a two-sheeted hyperboloid. In spatially flat, exponentially expanding spacetime, the same geometry holds in comoving coordinates, but finite reach bounds the wall. Simultaneous births give a planar wall in either case.",
+      "mathematics": {
+        "label": "Equal arrival in static and expanding space",
+        "equations": [
+          "H=0:\\quad d_1-d_2=v(t_2-t_1)",
+          "a(t)=e^{Ht},\\quad H>0",
+          "d_1-d_2=\\frac{v}{H}\\left(e^{-Ht_1}-e^{-Ht_2}\\right)",
+          "R_i=\\frac{v}{H}e^{-Ht_i},\\qquad D<R_1+R_2"
+        ],
+        "note": "Here dᵢ is the comoving distance to fixed center i, tᵢ its birth time, v the shared positive local speed and D the center separation. Each center forms outside the earlier front. In static space the earlier Tron gains a head start of v times the birth delay. With expansion the head start depends on the conformal time elapsed between births. Both equations fix a signed distance difference. For H > 0, Rᵢ is the limiting comoving radius. The strict inequality is required for finite-time contact. Equality gives only asymptotic tangency. At a given time the fronts generally cross in a circle. As it moves, the circle traces the wall wherever neither Tron has been beaten by a competitor.",
+        "references": [
+          {
+            "title": "Explore expanding Tron Foam",
+            "href": "/models/expanding-computronium-universe-percolation"
+          },
+          {
+            "title": "Explore the original static-space model",
+            "href": "/models/computronium-universe-percolation"
+          }
+        ]
+      }
+    }
+  ]
+}
