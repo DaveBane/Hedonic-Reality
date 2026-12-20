@@ -1,0 +1,6 @@
+{
+  "id": "apollonius-diagram",
+  "name": "Apollonius Diagram",
+  "definition": "An additively weighted Voronoi diagram that partitions space according to minimum weighted Euclidean distance. In CUPT, it describes the underlying geometry of Tron Foam, with weights determined by nucleation times in static spacetime and conformal nucleation times in expanding spacetime.",
+  "route": "/wiki/apollonius-diagram"
+}

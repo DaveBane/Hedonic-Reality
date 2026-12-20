@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-19",
+  "terms": [
+    {
+      "id": "conic-section",
+      "name": "Conic Section",
+      "definition": "A curve obtained by intersecting a plane with a double cone. The nondegenerate conic sections are the ellipse, including the circle, the parabola, and the hyperbola. In Tron Foam, Tron Lines generally lie on conic sections.",
+      "status": "Mathematical geometry",
+      "mathematics": {
+        "label": "Classifying the curve",
+        "equations": [
+          "Ax^2+Bxy+Cy^2+Dx+Ey+F=0",
+          "\\Delta=B^2-4AC"
+        ],
+        "note": "For a real nondegenerate conic, a negative discriminant gives an ellipse, zero a parabola and a positive value a hyperbola.",
+        "references": [
+          {
+            "title": "Tron Geometry",
+            "href": "/tron-geometry"
+          },
+          {
+            "title": "Explore CUPT",
+            "href": "/models/computronium-universe-percolation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "apollonius-diagram",
+      "name": "Apollonius Diagram",
+      "definition": "An additively weighted Voronoi diagram that partitions space according to minimum weighted Euclidean distance. In CUPT, it describes the underlying geometry of Tron Foam, with weights determined by nucleation times in static spacetime and conformal nucleation times in expanding spacetime.",
+      "status": "Mathematical geometry",
+      "mathematics": {
+        "label": "First arrival",
+        "equations": [
+          "w_i=v\\eta(t_i),\\quad s_i(x)=\\lVert x-p_i\\rVert+w_i",
+          "V_i=\\{x:s_i(x)\\le s_j(x)\\ \\forall j\\}"
+        ],
+        "note": "For fixed centers and shared speed v > 0, use η(t) = t in static space and η(t) = (1 − exp(−Ht))/H for exponential expansion. At time t retain only points with minimum score at most vη(t).",
+        "references": [
+          {
+            "title": "Tron Geometry",
+            "href": "/tron-geometry"
+          },
+          {
+            "title": "Explore CUPT",
+            "href": "/models/computronium-universe-percolation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tron-line",
+      "name": "Tron Line",
+      "definition": "The one-dimensional junction where three Tron domains meet in a spatial partition.",
+      "description": "A Tron Line traces where three fronts arrive together first. It can follow an ellipse, a parabola or a hyperbola. For three simultaneous births at noncollinear centers it is straight. Exponential expansion changes the timing weights and limits the reachable arc in comoving space.",
+      "mathematics": {
+        "label": "Three fronts",
+        "equations": [
+          "\\lVert x-p_i\\rVert^2=(s-w_i)^2,\\quad i=1,2,3",
+          "s\\ge\\max_i w_i,\\qquad w_i=v\\eta(t_i)"
+        ],
+        "note": "Use the scaled conformal arrival time s = vη(t). Subtract the first equation from each of the others. Two independent linear constraints leave a plane in four dimensions. Cutting it with the first cone gives a conic, whose spatial projection can degenerate to a line. For H > 0 require s < v/H.",
+        "references": [
+          {
+            "title": "Tron Geometry",
+            "href": "/tron-geometry"
+          },
+          {
+            "title": "Explore CUPT",
+            "href": "/models/computronium-universe-percolation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tron-point",
+      "name": "Tron Point",
+      "definition": "The zero-dimensional junction where four Tron domains meet in a spatial partition.",
+      "description": "Four fronts can arrive together first at an isolated point. For simultaneous births at four noncoplanar centers the candidate is their circumcenter. Unequal birth times can give two candidates. In either static or expanding space, each must be reachable and survive competition from other Trons. Special configurations can produce higher-order ties.",
+      "mathematics": {
+        "label": "Four fronts",
+        "equations": [
+          "\\lVert x-p_i\\rVert^2=(s-w_i)^2,\\quad i=1,2,3,4",
+          "(x,s)=(x_0,s_0)+\\lambda(u,q)"
+        ],
+        "note": "Here s = vη(t) and wᵢ = vη(tᵢ). Three independent differences leave an affine line with direction (u,q). Substitution in one cone gives at most two isolated roots. Keep only forward arrivals at or after every birth, before the conformal horizon and with no earlier competitor.",
+        "references": [
+          {
+            "title": "Tron Geometry",
+            "href": "/tron-geometry"
+          },
+          {
+            "title": "Explore CUPT",
+            "href": "/models/computronium-universe-percolation"
+          }
+        ]
+      }
+    }
+  ],
+  "model": {
+    "title": "Computronium Universe Percolation Theory",
+    "route": "/models/computronium-universe-percolation",
+    "summary": "Explore static and exponential growth, Tron Foam and Tron Arrangement, cutaways and cross-sections in one simulator. The Tron Geometry guide explains the intersections."
+  },
+  "guide": "/tron-geometry",
+  "faces": [
+    {
+      "dimension": 3,
+      "arrivals": 1,
+      "name": "Tron Domain"
+    },
+    {
+      "dimension": 2,
+      "arrivals": 2,
+      "name": "Tron Wall"
+    },
+    {
+      "dimension": 1,
+      "arrivals": 3,
+      "name": "Tron Line"
+    },
+    {
+      "dimension": 0,
+      "arrivals": 4,
+      "name": "Tron Point"
+    }
+  ]
+}
