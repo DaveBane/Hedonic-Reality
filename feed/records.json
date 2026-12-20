@@ -1,6 +1,196 @@
 [
   {
     "category": "Terms",
+    "title": "Mathematics",
+    "summary": "The complete structure of all logical possibilities.",
+    "route": "/wiki/mathematics",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Mathematical Universe",
+    "summary": "The complete mathematical structure identified with reality.",
+    "route": "/wiki/mathematical-universe",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Mathematical Universalism",
+    "summary": "The philosophical position that reality is the complete structure of mathematics, encompassing all logical possibilities.",
+    "route": "/wiki/mathematical-universalism",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Consciousness",
+    "summary": "The intrinsic actuality of observation. Consciousness gives existence to the states of reality.",
+    "route": "/wiki/consciousness",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Axiarchism",
+    "summary": "The philosophical position that goodness explains the existence or structure of reality.",
+    "route": "/wiki/axiarchism",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedomatroid",
+    "summary": "A matroidal representation of the hedonic dependence structure of an observerse, proposed to encode its hedonic amplitude.",
+    "route": "/wiki/hedomatroid",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Reality",
+    "summary": "David Banik’s proposed theory of everything, according to which reality is a hedonically weighted conscious mathematical universe.",
+    "route": "/wiki/hedonic-reality",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Axiom of Reality",
+    "summary": "Reality is the structure of hedonically weighted observable bounded discernible dependence.",
+    "route": "/wiki/axiom-of-reality",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Idealism",
+    "summary": "The philosophical position that reality is fundamentally conscious.",
+    "route": "/wiki/idealism",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Idealism",
+    "summary": "The philosophical position that reality is fundamentally conscious and hedonically weighted.",
+    "route": "/wiki/hedonic-idealism",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Valence",
+    "summary": "The intrinsic goodness or badness of a conscious observation, ranging from negative through neutral to positive experience.",
+    "route": "/wiki/valence",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Amplitude",
+    "summary": "An amplitude proposed to be determined by the valence of an observation and encoded by its hedonic dependence structure.",
+    "route": "/wiki/hedonic-amplitudes",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedohedron",
+    "summary": "The boundary amplitude polytope of an observerse, dual to its Observohedron, whose geometry is proposed to encode its hedonic amplitude.",
+    "route": "/wiki/hedohedron",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Observohedron",
+    "summary": "The polytope representing the conscious bulk of an observerse, dual to its Hedohedron.",
+    "route": "/wiki/observohedron",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedohedral Geometry",
+    "summary": "The mathematical study of the geometric and combinatorial structures underlying consciousness, valence, and hedonic amplitude.",
+    "route": "/wiki/hedohedral-geometry",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse",
+    "summary": "A complete, intrinsically valenced conscious observation encompassing both the observer and the observed universe.",
+    "route": "/wiki/observerse",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Field",
+    "summary": "An assignment of hedonic value across a specified domain.",
+    "route": "/wiki/hedonic-field",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Discernism",
+    "summary": "Updated the description to reflect all six principles of the Axiom of Reality.",
+    "route": "/wiki/discernism",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
+    "title": "Axiomatic Monism",
+    "summary": "Updated the description to reflect all six principles of the Axiom of Reality.",
+    "route": "/wiki/axiomatic-monism",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/foundations-of-hedonic-reality.json",
+    "sha256": "a6550df0ec81fe77d03743fa6151d776d4d1c2b3d2507819f579e40c9bf00ad8"
+  },
+  {
+    "category": "Terms",
     "title": "Tron Percolation Surface",
     "summary": "The critical hypersurface in CUPT parameter space separating regimes in which Tron domains form a spanning connected structure from those in which they do not.",
     "route": "/wiki/tron-percolation-surface",

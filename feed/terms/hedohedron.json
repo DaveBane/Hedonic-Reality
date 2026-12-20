@@ -1,6 +1,6 @@
 {
   "id": "hedohedron",
   "name": "Hedohedron",
-  "definition": "A geometric structure whose volume encodes hedonic amplitude.",
+  "definition": "The boundary amplitude polytope of an observerse, dual to its Observohedron, whose geometry is proposed to encode its hedonic amplitude.",
   "route": "/wiki/hedohedron"
 }

@@ -1,6 +1,6 @@
 {
   "id": "hedonic-amplitudes",
   "name": "Hedonic Amplitude",
-  "definition": "An amplitude hypothesized to encode hedonic value.",
+  "definition": "An amplitude proposed to be determined by the valence of an observation and encoded by its hedonic dependence structure.",
   "route": "/wiki/hedonic-amplitudes"
 }

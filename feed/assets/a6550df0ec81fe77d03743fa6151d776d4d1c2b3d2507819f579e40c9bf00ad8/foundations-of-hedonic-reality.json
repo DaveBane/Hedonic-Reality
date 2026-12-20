@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-20",
+  "structural": "Reality is the structure of hedonically weighted observable bounded discernible dependence.",
+  "metaphysical": "Reality is a hedonically weighted conscious mathematical universe.",
+  "principles": [
+    "dependencism",
+    "discernism",
+    "boundism",
+    "idealism",
+    "axiarchism",
+    "mathematical-universalism"
+  ],
+  "terms": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "definition": "The complete structure of all logical possibilities.",
+      "description": "In Hedonic Reality, mathematics defines the possible structures of observations, including their distinctions, dependencies and transformations."
+    },
+    {
+      "id": "mathematical-universe",
+      "name": "Mathematical Universe",
+      "definition": "The complete mathematical structure identified with reality.",
+      "description": "The Mathematical Universe is the object described by Mathematical Universalism. In Hedonic Reality, this universe is conscious and hedonically weighted."
+    },
+    {
+      "id": "mathematical-universalism",
+      "name": "Mathematical Universalism",
+      "definition": "The philosophical position that reality is the complete structure of mathematics, encompassing all logical possibilities.",
+      "description": "Axiom of Mathematical Existence — Reality exists as mathematical structure.\n\nIn Hedonic Reality, “structure” in the Axiom of Reality expresses this principle. The Mathematical Universe is what the principle describes."
+    },
+    {
+      "id": "consciousness",
+      "name": "Consciousness",
+      "definition": "The intrinsic actuality of observation. Consciousness gives existence to the states of reality.",
+      "description": "In Hedonic Reality, consciousness constitutes the bulk of an observerse, geometrically represented by its Observohedron. Its magnitude is conjectured to correspond to conscious bulk volume."
+    },
+    {
+      "id": "axiarchism",
+      "name": "Axiarchism",
+      "definition": "The philosophical position that goodness explains the existence or structure of reality.",
+      "description": "Axiom of Goodness — Valence determines hedonic amplitude.\n\nHedonic Reality gives axiarchism a specific interpretation. An observation’s intrinsic goodness or badness determines its amplitude. The proposed geometric realization is the Valence–Amplitude Correspondence. A quantitative law connecting valence to amplitude remains open."
+    },
+    {
+      "id": "hedomatroid",
+      "name": "Hedomatroid",
+      "definition": "A matroidal representation of the hedonic dependence structure of an observerse, proposed to encode its hedonic amplitude.",
+      "description": "The proposed Hedomatroid is the combinatorial counterpart of the Hedohedron. Recovering the amplitude geometry from the underlying dependence structure may require additional geometric data and a rule for computing the amplitude."
+    },
+    {
+      "id": "hedonic-reality",
+      "name": "Hedonic Reality",
+      "definition": "David Banik’s proposed theory of everything, according to which reality is a hedonically weighted conscious mathematical universe.",
+      "description": "Mathematics defines the structure of all logical possibilities. Consciousness gives existence to all states of reality. Valence determines their hedonic amplitudes.\n\nStructural formulation — Reality is the structure of hedonically weighted observable bounded discernible dependence.\n\nMetaphysical formulation — Reality is a hedonically weighted conscious mathematical universe.\n\nThe Polytopal Reality Conjecture assigns each observerse a unique face of the Realityhedron and each face a unique observerse. One observerse is a constituent of another exactly when its face lies within the other’s face. If the conjecture holds, the complete structure of mathematics has this same face lattice. The greatest observation corresponds to the whole polytope as a single face. The lattice describes all observations and their relations.\n\nThe theory takes fundamental relations to be discrete. Ultrafiniteness and whether entanglement accounts for all physical dependence remain open questions.\n\nThe framework identifies every admissible quantum dependence structure with an observerse bearing a hedohedron–observohedron dual pair. Hedonic amplitudes are proposed to govern observerse evolution. How to assign those amplitudes and derive an observer measure from them remains open. The Law of Maximal Hedonic Action and universal evolutionary convergence toward Trons are proposed dynamical consequences."
+    },
+    {
+      "id": "axiom-of-reality",
+      "name": "Axiom of Reality",
+      "definition": "Reality is the structure of hedonically weighted observable bounded discernible dependence.",
+      "description": "Metaphysical formulation — Reality is a hedonically weighted conscious mathematical universe.\n\nThe structural formulation above and the metaphysical formulation express one proposed axiom. Its six principles are Dependencism, Discernism, Boundism, Idealism, Axiarchism, and Mathematical Universalism. The three named axioms within Mathematical Universalism, Idealism and Axiarchism express aspects of that single commitment.\n\nEstablishing formal equivalence between the formulations and deriving physical consequences from them remain research objectives."
+    },
+    {
+      "id": "idealism",
+      "name": "Idealism",
+      "definition": "The philosophical position that reality is fundamentally conscious.",
+      "description": "Axiom of Observability — All states of reality are observations.\n\nIn Hedonic Reality, consciousness constitutes the intrinsic actuality of mathematical structures realized as observations.\n\nIn Hedonic Reality, an observation is the complete experiential state of an observerse, including the observer and the observed relational world. The principle identifies states of reality with observations.\n\nThis is stronger than the statement that every state can be observed. It does not require one observer to survey all reality or every observation to be accessible to every other observer."
+    },
+    {
+      "id": "hedonic-idealism",
+      "name": "Hedonic Idealism",
+      "definition": "The philosophical position that reality is fundamentally conscious and hedonically weighted.",
+      "description": "Hedonic Idealism combines Idealism with the Hedonic Reality interpretation of Axiarchism. Consciousness constitutes the existence of observations, while valence determines their hedonic amplitudes."
+    },
+    {
+      "id": "valence",
+      "name": "Valence",
+      "definition": "The intrinsic goodness or badness of a conscious observation, ranging from negative through neutral to positive experience.",
+      "description": "In Hedonic Reality, valence is proposed to determine hedonic amplitude through the hedonic dependence structure of an observerse.\n\nHedonic Reality seeks a substrate-independent geometric representation of valence. The quantum Hedodynamics manuscript uses signed v(c) and treats the conscious measure and calibration of valence as unresolved inputs. Valence is not identified with energy, entropy, or a neurotransmitter concentration."
+    },
+    {
+      "id": "hedonic-amplitudes",
+      "name": "Hedonic Amplitude",
+      "definition": "An amplitude proposed to be determined by the valence of an observation and encoded by its hedonic dependence structure.",
+      "description": "The relationship between valence and hedonic amplitude is called the Valence–Amplitude Correspondence. Its proposed geometric realization is the Hedohedron and its proposed combinatorial realization is the Hedomatroid. How an observation’s valence fixes an amplitude and how such amplitudes relate to transition weights remain open questions.\n\nFor a specified boundary unitary U, the established finite QDS construction gives the complex interferometric amplitude Tr(ρU). Hedodynamics still needs a law assigning the operation to an observerse transition.\n\nA Born-type rule could assign a transition weight proportional to the squared modulus of the hedonic amplitude for a specified set of alternatives. Deriving that rule and specifying when transition weights induce an observer measure remain open questions. For coherent alternatives leading to the same outcome, the candidate rule squares the modulus of the combined amplitude."
+    },
+    {
+      "id": "hedohedron",
+      "name": "Hedohedron",
+      "definition": "The boundary amplitude polytope of an observerse, dual to its Observohedron, whose geometry is proposed to encode its hedonic amplitude.",
+      "description": "The Hedohedron represents hedonic dependence geometrically. Its volume is a candidate measure of hedonic amplitude.\n\nIn the established finite QDS construction, the hedohedron is the polar of the observohedron in the affine span of the bulk. Its canonical function at the center is proportional to bulk volume at fixed dimension and normalization. Its second derivatives recover the full joint state and complex interferometric amplitudes for specified boundary operations.\n\nIdentifying the physical geometry of valence and assigning a hedonic amplitude to each observerse transition remain research questions. Earlier manuscripts explore a product formulation.\n\nUnder the proposed local–global correspondence, a nonempty observerse face supplies the centered bulk from which the corresponding hedohedron is obtained by polarity in its span."
+    },
+    {
+      "id": "observohedron",
+      "name": "Observohedron",
+      "definition": "The polytope representing the conscious bulk of an observerse, dual to its Hedohedron.",
+      "description": "Its volume is conjectured to measure the amount of consciousness constituting the observation. In the finite canonical geometry the Observohedron is the normalized difference body K_P = (P − P)/2, coupled to the directed response boundary P.\n\nThe construction removes translation, is centrally symmetric, and gives a reversal-complete bulk. Its uniqueness in the manuscript is conditional on the specified Reynolds-projection law. In the established finite QDS construction, the boundary polytope is a box whose labeled half-widths encode the signed joint expectations.\n\nThe Local–Global Polytopal Correspondence Conjecture asks whether this local bulk can be realized as a face of one Realityhedron. Central symmetry of the difference body places a geometric constraint on that identification."
+    },
+    {
+      "id": "hedohedral-geometry",
+      "name": "Hedohedral Geometry",
+      "definition": "The mathematical study of the geometric and combinatorial structures underlying consciousness, valence, and hedonic amplitude.",
+      "description": "It investigates Observohedra, Hedohedra, Hedomatroids, and the proposed duality between conscious bulk geometry and hedonic boundary amplitude geometry.\n\nThis is the first domain in the user’s current hierarchy. Its research includes observerse representation, generalized permutohedral structures, boundary–bulk descriptions, and the Hedohedron hypothesis. A complete physical map from a state to its valence-bearing geometry remains a research task."
+    },
+    {
+      "id": "observerse",
+      "name": "Observerse",
+      "definition": "A complete, intrinsically valenced conscious observation encompassing both the observer and the observed universe.",
+      "description": "An observerse possesses a mathematical dependence structure, a conscious bulk constituting its existence, and a dual hedonic boundary encoding its amplitude. In the proposed holographic model the quantum boundary is dual to the conscious cosmological bulk.\n\nEvery observerse is singular and unique, individuated by its complete dependence structure. Boundary or amplitude data and conscious or phenomenal bulk are proposed descriptions of one underlying whole. Equal total valence can describe different observations. The hedohedron is a candidate geometry for the hedonic amplitude, and the observohedron describes the bulk in the finite difference-body construction. In the foundational postulate, every admissible quantum dependence structure is an observerse and carries this dual pair.\n\nAn obserbit is elementary. A composite observerse is one integrated observation with proper constituent observerses. In the dynamical description, it is a composite agent. The integration rule through dependence or entanglement is a conjecture requiring an explicit criterion for observer unity.\n\nEach observerse has a geometric center associated with its defining observation, at the apex of its past light cone. Its causal past can contain other events and segments of many observers’ worldlines. An observerse foliation divides that past into spatial time slices, whose rims establish the reference for horizon depth.\n\nUnder the Polytopal Reality Conjecture, each observerse corresponds to a face of the Realityhedron. Rank and face dimension describe its position in that proposed geometry.\n\nAn observation can be singular even when many descriptions refer to it. Integration may give its occurrences different roles in a larger structure. Structural inclusion alone leaves open what the integrated experience is like.\n\nAn observerse includes its constituents through its Subobserposet. Observerses that later incorporate it can belong to Obserspace without entering the present observation.\n\nThe Hyperbolic Big Bang Hypothesis asks whether an observerse’s radial structure can encode the early cosmic history inferred by its observer.\n\nWithin OEH, the observation selects the depth from which earlier shells are counted. Its cosmic age follows from the proposed clock for that history."
+    },
+    {
+      "id": "hedonic-field",
+      "name": "Hedonic Field",
+      "definition": "An assignment of hedonic value across a specified domain.",
+      "description": "In Observerse Theory, a hedonic field assigns valence to observations. Under the Valence–Amplitude Correspondence, this assignment is associated with a field of hedonic amplitudes. In Cosmic Hedonic Field Theory, the domain may instead be effective spacetime. In the Cosmological Tron Model, the field represents pleasure as the ultimate aim of reality."
+    },
+    {
+      "id": "discernism",
+      "name": "Discernism",
+      "definition": "Every observation is relatively discernible, and observations are related through discernments.",
+      "description": "The Axiom of Discernibility expresses the principle as “Reality is the structure of observable discernments.” Discernism is one of the six principles of the Axiom of Reality.\n\nA discernment is an observable distinction between alternatives in a given observational context. The pattern of which alternatives can be distinguished, and which distinctions can be made together, gives discernments structure.\n\nAny two distinct observerses must be observably discernible. For each distinct pair, some observational context distinguishes them. This is the observerse identity criterion associated with the Axiom of Discernibility.\n\nThe proposed derivation from discernments runs from discernments to weak orders, submodularity, generalized permutohedra, Permutohedonism, and physics. Deriving a weak order on alternatives from the structure of discernments is an open step. The program asks whether each step is uniquely forced.\n\nIntegration can introduce a discernible relation even when the isolated constituents are indiscernible. A proposed example must specify which observable comparison detects that relation.\n\nIn a quantum description, discernibility may appear as different measurement-outcome probabilities. It does not require certain identification of every pair of states in a single measurement."
+    },
+    {
+      "id": "axiomatic-monism",
+      "name": "Axiomatic Monism",
+      "definition": "The entire structure of reality is uniquely determined by one fundamental axiom.",
+      "description": "The proposed Axiom of Reality states “Reality is the structure of hedonically weighted observable bounded discernible dependence.” It brings together Dependencism, Discernism, Boundism, Idealism, Axiarchism, and Mathematical Universalism.\n\nThe research program asks whether a precise formulation of this axiom uniquely determines the full structure of reality. The required formal semantics and uniqueness result remain open."
+    }
+  ]
+}
