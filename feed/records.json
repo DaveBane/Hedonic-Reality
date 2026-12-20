@@ -2,6 +2,16 @@
   {
     "category": "Models",
     "title": "Computronium Universe Percolation in Expanding Spacetime",
+    "summary": "Explore Tron Foam and Tron Arrangement with the original CUPT graphics and controls. Adjust cosmic expansion, rotate translucent territories and compare cross-sections at the same time.",
+    "route": "/models/expanding-computronium-universe-percolation",
+    "action": "Updated",
+    "date": "2026-12-19",
+    "asset": "/cupt-expanding-views.json",
+    "sha256": "1f9b99fbd8b1930f7fe5d14d5ced63a17ae2870dba34589447108efe817e7f26"
+  },
+  {
+    "category": "Models",
+    "title": "Computronium Universe Percolation in Expanding Spacetime",
     "summary": "Watch Tron Foam grow in expanding space. Switch to Tron Arrangement to compare first arrivals with overlapping spheres, then slice through both at the same cosmic time.",
     "route": "/models/expanding-computronium-universe-percolation",
     "action": "Updated",
