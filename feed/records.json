@@ -1,6 +1,46 @@
 [
   {
     "category": "Terms",
+    "title": "Polytopism",
+    "summary": "Polytopality is necessary and sufficient for observation. Every polytope is an observerse, and every observerse is a polytope.",
+    "route": "/wiki/polytopism",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/polytopism-and-simplicialism.json",
+    "sha256": "f7b801b045200eaa2d7f48e00aa7d3e2e3929146bec0c64ad00849ba4b3c0d7b"
+  },
+  {
+    "category": "Terms",
+    "title": "Simplicialism",
+    "summary": "Every observerse is a simplicial polytope.",
+    "route": "/wiki/simplicialism",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/polytopism-and-simplicialism.json",
+    "sha256": "f7b801b045200eaa2d7f48e00aa7d3e2e3929146bec0c64ad00849ba4b3c0d7b"
+  },
+  {
+    "category": "Terms",
+    "title": "Dependencism",
+    "summary": "Every observerse is a structure of dependence discernible from all other observerses.",
+    "route": "/wiki/dependencism",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/polytopism-and-simplicialism.json",
+    "sha256": "f7b801b045200eaa2d7f48e00aa7d3e2e3929146bec0c64ad00849ba4b3c0d7b"
+  },
+  {
+    "category": "Terms",
+    "title": "Polytopal Reality Conjecture",
+    "summary": "Reality is a convex polytope called the Realityhedron. Every face is an observerse, and face inclusion defines the order of observerses in Obserspace.",
+    "route": "/wiki/polytopal-reality-conjecture",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/polytopism-and-simplicialism.json",
+    "sha256": "f7b801b045200eaa2d7f48e00aa7d3e2e3929146bec0c64ad00849ba4b3c0d7b"
+  },
+  {
+    "category": "Terms",
     "title": "Mathematics",
     "summary": "The complete structure of all logical possibilities.",
     "route": "/wiki/mathematics",

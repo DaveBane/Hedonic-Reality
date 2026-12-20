@@ -1,6 +1,6 @@
 {
   "id": "polytopal-reality-conjecture",
   "name": "Polytopal Reality Conjecture",
-  "definition": "The canonical obserposet of Obserspace is order-isomorphic to the full face lattice of a convex polytope, the Realityhedron.",
+  "definition": "Reality is a convex polytope called the Realityhedron. Every face is an observerse, and face inclusion defines the order of observerses in Obserspace.",
   "route": "/wiki/polytopal-reality-conjecture"
 }
