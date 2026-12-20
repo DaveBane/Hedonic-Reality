@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Maxtron–Maxobserverse Conjecture",
+    "summary": "A Maxtron realizes the Maxobserverse as a single unified experience. The agent corresponding to that experience is God.",
+    "route": "/wiki/maxtron-maxobserverse-conjecture",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/maxtron-maxobserverse-conjecture.json",
+    "sha256": "fbb8b1fe22cae6c07777b8eeae06d9278481028a0bfa894a81eae6476a266c6d"
+  },
+  {
+    "category": "Terms",
     "title": "Polytopism",
     "summary": "Polytopality is necessary and sufficient for observation. Every polytope is an observerse, and every observerse is a polytope.",
     "route": "/wiki/polytopism",
