@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-link",
+  "name": "Hedonian Link",
+  "definition": "An interaction channel between Hedonians.",
+  "route": "/wiki/hedonian-link"
+}

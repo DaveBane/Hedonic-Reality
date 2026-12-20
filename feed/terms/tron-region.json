@@ -1,0 +1,6 @@
+{
+  "id": "tron-region",
+  "name": "Tron Region",
+  "definition": "A maximal connected region of space with the same set of Trons capable of affecting every point in it.",
+  "route": "/wiki/tron-region"
+}

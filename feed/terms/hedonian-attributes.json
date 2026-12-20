@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-attributes",
+  "name": "Hedonian Attributes",
+  "definition": "The properties that describe a Hedonian at a given time, including the mind, its resources, its location, and its relationships.",
+  "route": "/wiki/hedonian-attributes"
+}

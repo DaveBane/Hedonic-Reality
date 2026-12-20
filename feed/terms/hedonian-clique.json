@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-clique",
+  "name": "Hedonian Clique",
+  "definition": "A subset of Hedonians in the Hedonian Network in which every pair of distinct Hedonians is directly linked.",
+  "route": "/wiki/hedonian-clique"
+}

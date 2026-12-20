@@ -1,5 +1,185 @@
 [
   {
+    "category": "Models",
+    "title": "Computronium Universe Percolation in Expanding Spacetime",
+    "summary": "Watch Trons nucleate in an exponentially expanding universe. Switch to the Tron Arrangement to see how far each can ever reach and which regions they share.",
+    "route": "/models/expanding-computronium-universe-percolation",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/expanding-percolation.json",
+    "sha256": "eee90007a4b4e12f6199973b70fa65ad8532fe510e85bdfad3fa542f7f9521a9"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedoniology",
+    "summary": "The study of Hedonia, Hedonians, their architecture, experiences, interactions, organization, and evolution.",
+    "route": "/wiki/hedoniology",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian",
+    "summary": "A being (observerse) experiencing the maximum possible pleasure for its allocated resources.",
+    "route": "/wiki/hedonian",
+    "action": "Updated",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Dynamics",
+    "summary": "The mathematical study of the coupled experiential evolution of Hedonians within Hedonia.",
+    "route": "/wiki/hedonian-dynamics",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Network",
+    "summary": "The dynamic network of Hedonians and their interactions within Hedonia.",
+    "route": "/wiki/hedonian-network",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Link",
+    "summary": "An interaction channel between Hedonians.",
+    "route": "/wiki/hedonian-link",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Coupling",
+    "summary": "The degree to which the experiential evolution of one Hedonian depends on another.",
+    "route": "/wiki/hedonian-coupling",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Proximity",
+    "summary": "The physical, virtual, or informational closeness of Hedonians.",
+    "route": "/wiki/hedonian-proximity",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Clique",
+    "summary": "A subset of Hedonians in the Hedonian Network in which every pair of distinct Hedonians is directly linked.",
+    "route": "/wiki/hedonian-clique",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Informational Flux",
+    "summary": "The rate of information transmission between systems, including Hedonians and computrons.",
+    "route": "/wiki/informational-flux",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Flux",
+    "summary": "The rate at which one Hedonian causally contributes to the pleasure of another.",
+    "route": "/wiki/hedonic-flux",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Architecture",
+    "summary": "The computational organization of a Hedonian, encompassing cognitive, sensory, and somatic architecture.",
+    "route": "/wiki/hedonian-architecture",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Algorithm",
+    "summary": "The computational procedure governing the generation and evolution of a Hedonian’s experiences.",
+    "route": "/wiki/hedonian-algorithm",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Organless Body",
+    "summary": "A virtual body rendered through its surface and interactions, with biological processes removed and their desirable sensations generated directly.",
+    "route": "/wiki/organless-body",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Attributes",
+    "summary": "The properties that describe a Hedonian at a given time, including the mind, its resources, its location, and its relationships.",
+    "route": "/wiki/hedonian-attributes",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Efficiency Principle",
+    "summary": "Hedonians are organized to maximize pleasure for their allocated resources, eliminating unnecessary processes and optimizing those that contribute to pleasurable experience.",
+    "route": "/wiki/hedonian-efficiency-principle",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Region",
+    "summary": "A maximal connected region of space with the same set of Trons capable of affecting every point in it.",
+    "route": "/wiki/tron-region",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Arrangement",
+    "summary": "The partition of space by the boundaries of Trons’ affectable universes, together with the incidence relations among regions, boundary surfaces, curves, and points.",
+    "route": "/wiki/tron-arrangement",
+    "action": "Added",
+    "date": "2026-12-19",
+    "asset": "/hedoniology-and-tron-regions.json",
+    "sha256": "25d9a6ae8ced4c6fa3b6821f0ec5cf5bacebf7111bb9825f89acb75a2167aa97"
+  },
+  {
     "category": "Terms",
     "title": "Observerse Expansion Hypothesis",
     "summary": "Compare Realityhedron rank, observerse depth and cosmic time. Eight research directions test expansion, horizons and dark energy.",

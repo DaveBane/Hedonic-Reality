@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-19",
+  "terms": [
+    {
+      "id": "hedoniology",
+      "name": "Hedoniology",
+      "definition": "The study of Hedonia, Hedonians, their architecture, experiences, interactions, organization, and evolution.",
+      "description": "How does a Hedonian experience a world? How do many Hedonians share one? Hedoniology brings these questions together, from the senses of one inhabitant to the organization of the whole population.",
+      "route": "/wiki/hedoniology",
+      "status": "Proposed field of study",
+      "related": [
+        "hedonia",
+        "hedonian",
+        "hedonian-dynamics",
+        "hedonian-network",
+        "hedonian-architecture",
+        "hedonian-attributes",
+        "hedonian-efficiency-principle"
+      ]
+    },
+    {
+      "id": "hedonian",
+      "name": "Hedonian",
+      "definition": "A being (observerse) experiencing the maximum possible pleasure for its allocated resources.",
+      "description": "Two Hedonians can reach different maxima because they have different resources. In Hedonia, a Hedonian need not maintain their world or appearance. Both persist as chosen until deliberately changed. They can instantly switch to any experience available to them. Their valence can fluctuate in a way that maximizes the pleasantness of their life as a whole. Each Hedonian is allotted a lifetime hedonic value, and allotments can differ across Hedonians.\n\nThe hypothesis that a Hedonian also achieves maximal hedonic efficiency asks whether the same pleasure could be realized at lower cost.\n\nA Minhedonian attains the least lifetime hedonic value possible for a Hedonian. A Maxhedonian attains the greatest. Tron Theory proposes that both extremes are attained and that the lower bound is positive and the upper bound finite. The Hedonian Cutoff concerns who becomes a Hedonian. The minimum concerns lifetime value among those who are Hedonians.\n\nFor a specified population, a Meanhedonian represents the arithmetic mean of lifetime hedonic value, a Medianhedonian the median, and a Modehedonian a most frequent value. A mean or median can be a reference value that no individual attains. Multiple modes can tie.",
+      "route": "/wiki/hedonian",
+      "status": "Proposed definition in Tron Theory",
+      "related": [
+        "hedonian-cutoff",
+        "universal-value-allocation-function",
+        "tron",
+        "computron",
+        "hedonia",
+        "hedonic-algorithmic-efficiency",
+        "agents-of-tron",
+        "hedonic-optimality",
+        "hedonic-efficiency-limit",
+        "hedonic-algorithmic-efficiency-class",
+        "transapient",
+        "hedoniology",
+        "hedonian-attributes",
+        "hedonian-architecture",
+        "hedonian-network",
+        "hedonian-efficiency-principle",
+        "hedonian-hedonic-range",
+        "hedonian-life",
+        "hedonian-experience",
+        "hedonian-space",
+        "hedonian-experience-space",
+        "lifetime-hedonic-value",
+        "hedonian-brain",
+        "hedonian-cell",
+        "hedonian-distributions",
+        "hedonian-language"
+      ],
+      "groups": [
+        {
+          "title": "Origin",
+          "items": [
+            {
+              "name": "Native Hedonian",
+              "id": "native-hedonian",
+              "text": "A being born as a Hedonian."
+            },
+            {
+              "name": "Non-Native Hedonian",
+              "id": "non-native-hedonian",
+              "text": "A being who began life as a non-Hedonian and later became one.",
+              "children": [
+                {
+                  "name": "Reality-Evolved Hedonian",
+                  "id": "reality-evolved-hedonian",
+                  "text": "A Non-Native Hedonian who became Hedonian in base reality."
+                },
+                {
+                  "name": "Simulation-Evolved Hedonian",
+                  "id": "simulation-evolved-hedonian",
+                  "text": "A Non-Native Hedonian who became Hedonian in a simulation."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "mathematics": {
+        "label": "Maximum pleasure for an allocated budget",
+        "equations": [
+          "O_i\\in\\operatorname*{arg\\,max}_{O\\in\\mathcal F(R_i)} A(O)"
+        ],
+        "note": "For the same observation interval, compare the hedonic amplitude A of all experiences feasible with the resources Rᵢ allocated to this being. The definition requires an attained maximum. The choice of how to distribute resources across beings is a separate problem."
+      },
+      "diagram": {
+        "src": "/definition-art/hedonian.svg",
+        "alt": "An integrated conscious architecture concentrates positively weighted signals into a central experience."
+      }
+    },
+    {
+      "id": "hedonian-dynamics",
+      "name": "Hedonian Dynamics",
+      "definition": "The mathematical study of the coupled experiential evolution of Hedonians within Hedonia.",
+      "description": "Each Hedonian traces a path through Hedonian Experience Space. A conversation illustrates the coupling. What one partner says alters what the other is likely to experience next, and the reply can change the first partner’s path.",
+      "route": "/wiki/hedonian-dynamics",
+      "status": "Proposed field of study",
+      "related": [
+        "hedoniology",
+        "hedonian-network",
+        "hedonian-coupling",
+        "hedonian-life",
+        "hedonian-experience-space",
+        "hedonian-algorithm"
+      ],
+      "mathematics": {
+        "label": "One possible discrete model",
+        "equations": [
+          "\\Pr(X_{t+1}\\in B\\mid X_t,G_t,R_t)=K_t(B\\mid X_t,G_t,R_t)"
+        ],
+        "note": "X contains the joint states of all Hedonians, including relevant memories and signals in transit. The transition rule K assigns a probability to each possible set B of next states given the interaction network G and allocations R. The rule can couple the experiences of several Hedonians."
+      }
+    },
+    {
+      "id": "hedonian-network",
+      "name": "Hedonian Network",
+      "definition": "The dynamic network of Hedonians and their interactions within Hedonia.",
+      "description": "The nodes are Hedonians and the edges are Hedonian Links. Several Hedonians can share a computron, and one mind can run across several computrons. The same social network can therefore correspond to different physical networks.",
+      "route": "/wiki/hedonian-network",
+      "status": "Hedoniology",
+      "related": [
+        "hedoniology",
+        "hedonian-link",
+        "hedonian-clique",
+        "hedonian-dynamics",
+        "hedonian-proximity",
+        "computron-network",
+        "tronnet"
+      ],
+      "mathematics": {
+        "label": "A graph that changes over time",
+        "equations": [
+          "G_t=(P_t,E_t),\\qquad E_t\\subseteq\\{\\{i,j\\}: i,j\\in P_t,\\ i\\ne j\\}"
+        ],
+        "note": "P is the population. Each pair in E has a direct link at time t. This version records the existence of the channel. Information flow and influence along it can differ by direction."
+      }
+    },
+    {
+      "id": "hedonian-link",
+      "name": "Hedonian Link",
+      "definition": "An interaction channel between Hedonians.",
+      "description": "A shared conversation can link two Hedonians even when the underlying signal passes through several computrons. A link can remain available during a pause in the conversation.",
+      "route": "/wiki/hedonian-link",
+      "status": "Hedoniology",
+      "related": [
+        "hedonian-network",
+        "hedonian-coupling",
+        "hedonian-clique",
+        "informational-flux",
+        "hedonic-flux",
+        "computron-link"
+      ],
+      "mathematics": {
+        "label": "Direct interaction",
+        "equations": [
+          "L_{ij}(t)=\\mathbf 1_{\\{\\{i,j\\}\\in E_t\\}}"
+        ],
+        "note": "The indicator is one for a direct channel and zero otherwise. A path through an intermediary alone leaves the indicator at zero."
+      }
+    },
+    {
+      "id": "hedonian-coupling",
+      "name": "Hedonian Coupling",
+      "definition": "The degree to which the experiential evolution of one Hedonian depends on another.",
+      "description": "Changing one musician’s tempo may change what a second musician hears and plays. If the first musician cannot hear the second, the coupling can be stronger in one direction than in the other.",
+      "route": "/wiki/hedonian-coupling",
+      "status": "Hedoniology",
+      "related": [
+        "hedonian-dynamics",
+        "hedonian-link",
+        "hedonian-proximity",
+        "informational-flux",
+        "hedonic-flux"
+      ],
+      "mathematics": {
+        "label": "An example measure of directed influence",
+        "equations": [
+          "C_{i\\to j}=\\tfrac12\\sum_x\\big|p_j(x\\mid\\operatorname{do}(u_i=u))-p_j(x\\mid\\operatorname{do}(u_i=u^\\prime))\\big|"
+        ],
+        "note": "Compare the probabilities of j’s next experiences x under two specified actions by i, with the same starting conditions. For discrete outcomes the distance ranges from zero for equal distributions to one for disjoint outcomes. This choice measures how much the action changes the distribution, regardless of whether j enjoys the change."
+      }
+    },
+    {
+      "id": "hedonian-proximity",
+      "name": "Hedonian Proximity",
+      "definition": "The physical, virtual, or informational closeness of Hedonians.",
+      "description": "Two Hedonians can sit beside each other in a virtual theater while distant computrons support their experiences. Physical distance constrains signal delay, virtual distance locates them in the scene, and informational distance depends on how they exchange information.",
+      "route": "/wiki/hedonian-proximity",
+      "status": "Hedoniology",
+      "related": [
+        "hedonian-attributes",
+        "hedonian-network",
+        "hedonian-coupling",
+        "hedonian-link",
+        "computron-communication-window"
+      ]
+    },
+    {
+      "id": "hedonian-clique",
+      "name": "Hedonian Clique",
+      "definition": "A subset of Hedonians in the Hedonian Network in which every pair of distinct Hedonians is directly linked.",
+      "description": "Three friends form a clique when all three pairs share direct links. If two communicate only through the third, the group is connected but falls short of a clique. A Hedonian can belong to several overlapping cliques.",
+      "route": "/wiki/hedonian-clique",
+      "status": "Hedoniology",
+      "related": [
+        "hedonian-network",
+        "hedonian-link",
+        "hedonian-coupling"
+      ],
+      "mathematics": {
+        "label": "Every possible pair is linked",
+        "equations": [
+          "C\\subseteq P_t,\\qquad \\forall\\,i,j\\in C,\\ i\\ne j\\Longrightarrow\\{i,j\\}\\in E_t",
+          "|E_t[C]|=\\frac{|C|(|C|-1)}{2}"
+        ],
+        "note": "Eₜ[C] contains the links within C, counting each unordered pair once. Four members require six direct links."
+      },
+      "diagram": {
+        "src": "/definition-art/hedonian-clique.svg",
+        "alt": "Two cliques, ABC and BCD, share the link BC. A and D have no direct link, so the four Hedonians together do not form a clique."
+      }
+    },
+    {
+      "id": "informational-flux",
+      "name": "Informational Flux",
+      "definition": "The rate of information transmission between systems, including Hedonians and computrons.",
+      "description": "A message exchanged by two Hedonians can traverse several Computron Links. Counting the message once measures delivery between the Hedonians. Counting every transmission measures traffic across the infrastructure.",
+      "route": "/wiki/informational-flux",
+      "status": "Network quantity",
+      "related": [
+        "hedonian-link",
+        "hedonic-flux",
+        "computron-link",
+        "computron-network",
+        "tronnet"
+      ],
+      "mathematics": {
+        "label": "Mean transmission rate",
+        "equations": [
+          "\\Phi^I_{i\\to j}=\\frac{B_{i\\to j}}{\\Delta t}"
+        ],
+        "note": "B counts the bits transmitted from i to j over a positive time interval. Specify the channel, clock, and whether repeat transmissions count. With time in seconds the rate is in bits per second."
+      }
+    },
+    {
+      "id": "hedonic-flux",
+      "name": "Hedonic Flux",
+      "definition": "The rate at which one Hedonian causally contributes to the pleasure of another.",
+      "description": "A few words from a friend may bring more pleasure than a long broadcast. Both friends can gain pleasure from one exchange. Hedonic Transfer concerns a separate operation in which an allotment of value changes hands.",
+      "route": "/wiki/hedonic-flux",
+      "status": "Proposed causal measure",
+      "related": [
+        "informational-flux",
+        "hedonian-coupling",
+        "hedonian-link",
+        "hedonic-transfer",
+        "hedonic-value"
+      ],
+      "mathematics": {
+        "label": "One possible counterfactual measure",
+        "equations": [
+          "\\Phi^H_{i\\to j}=\\frac{\\mathbb E[V_j^{\\rm interaction}]-\\mathbb E[V_j^{\\rm baseline}]}{\\Delta t}"
+        ],
+        "note": "V is the total hedonic value experienced by j over the same positive interval in two scenarios, one with a specified interaction from i and one with a chosen alternative. The signed result depends on that comparison. Contributions from several interactions can overlap, so summing them may double count the effect."
+      }
+    },
+    {
+      "id": "hedonian-architecture",
+      "name": "Hedonian Architecture",
+      "definition": "The computational organization of a Hedonian, encompassing cognitive, sensory, and somatic architecture.",
+      "description": "Consider catching a ball in Hedonia. A Hedonian sees the arc, anticipates the catch, and closes a hand around the ball. These functions work together even if the virtual hand contains no muscles.",
+      "route": "/wiki/hedonian-architecture",
+      "status": "Hedoniology",
+      "related": [
+        "hedoniology",
+        "hedonian",
+        "hedonian-brain",
+        "hedonian-algorithm",
+        "organless-body",
+        "hedonian-attributes"
+      ],
+      "groups": [
+        {
+          "title": "How a Hedonian experiences a world",
+          "items": [
+            {
+              "name": "Cognitive Architecture",
+              "text": "The organization of thought, memory, reasoning, imagination, and preferences."
+            },
+            {
+              "name": "Sensory Architecture",
+              "text": "The organization of sensory modalities and how they produce perceptions such as sight, hearing, taste, and touch."
+            },
+            {
+              "name": "Somatic Architecture",
+              "text": "The organization of a virtual body, including its form, movement, and interactions with its surroundings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hedonian-algorithm",
+      "name": "Hedonian Algorithm",
+      "definition": "The computational procedure governing the generation and evolution of a Hedonian’s experiences.",
+      "description": "The architecture specifies how the parts of a Hedonian fit together. The algorithm specifies how they use memory, sensory input, and messages from other Hedonians to produce the next experience.",
+      "route": "/wiki/hedonian-algorithm",
+      "status": "Hedoniology",
+      "related": [
+        "hedonian-architecture",
+        "hedonian-dynamics",
+        "hedonian-attributes",
+        "hedonic-algorithm",
+        "hedonian-experience"
+      ],
+      "mathematics": {
+        "label": "A discrete update rule",
+        "equations": [
+          "x_i(k+1)=F_i(x_i(k),s_i(k),m_i(k))"
+        ],
+        "note": "In this example x is the internal state, including memory, s is sensory input and m is the set of messages that have arrived from other Hedonians by step k."
+      }
+    },
+    {
+      "id": "organless-body",
+      "name": "Organless Body",
+      "definition": "A virtual body rendered through its surface and interactions, with biological processes removed and their desirable sensations generated directly.",
+      "description": "A Hedonian can taste fruit, feel its texture, and enjoy a sense of fullness without simulating digestion. The system can devote resources to enhancing those sensations and the mental experience of the meal.",
+      "route": "/wiki/organless-body",
+      "status": "Proposed form of embodiment",
+      "related": [
+        "hedonian-architecture",
+        "hedonian-efficiency-principle",
+        "hedonian-experience",
+        "hedonian",
+        "hedonium"
+      ]
+    },
+    {
+      "id": "hedonian-attributes",
+      "name": "Hedonian Attributes",
+      "definition": "The properties that describe a Hedonian at a given time, including the mind, its resources, its location, and its relationships.",
+      "description": "The same Hedonian can change attributes over time. A move between computrons can alter physical location while the Hedonian remains in the same virtual room with the same companions.",
+      "route": "/wiki/hedonian-attributes",
+      "status": "Hedoniology",
+      "related": [
+        "hedonian",
+        "hedonian-architecture",
+        "hedonian-proximity",
+        "hedonian-distributions",
+        "hedonic-scale",
+        "universal-value-allocation-function"
+      ],
+      "groups": [
+        {
+          "title": "Mind and computation",
+          "items": [
+            {
+              "name": "Mind Size",
+              "text": "The extent of a mind’s active organization, measured for example by the number of interacting computational units at a chosen resolution."
+            },
+            {
+              "name": "Mind Speed",
+              "text": "The pace of subjective experience relative to a reference clock, such as subjective seconds per physical second."
+            },
+            {
+              "name": "Memory Capacity",
+              "text": "The amount of information a Hedonian can retain and retrieve."
+            },
+            {
+              "name": "Computational Universality",
+              "href": "/wiki/computational-universality",
+              "text": "Whether the architecture can simulate any Turing-computable procedure given sufficient resources."
+            }
+          ]
+        },
+        {
+          "title": "Pleasure and allocation",
+          "items": [
+            {
+              "name": "Hedonic Scale",
+              "href": "/wiki/hedonic-scale",
+              "text": "The magnitude of the hedonic value a Hedonian realizes on a specified measure."
+            },
+            {
+              "name": "Hedonic Speed",
+              "text": "The rate of hedonic value production, expressed in hedons per second when the hedon serves as the unit of value."
+            },
+            {
+              "name": "Hedonic Value Allocation",
+              "text": "The amount of hedonic value allotted to a Hedonian over a specified interval or lifetime."
+            }
+          ]
+        },
+        {
+          "title": "Location and social life",
+          "items": [
+            {
+              "name": "Physical and Virtual Location",
+              "text": "Where the supporting computation takes place and where the Hedonian is situated in a virtual world."
+            },
+            {
+              "name": "Personality",
+              "text": "The characteristic patterns of a Hedonian’s thoughts, feelings, and behavior."
+            },
+            {
+              "name": "Preferences",
+              "text": "How the Hedonian ranks possible experiences and outcomes."
+            },
+            {
+              "name": "Relationships",
+              "text": "The connections a Hedonian maintains with others, including those that persist between interactions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hedonian-efficiency-principle",
+      "name": "Hedonian Efficiency Principle",
+      "definition": "Hedonians are organized to maximize pleasure for their allocated resources, eliminating unnecessary processes and optimizing those that contribute to pleasurable experience.",
+      "description": "An Organless Body illustrates the principle. If two designs provide the same experiences, one can free resources for other experiences by omitting the simulation of unused organs. The comparison includes the cost of sustaining memory, relationships, and future experiences.",
+      "route": "/wiki/hedonian-efficiency-principle",
+      "status": "Proposed design principle",
+      "related": [
+        "hedonian",
+        "hedoniology",
+        "hedonic-optimality",
+        "hedonic-capacity",
+        "hedonic-algorithmic-efficiency",
+        "organless-body"
+      ],
+      "mathematics": {
+        "label": "A test for avoidable cost",
+        "equations": [
+          "A(O^\\prime)\\ge A(O),\\qquad C(O^\\prime)<C(O)"
+        ],
+        "note": "Compare feasible designs over the same interval and under the same requirements. If an alternative O′ preserves or increases pleasure A while reducing cost C, the original design has avoidable cost. This test alone cannot certify a global optimum."
+      }
+    },
+    {
+      "id": "tron-region",
+      "name": "Tron Region",
+      "definition": "A maximal connected region of space with the same set of Trons capable of affecting every point in it.",
+      "description": "A point that only A and B can affect belongs to a different region from one that A, B, and C can all affect. Two disconnected regions may have the same membership. The empty set labels space outside every Tron’s reach.",
+      "route": "/wiki/tron-region",
+      "status": "Tron Theory geometry",
+      "related": [
+        "tron-arrangement",
+        "tron-overlap-partitioning",
+        "affectable-universe",
+        "tron-domain",
+        "tron-overlap-domain",
+        "computronium-universe-percolation-theory"
+      ],
+      "mathematics": {
+        "label": "Exact membership within a reference space",
+        "equations": [
+          "S(x)=\\{i:x\\in U_i\\},\\qquad D_S=\\{x\\in D:S(x)=S\\}"
+        ],
+        "note": "Fix a reference space D and a common rule for reach. Uᵢ is the space Tron i can affect. Away from the boundaries, each connected component with exactly the same membership S is one Tron Region. The arrangement also records the boundaries themselves.",
+        "references": [
+          {
+            "title": "Explore the expanding universe percolation model",
+            "href": "/models/expanding-computronium-universe-percolation"
+          }
+        ]
+      },
+      "diagram": {
+        "src": "/definition-art/tron-region.svg",
+        "alt": "A slice through two overlapping spheres shows four memberships. A and B can both affect the highlighted lens."
+      }
+    },
+    {
+      "id": "tron-arrangement",
+      "name": "Tron Arrangement",
+      "definition": "The partition of space by the boundaries of Trons’ affectable universes, together with the incidence relations among regions, boundary surfaces, curves, and points.",
+      "description": "Crossing a single spherical boundary adds or removes one Tron from the set that can affect a location. Where spheres intersect, several boundaries meet. The arrangement records which regions touch each boundary and which boundaries meet at each intersection.",
+      "route": "/wiki/tron-arrangement",
+      "status": "Tron Theory geometry",
+      "related": [
+        "tron-region",
+        "tron-overlap-partitioning",
+        "affectable-universe",
+        "tron-domain",
+        "tron-overlap-domain",
+        "tron-percolation-time",
+        "computronium-universe-percolation-theory"
+      ],
+      "mathematics": {
+        "label": "Spherical limits in exponentially expanding space",
+        "equations": [
+          "a(t)=e^{Ht},\\qquad R_i=\\int_{t_i}^{\\infty}\\frac{v}{a(t)}\\,dt=\\frac{v}{H}e^{-Ht_i}",
+          "\\partial U_i=\\{x:\\|x-x_i\\|=R_i\\}"
+        ],
+        "note": "For constant expansion rate H > 0 and constant local front speed v > 0, the limiting comoving radius depends on the birth time tᵢ. Later births have smaller limits. The front approaches its own limit over time. The partition records potential reach regardless of which Tron reaches a point first.",
+        "references": [
+          {
+            "title": "Explore the expanding universe percolation model",
+            "href": "/models/expanding-computronium-universe-percolation"
+          }
+        ]
+      },
+      "diagram": {
+        "src": "/definition-art/tron-arrangement.svg",
+        "alt": "A slice of three spheres shows all eight possible membership sets. The intersection of A and B is split into two regions by the boundary of C."
+      }
+    }
+  ]
+}
