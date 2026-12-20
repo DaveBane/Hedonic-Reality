@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Tronverse Saturation",
+    "summary": "The related entry now links to the Tron Saturation Surface.",
+    "route": "/wiki/tronverse-saturation",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/tron-glossary-links.json",
+    "sha256": "e5ab3921875b73e352701861eeaaec3d2f607e805c5875b6d4f98f406ab0d0d1"
+  },
+  {
+    "category": "Terms",
+    "title": "Multitron",
+    "summary": "Added links to Tron, Monotron and Clustertron to distinguish a connected group from its individual members.",
+    "route": "/wiki/multitron",
+    "action": "Updated",
+    "date": "2026-12-20",
+    "asset": "/tron-glossary-links.json",
+    "sha256": "e5ab3921875b73e352701861eeaaec3d2f607e805c5875b6d4f98f406ab0d0d1"
+  },
+  {
+    "category": "Terms",
     "title": "Maxtron–Maxobserverse Conjecture",
     "summary": "A Maxtron realizes the Maxobserverse as a single unified experience. The agent corresponding to that experience is God.",
     "route": "/wiki/maxtron-maxobserverse-conjecture",

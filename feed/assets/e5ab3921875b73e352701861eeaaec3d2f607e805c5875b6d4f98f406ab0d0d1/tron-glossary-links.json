@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-20",
+  "changes": [
+    {
+      "title": "Tronverse Saturation",
+      "route": "/wiki/tronverse-saturation",
+      "summary": "The related entry now links to the Tron Saturation Surface.",
+      "links": [
+        "/wiki/tron-saturation-surface"
+      ]
+    },
+    {
+      "title": "Multitron",
+      "route": "/wiki/multitron",
+      "summary": "Added links to Tron, Monotron and Clustertron to distinguish a connected group from its individual members.",
+      "links": [
+        "/wiki/tron",
+        "/wiki/monotron",
+        "/wiki/clustertron"
+      ]
+    }
+  ]
+}
