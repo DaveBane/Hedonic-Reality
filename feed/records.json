@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Realityhedral Symmetry Group",
+    "summary": "The group of all automorphisms of the Realityhedron that preserve its intrinsic observational and hedonic structure. Under the Polytopal Reality Conjecture, every fundamental symmetry of Reality must belong to this group.",
+    "route": "/wiki/realityhedral-symmetry-group",
+    "action": "Added",
+    "date": "2026-12-21",
+    "asset": "/realityhedral-symmetry-group.json",
+    "sha256": "846d14eae84dd8711858a594ca10d6457a2f2e88ac1e6457f923aecaf3db79ca"
+  },
+  {
+    "category": "Terms",
     "title": "Telos",
     "summary": "The ultimate end toward which a process is directed. Hedonic Reality proposes that the telos of universal evolution is the maximization of hedonic value.",
     "route": "/wiki/telos",

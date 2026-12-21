@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-21",
+  "terms": [
+    {
+      "id": "realityhedral-symmetry-group",
+      "name": "Realityhedral Symmetry Group",
+      "definition": "The group of all automorphisms of the Realityhedron that preserve its intrinsic observational and hedonic structure. Under the Polytopal Reality Conjecture, every fundamental symmetry of Reality must belong to this group.",
+      "description": "An automorphism of the face lattice permutes faces while preserving inclusion in both directions. If one observerse is a constituent of another, their images must have the same relationship. A permutation that exchanges faces with different intrinsic hedonic amplitudes falls outside the group.",
+      "status": "Definition"
+    }
+  ]
+}
