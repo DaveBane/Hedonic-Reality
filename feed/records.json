@@ -1,6 +1,56 @@
 [
   {
     "category": "Terms",
+    "title": "Telos",
+    "summary": "The ultimate end toward which a process is directed. Hedonic Reality proposes that the telos of universal evolution is the maximization of hedonic value.",
+    "route": "/wiki/telos",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/telos-and-tron-homogeneity.json",
+    "sha256": "47b730214a1bdc0f6f5d5e379af6eaa09fc25da5402cdeb1cd7c6206304c393a"
+  },
+  {
+    "category": "Terms",
+    "title": "Ethical Mathematical Necessity",
+    "summary": "The conjecture that logic necessitates mathematical structure and that the goodness of conscious mathematical existence makes absolute nothingness impossible.",
+    "route": "/wiki/ethical-mathematical-necessity",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/telos-and-tron-homogeneity.json",
+    "sha256": "47b730214a1bdc0f6f5d5e379af6eaa09fc25da5402cdeb1cd7c6206304c393a"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmic Homogeneity Scale",
+    "summary": "The scale above which a specified cosmic distribution becomes statistically homogeneous to a chosen tolerance.",
+    "route": "/wiki/cosmic-homogeneity-scale",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/telos-and-tron-homogeneity.json",
+    "sha256": "47b730214a1bdc0f6f5d5e379af6eaa09fc25da5402cdeb1cd7c6206304c393a"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmic Homogeneity Breaking",
+    "summary": "The hypothesized emergence of large-scale variations in matter density as Trons redistribute matter on previously homogeneous scales.",
+    "route": "/wiki/cosmic-homogeneity-breaking",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/telos-and-tron-homogeneity.json",
+    "sha256": "47b730214a1bdc0f6f5d5e379af6eaa09fc25da5402cdeb1cd7c6206304c393a"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Homogeneity Scale",
+    "summary": "The proposed scale above which the matter distribution of the Tronverse becomes statistically homogeneous again after redistribution by Trons.",
+    "route": "/wiki/tron-homogeneity-scale",
+    "action": "Added",
+    "date": "2026-12-20",
+    "asset": "/telos-and-tron-homogeneity.json",
+    "sha256": "47b730214a1bdc0f6f5d5e379af6eaa09fc25da5402cdeb1cd7c6206304c393a"
+  },
+  {
+    "category": "Terms",
     "title": "Tronverse Saturation",
     "summary": "The related entry now links to the Tron Saturation Surface.",
     "route": "/wiki/tronverse-saturation",

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "terms": [
+    {
+      "id": "telos",
+      "name": "Telos",
+      "definition": "The ultimate end toward which a process is directed. Hedonic Reality proposes that the telos of universal evolution is the maximization of hedonic value.",
+      "description": "Telos concerns the direction of evolution. Ethical Mathematical Necessity addresses a separate question of why conscious mathematical reality exists at all.",
+      "status": "Philosophical concept"
+    },
+    {
+      "id": "ethical-mathematical-necessity",
+      "name": "Ethical Mathematical Necessity",
+      "definition": "The conjecture that logic necessitates mathematical structure and that the goodness of conscious mathematical existence makes absolute nothingness impossible.",
+      "description": "The conjecture connects Mathematical Universalism, Idealism and Axiarchism. It goes beyond the claim that valence determines hedonic amplitude. Showing why goodness would require a conscious reality to exist remains an open problem.",
+      "status": "Metaphysical conjecture"
+    },
+    {
+      "id": "cosmic-homogeneity-scale",
+      "name": "Cosmic Homogeneity Scale",
+      "definition": "The scale above which a specified cosmic distribution becomes statistically homogeneous to a chosen tolerance.",
+      "description": "At a fixed cosmic time, compare the average densities inside spheres of increasing radius centered at different locations. The inferred scale depends on what is measured, the statistic used and the tolerance chosen.",
+      "status": "Cosmology"
+    },
+    {
+      "id": "cosmic-homogeneity-breaking",
+      "name": "Cosmic Homogeneity Breaking",
+      "definition": "The hypothesized emergence of large-scale variations in matter density as Trons redistribute matter on previously homogeneous scales.",
+      "description": "A Tron could concentrate matter in some regions while depleting others. To test the hypothesis, compare the resulting density variations with those of a universe evolved from the same initial conditions without Tron activity.",
+      "status": "Tron Theory hypothesis"
+    },
+    {
+      "id": "tron-homogeneity-scale",
+      "name": "Tron Homogeneity Scale",
+      "definition": "The proposed scale above which the matter distribution of the Tronverse becomes statistically homogeneous again after redistribution by Trons.",
+      "description": "The hypothesis predicts a larger scale than the original Cosmic Homogeneity Scale. Compare both using the same density statistic, tolerance and distance convention. If the Tron scale exceeds the cosmic scale, Super-Cosmic Homogeneity Scale is an alternative name. Whether homogeneity returns within the available volume remains open.",
+      "status": "Tron Theory hypothesis"
+    }
+  ],
+  "related": {
+    "telos": [
+      "ethical-mathematical-necessity",
+      "hedonic-realism",
+      "hedonic-universal-evolution",
+      "axiarchism"
+    ],
+    "ethical-mathematical-necessity": [
+      "telos",
+      "axiarchism",
+      "mathematical-universalism",
+      "idealism",
+      "consciousness",
+      "axiom-of-reality"
+    ],
+    "cosmic-homogeneity-scale": [
+      "cosmic-homogeneity-breaking",
+      "tron-homogeneity-scale",
+      "cosmic-time"
+    ],
+    "cosmic-homogeneity-breaking": [
+      "cosmic-homogeneity-scale",
+      "tron-homogeneity-scale",
+      "tronverse",
+      "tron"
+    ],
+    "tron-homogeneity-scale": [
+      "cosmic-homogeneity-scale",
+      "cosmic-homogeneity-breaking",
+      "tronverse",
+      "tronverse-saturation"
+    ]
+  }
+}

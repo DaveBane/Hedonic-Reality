@@ -1,0 +1,6 @@
+{
+  "id": "cosmic-homogeneity-scale",
+  "name": "Cosmic Homogeneity Scale",
+  "definition": "The scale above which a specified cosmic distribution becomes statistically homogeneous to a chosen tolerance.",
+  "route": "/wiki/cosmic-homogeneity-scale"
+}
