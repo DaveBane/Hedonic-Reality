@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Realityhedral Symmetry Group",
+    "summary": "Realityhedral Symmetry Group (RSG) is now a subsection of Symmetry Group of Reality (SGR). The original link opens the subsection directly.",
+    "route": "/wiki/symmetry-group-of-reality#realityhedral-symmetry-group",
+    "action": "Merged",
+    "date": "2026-12-21",
+    "asset": "/realityhedral-symmetry-section.json",
+    "sha256": "44408c6d4a3afb026cc1f6c3cd9d51f9db5317ee4dbca3d4ed096b7f1c948577"
+  },
+  {
+    "category": "Terms",
     "title": "Symmetry Group of Reality",
     "summary": "Observational Symmetry Group now redirects to Symmetry Group of Reality. The entry asks whether the group alone can determine the observerses, their constituency order and their conscious volumes.",
     "route": "/wiki/symmetry-group-of-reality",

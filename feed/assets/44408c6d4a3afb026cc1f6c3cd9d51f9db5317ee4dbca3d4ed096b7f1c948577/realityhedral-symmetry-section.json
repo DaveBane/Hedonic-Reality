@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-21",
+  "terms": [
+    {
+      "id": "symmetry-group-of-reality",
+      "name": "Symmetry Group of Reality",
+      "domain": "hedonic-reality",
+      "definition": "The group of all invertible transformations that preserve the specified fundamental structure of reality, with composition as the group operation.",
+      "description": "The Symmetry Group of Reality (SGR) depends on what the theory takes as fundamental. For the bare obserposet it consists of all bijections preserving and reflecting the order. For Obserspace equipped with conscious volume, a symmetry must also preserve that volume.\n\nAdding dependence or hedonic data can shrink the group.\n\nCan the group alone determine Obserspace? This inverse problem asks whether the group’s internal structure uniquely determines the observerses, their constituency order and their conscious volumes, without supplying the observerses or their relations in advance.\n\nFor example, the subgroups form a lattice under inclusion. It remains open whether that lattice identifies the observerses and their constituency order, and how the group could determine conscious volume.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "symmetries-of-reality",
+        "obserspace",
+        "fixed-point-reality-theory",
+        "reality-self-duality-conjecture",
+        "observational-invariance",
+        "obserposet",
+        "realityhedron",
+        "polytopal-reality-conjecture",
+        "face-lattice"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/symmetry-group-of-reality",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    }
+  ],
+  "sections": {
+    "symmetry-group-of-reality": [
+      {
+        "id": "realityhedral-symmetry-group",
+        "title": "Realityhedral Symmetry Group",
+        "text": "Under the Polytopal Reality Conjecture, every fundamental symmetry of Reality acts on the faces of the Realityhedron. The Realityhedral Symmetry Group (RSG) consists of all automorphisms of its face lattice that preserve the intrinsic observational and hedonic structure.",
+        "equations": [
+          "\\mathrm{RSG}\\leq\\operatorname{Aut}\\!\\left(\\mathcal{L}(\\mathcal{R})\\right)"
+        ],
+        "note": "Here ℛ denotes the Realityhedron and ℒ(ℛ) its face lattice. An automorphism of the face lattice permutes faces while preserving inclusion in both directions. If one observerse is a constituent of another, their images must have the same relationship. A permutation that exchanges faces with different intrinsic hedonic amplitudes falls outside the group."
+      }
+    ]
+  },
+  "redirects": {
+    "/wiki/realityhedral-symmetry-group": "/wiki/symmetry-group-of-reality#realityhedral-symmetry-group"
+  }
+}
