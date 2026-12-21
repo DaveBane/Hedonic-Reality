@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Symmetry Group of Reality",
+    "summary": "Observational Symmetry Group now redirects to Symmetry Group of Reality. The entry asks whether the group alone can determine the observerses, their constituency order and their conscious volumes.",
+    "route": "/wiki/symmetry-group-of-reality",
+    "action": "Merged",
+    "date": "2026-12-21",
+    "asset": "/symmetry-group-of-reality.json",
+    "sha256": "d6588998e039fb63feba9110e8fab89d1918af9406c0058ffe38872f60e0b72e"
+  },
+  {
+    "category": "Terms",
     "title": "Realityhedral Symmetry Group",
     "summary": "The group of all automorphisms of the Realityhedron that preserve its intrinsic observational and hedonic structure. Under the Polytopal Reality Conjecture, every fundamental symmetry of Reality must belong to this group.",
     "route": "/wiki/realityhedral-symmetry-group",

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-21",
+  "terms": [
+    {
+      "id": "symmetry-group-of-reality",
+      "name": "Symmetry Group of Reality",
+      "domain": "hedonic-reality",
+      "definition": "The group of all invertible transformations that preserve the specified fundamental structure of reality, with composition as the group operation.",
+      "description": "The Symmetry Group of Reality (SGR) depends on what the theory takes as fundamental. For the bare obserposet it consists of all bijections preserving and reflecting the order. For Obserspace equipped with conscious volume, a symmetry must also preserve that volume.\n\nAdding dependence or hedonic data can shrink the group.\n\nCan the group alone determine Obserspace? This inverse problem asks whether the group’s internal structure uniquely determines the observerses, their constituency order and their conscious volumes, without supplying the observerses or their relations in advance.\n\nFor example, the subgroups form a lattice under inclusion. It remains open whether that lattice identifies the observerses and their constituency order, and how the group could determine conscious volume.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "symmetries-of-reality",
+        "obserspace",
+        "fixed-point-reality-theory",
+        "reality-self-duality-conjecture",
+        "observational-invariance",
+        "obserposet",
+        "realityhedral-symmetry-group"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/symmetry-group-of-reality",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    }
+  ],
+  "redirects": {
+    "/wiki/observational-symmetry-group": "/wiki/symmetry-group-of-reality"
+  }
+}
