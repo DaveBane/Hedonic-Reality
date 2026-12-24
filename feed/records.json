@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Surfaceology",
+    "summary": "A formulation of scattering amplitudes using curves on combinatorial surfaces.",
+    "route": "/wiki/surfaceology",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/surfaceology-20261224.json",
+    "sha256": "2af2f29712f1608a31c8fde0ac86d04fdc33de887a9c6afba5832caa9d1cab4c"
+  },
+  {
+    "category": "Terms",
+    "title": "Celestial Holography",
+    "summary": "Added a related link to Surfaceology. Both are candidate recovery targets for Hedonic Reality, not foundational assumptions.",
+    "route": "/wiki/celestial-holography",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/surfaceology-20261224.json",
+    "sha256": "2af2f29712f1608a31c8fde0ac86d04fdc33de887a9c6afba5832caa9d1cab4c"
+  },
+  {
+    "category": "Terms",
     "title": "Bayesian Model Selection (BMS)",
     "summary": "The assignment and comparison of posterior probabilities of models given observational data and prior probabilities.",
     "route": "/wiki/bayesian-model-selection",

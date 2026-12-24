@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-24",
+  "terms": [
+    {
+      "id": "surfaceology",
+      "name": "Surfaceology",
+      "domain": "hedohedral-geometry",
+      "definition": "A formulation of scattering amplitudes using curves on combinatorial surfaces.",
+      "description": "Nima Arkani-Hamed and collaborators developed a curve-integral formalism for scattering. A combinatorial surface with marked boundary points and possibly handles or punctures organizes curves carrying kinematic data. Compatible curves describe triangulations and scattering channels; the formalism uses this data to compute amplitudes in specified theories, including colored cubic scalar theories and extensions to Yang–Mills integrands.\n\nIn Hedonic Reality, Surfaceology and Celestial Holography are research targets: possible limiting or effective descriptions to recover from the underlying observerse geometry, not additional fundamental axioms. The celestial sphere labels asymptotic null directions and is not automatically the cosmic event horizon of a bounded observerse. A concrete test for candidate Realityhedron geometries is whether they reproduce the associahedral scattering channels, their factorization and appropriate curve data. This correspondence has not been derived. Surfaceology is unrelated to Hedonian Surface Modeling.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "celestial-holography",
+        "associahedron",
+        "canonical-form",
+        "amplitude-geometry",
+        "realityhedron",
+        "observerse"
+      ],
+      "status": "Established amplitude research program",
+      "inventionDate": null,
+      "inventionDateStatus": "Added December 24, 2026; prior research documented in 2023–2024 papers",
+      "route": "/wiki/surfaceology",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    }
+  ],
+  "celestialHolographyCrossReference": {
+    "id": "celestial-holography",
+    "related": "surfaceology"
+  },
+  "mathematics": {
+    "surfaceology": {
+      "label": "Example: four-point tree scattering",
+      "equations": [
+        "\\mathcal A_4=\\frac{1}{X_{13}}+\\frac{1}{X_{24}}"
+      ],
+      "note": "For the coupling-stripped planar cubic scalar tree amplitude, the two diagonals of a quadrilateral give the two planar channels. The variables are the corresponding inverse-propagator invariants; overall sign and propagator conventions are fixed consistently. This is the simplest triangulation example, not the all-loop curve-integral formula.",
+      "references": [
+        {
+          "title": "Arkani-Hamed et al., All Loop Scattering As A Counting Problem (2023)",
+          "href": "https://arxiv.org/abs/2309.15913"
+        },
+        {
+          "title": "Arkani-Hamed et al., Surface Kinematics and “The” Yang-Mills Integrand (2024)",
+          "href": "https://arxiv.org/abs/2408.11891"
+        }
+      ]
+    }
+  },
+  "illustrations": {
+    "surfaceology": {
+      "src": "/definition-art/surfaceology.svg",
+      "alt": "The two triangulations of a marked quadrilateral correspond to two planar scattering channels."
+    }
+  }
+}
