@@ -1,5 +1,15 @@
 [
   {
+    "category": "Models",
+    "title": "Computron Architecture",
+    "summary": "Explore how mass changes the size, cooling, latency and gravitational limits of Balltrons and Cloudtrons. A 10-billion-year Tron Dawn sets the default round-trip matter budget.",
+    "route": "/models/computron-architecture",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/computron-architecture-20261224.json",
+    "sha256": "95b7c815f304e53f8501c6a20186cde0ec5c73b81db1d1b9f567421fce1a308b"
+  },
+  {
     "category": "Terms",
     "title": "Hedonian",
     "summary": "Subcomputron, Monocomputron and Polycomputron Hedonians now appear together under Computational architecture. Their former pages redirect to the individual definitions.",
