@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-24",
+  "terms": [
+    {
+      "id": "bayesian-model-selection",
+      "name": "Bayesian Model Selection (BMS)",
+      "domain": "hedonic-reality",
+      "definition": "The assignment and comparison of posterior probabilities of models given observational data and prior probabilities.",
+      "description": "Bayes’ rule combines a theory’s prior plausibility with its likelihood for the observed data. When a theory contains unknown parameters, its marginal likelihood averages over their prior distribution instead of using only the best fit. A simplicity prior may assign more probability to shorter descriptions, for example an algorithmic prior proportional to 2 raised to minus the prefix Kolmogorov complexity of a theory under a specified coding language. This is a possible choice, not a uniquely determined Bayesian prior; exact Kolmogorov complexity is generally uncomputable. In Hedonic Reality, Bayesian Model Selection complements Version Space: hard logical constraints eliminate inconsistent candidates, while Bayesian probabilities can rank surviving theories. The result is conditional on the candidate space, priors and likelihoods, and even a high posterior probability does not prove the TOE Determinability Hypothesis.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "version-space",
+        "toe-determinability-hypothesis",
+        "hedonic-reality",
+        "realityhedron"
+      ],
+      "status": "Established statistical method",
+      "inventionDate": null,
+      "inventionDateStatus": "Added December 24, 2026; established method",
+      "route": "/wiki/bayesian-model-selection",
+      "image": null,
+      "imageHint": "Conceptual diagram",
+      "aliases": [
+        "BMS",
+        "Bayesian Model Selection"
+      ]
+    },
+    {
+      "id": "version-space",
+      "name": "Version Space",
+      "domain": "hedonic-reality",
+      "definition": "The set of all theories consistent with a given dataset.",
+      "description": "In machine learning, Tom Mitchell introduced version-space learning in 1977. Here the concept is applied to physical theories: fix a candidate theory space and a criterion for consistency with observations. Accumulating constraints can only remove candidates if earlier constraints and the candidate space remain fixed. Multiple distinct surviving theories represent underdetermination. Bayesian Model Selection (BMS) can assign relative posterior probabilities to those candidates using priors and observational likelihoods. The hard consistency criterion and probabilistic ranking serve different purposes.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "bayesian-model-selection",
+        "toe-determinability-hypothesis",
+        "hedonic-reality",
+        "axiom-of-reality"
+      ],
+      "status": "Established mathematical concept",
+      "inventionDate": null,
+      "inventionDateStatus": "Standard concept documented in Mitchell (1977); added December 24, 2026",
+      "route": "/wiki/version-space",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    }
+  ],
+  "mathematics": {
+    "bayesian-model-selection": {
+      "label": "Posterior probabilities of theories",
+      "equations": [
+        "P(T_i\\mid D)=\\frac{P(D\\mid T_i)P(T_i)}{\\sum_j P(D\\mid T_j)P(T_j)}",
+        "P(D\\mid T_i)=\\int P(D\\mid\\theta_i,T_i)\\,\\pi_i(\\theta_i)\\,d\\theta_i",
+        "P(T_i)\\propto 2^{-K(T_i)}\\quad\\text{(optional simplicity prior)}"
+      ],
+      "note": "The sum ranges over a specified finite or countable candidate set; the integral uses a specified parameter prior (or a sum for discrete parameters). The complexity prior is optional and depends on the coding convention. Equal evidence does not force equal posterior probabilities.",
+      "references": [
+        {
+          "title": "Robert E. Kass and Adrian E. Raftery, Bayes Factors (1995)",
+          "href": "https://doi.org/10.1080/01621459.1995.10476572"
+        }
+      ]
+    }
+  },
+  "illustrations": {
+    "bayesian-model-selection": {
+      "src": "/definition-art/bayesian-model-selection.svg",
+      "alt": "Two illustrative theories receive different priors and likelihoods, producing normalized posterior probabilities."
+    }
+  }
+}

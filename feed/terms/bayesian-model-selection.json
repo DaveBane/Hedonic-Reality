@@ -1,0 +1,6 @@
+{
+  "id": "bayesian-model-selection",
+  "name": "Bayesian Model Selection (BMS)",
+  "definition": "The assignment and comparison of posterior probabilities of models given observational data and prior probabilities.",
+  "route": "/wiki/bayesian-model-selection"
+}

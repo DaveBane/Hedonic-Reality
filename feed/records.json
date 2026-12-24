@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Bayesian Model Selection (BMS)",
+    "summary": "The assignment and comparison of posterior probabilities of models given observational data and prior probabilities.",
+    "route": "/wiki/bayesian-model-selection",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/bayesian-model-selection-20261224.json",
+    "sha256": "aad64d5b3d4d6581d954eb9a5c0a0742691d0bb4919f3d730a40075b024b2e61"
+  },
+  {
+    "category": "Terms",
+    "title": "Version Space",
+    "summary": "Added the Bayesian Model Selection cross-reference and explained the difference between exact compatibility and posterior ranking.",
+    "route": "/wiki/version-space",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/bayesian-model-selection-20261224.json",
+    "sha256": "aad64d5b3d4d6581d954eb9a5c0a0742691d0bb4919f3d730a40075b024b2e61"
+  },
+  {
+    "category": "Terms",
     "title": "Version Space",
     "summary": "The set of all theories consistent with a given dataset.",
     "route": "/wiki/version-space",
