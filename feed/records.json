@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Hedonian",
+    "summary": "Subcomputron, Monocomputron and Polycomputron Hedonians now appear together under Computational architecture. Their former pages redirect to the individual definitions.",
+    "route": "/wiki/hedonian",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-computational-types.json",
+    "sha256": "d5cf18f3ff6981a812f0e2da5837cfee20910b119a2d6b91905f932fff2a7d77"
+  },
+  {
+    "category": "Terms",
     "title": "Voronoiism",
     "summary": "The conjecture that maximizing value universally generates Voronoi geometry.",
     "route": "/wiki/voronoiism",

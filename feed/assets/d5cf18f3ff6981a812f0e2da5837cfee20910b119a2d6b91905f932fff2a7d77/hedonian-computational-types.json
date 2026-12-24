@@ -1,0 +1,33 @@
+{
+  "title": "Hedonian",
+  "section": "Computational architecture",
+  "types": [
+    {
+      "id": "subcomputron-hedonian",
+      "name": "Subcomputron Hedonian",
+      "definition": "A Hedonian whose complete brain occupies part of a computron shared with other Hedonians.",
+      "description": "Two minds sharing one computron equally each have a Hedonian Span of 0.5. They need not have the same experiences.",
+      "status": "Tron Theory terminology",
+      "route": "/wiki/hedonian#subcomputron-hedonian"
+    },
+    {
+      "id": "monocomputron-hedonian",
+      "name": "Monocomputron Hedonian",
+      "definition": "A Hedonian whose complete brain is supported exclusively by one computron that supports no other Hedonians.",
+      "description": "The computron can also perform supporting tasks or retain spare capacity. Exclusivity concerns which minds it supports.",
+      "status": "Tron Theory terminology",
+      "route": "/wiki/hedonian#monocomputron-hedonian"
+    },
+    {
+      "id": "polycomputron-hedonian",
+      "name": "Polycomputron Hedonian",
+      "definition": "A Hedonian whose brain extends across multiple computrons.",
+      "description": "A mind using a quarter of each of two computrons has a span of 0.5. Its brain is distributed even though it uses less than one computron equivalent.",
+      "status": "Tron Theory terminology",
+      "route": "/wiki/hedonian#polycomputron-hedonian"
+    }
+  ],
+  "alternativeName": {
+    "subcomputron-hedonian": "Cohedonian"
+  }
+}
