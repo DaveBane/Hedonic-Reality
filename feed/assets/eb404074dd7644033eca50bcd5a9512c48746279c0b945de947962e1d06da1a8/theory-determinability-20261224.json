@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-24",
+  "terms": [
+    {
+      "id": "version-space",
+      "name": "Version Space",
+      "domain": "hedonic-reality",
+      "definition": "The set of all theories consistent with a given dataset.",
+      "description": "In machine learning, Tom Mitchell introduced version-space learning in 1977. Here the concept is applied to physical theories: fix a candidate theory space and a criterion for consistency with observations. Accumulating constraints can only remove candidates if earlier constraints and the candidate space remain fixed. Multiple distinct surviving theories represent underdetermination.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "toe-determinability-hypothesis",
+        "hedonic-reality",
+        "axiom-of-reality"
+      ],
+      "status": "Established mathematical concept",
+      "inventionDate": null,
+      "inventionDateStatus": "Standard concept documented in Mitchell (1977); added December 24, 2026",
+      "route": "/wiki/version-space",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    },
+    {
+      "id": "toe-determinability-hypothesis",
+      "name": "TOE Determinability Hypothesis",
+      "domain": "hedonic-reality",
+      "definition": "The hypothesis that a physically obtainable dataset can reduce the version space of physical theories to a unique theory of everything, up to equivalent formulations.",
+      "description": "Proposed by David Banik on December 24, 2026. The existence of a true theory and our ability to determine it empirically are distinct questions. The hypothesis requires a dataset that distinguishes the true theory from every genuinely different admissible theory. If distinct theories remain consistent with every physically obtainable dataset, the theory of everything is empirically underdetermined within that candidate space. In Hedonic Reality, this motivates narrowing candidate Realityhedron structures by empirical constraints alongside first-principles derivations. Neither uniqueness nor empirical determinability has yet been established.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "version-space",
+        "hedonic-reality",
+        "realityhedron",
+        "polytopal-reality-conjecture",
+        "axiom-of-reality"
+      ],
+      "status": "Hypothesis",
+      "inventionDate": "2026-12-24",
+      "inventionDateStatus": "Proposed December 24, 2026",
+      "route": "/wiki/toe-determinability-hypothesis",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    }
+  ],
+  "mathematics": {
+    "version-space": {
+      "label": "Nested version spaces",
+      "equations": [
+        "\\mathcal V(D)=\\{T\\in\\mathcal T:T\\text{ is consistent with }D\\}",
+        "D_1\\subseteq D_2\\ \\Longrightarrow\\ \\mathcal V(D_2)\\subseteq\\mathcal V(D_1)"
+      ],
+      "note": "The theory space and compatibility criterion are held fixed. Noisy or stochastic data require an explicit statistical compatibility criterion.",
+      "references": [
+        {
+          "title": "Tom Mitchell, Version Spaces: A Candidate Elimination Approach to Rule Learning (1977)",
+          "href": "https://ijcai.org/proceedings/1977/68"
+        }
+      ]
+    },
+    "toe-determinability-hypothesis": {
+      "label": "Empirical determination",
+      "equations": [
+        "\\exists D\\in\\mathcal D_{\\mathrm{phys}}:\\quad |\\mathcal V(D)/{\\sim}|=1"
+      ],
+      "note": "D ranges over physically obtainable datasets, and equivalence identifies alternative formulations of the same theory, not merely theories that happen to fit the same data. Assuming the true theory is admissible and compatible with the data, the singleton is its equivalence class. This is a hypothesis, not a proven result."
+    }
+  },
+  "illustrations": {
+    "version-space": {
+      "src": "/definition-art/version-space.svg",
+      "alt": "Three nested candidate sets shrink as additional observational constraints exclude theories."
+    },
+    "toe-determinability-hypothesis": {
+      "src": "/definition-art/toe-determinability-hypothesis.svg",
+      "alt": "A sequence of observational constraints leaves one theory, illustrating the conjectured singleton outcome."
+    }
+  }
+}

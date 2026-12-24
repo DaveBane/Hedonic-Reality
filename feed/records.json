@@ -1,5 +1,25 @@
 [
   {
+    "category": "Terms",
+    "title": "Version Space",
+    "summary": "The set of all theories consistent with a given dataset.",
+    "route": "/wiki/version-space",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/theory-determinability-20261224.json",
+    "sha256": "eb404074dd7644033eca50bcd5a9512c48746279c0b945de947962e1d06da1a8"
+  },
+  {
+    "category": "Terms",
+    "title": "TOE Determinability Hypothesis",
+    "summary": "The hypothesis that a physically obtainable dataset can reduce the version space of physical theories to a unique theory of everything, up to equivalent formulations.",
+    "route": "/wiki/toe-determinability-hypothesis",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/theory-determinability-20261224.json",
+    "sha256": "eb404074dd7644033eca50bcd5a9512c48746279c0b945de947962e1d06da1a8"
+  },
+  {
     "category": "Models",
     "title": "Computron Architecture",
     "summary": "Explore how mass changes the size, cooling, latency and gravitational limits of Balltrons and Cloudtrons. A 10-billion-year Tron Dawn sets the default round-trip matter budget.",

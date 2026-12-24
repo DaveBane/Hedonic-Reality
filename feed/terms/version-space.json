@@ -1,0 +1,6 @@
+{
+  "id": "version-space",
+  "name": "Version Space",
+  "definition": "The set of all theories consistent with a given dataset.",
+  "route": "/wiki/version-space"
+}
