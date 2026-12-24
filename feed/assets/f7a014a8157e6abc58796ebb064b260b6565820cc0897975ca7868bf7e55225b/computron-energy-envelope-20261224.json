@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-24",
+  "title": "Computron Architecture",
+  "route": "/models/computron-architecture",
+  "units": "SI. Dawn and reserve ages are in Gyr. Efficiencies are dimensionless. Time samples are taken at 0, 25, 50, 75 and 100 percent of modeled operating life.",
+  "scenario": {
+    "dawn": 10,
+    "outward": 1,
+    "inward": 1,
+    "allMatter": true,
+    "density": 3000,
+    "temperature": 300,
+    "logWatts": -6,
+    "logPressure": 9,
+    "logHardware": -9,
+    "logWork": 6,
+    "margin": 10,
+    "kerr": true,
+    "holeFraction": 0.1,
+    "spin": 0.9
+  },
+  "energyDefaults": {
+    "share": 0.1,
+    "logFission": 2.6020599913279625,
+    "logFusion": 7,
+    "serviceGyr": 10,
+    "requireService": false,
+    "dutySlope": 0,
+    "valuePerJoule": 1
+  },
+  "assumptions": {
+    "emissivity": 0.9,
+    "background": 2.725,
+    "erasureFactor": 100,
+    "cloudFill": 0.001,
+    "centralSolarMasses": 3
+  },
+  "rules": {
+    "envelope": "Choose maximum eta_i times (f_i M minus fixed overhead), subject to threshold and optional initial-power reserve at each mass. A hole takes a separate core share before fuel allocation. Switches are idealized design changes.",
+    "cooling": "Balltron becomes a Cloudtron above the first pressure or surface cooling limit. Passive binding and minimum hardware are checked separately.",
+    "shrink": "dM/dt = -D w M / c^2, D=min(1,(M/1e18 kg)^beta). Reaction products retained. A mass loss dM debits dM/eta_i from the shared fuel stock. Fixed specific power at full duty produces exponential decay.",
+    "value": "An uncalibrated constant times (initial mass - current mass) c^2. Perfect capture, instantaneous costless equipment changes and interchangeable fuel are simplifying assumptions."
+  },
+  "branches": [
+    {
+      "id": "chemical",
+      "eta": 1.7691135891252534e-10,
+      "share": 0.1,
+      "overhead": 1e-12,
+      "gate": 0,
+      "unlock": 1e-11
+    },
+    {
+      "id": "fission",
+      "eta": 0.0009134856960200208,
+      "share": 0.1,
+      "overhead": 400.0000000000001,
+      "gate": 0,
+      "unlock": 4000.000000000001
+    },
+    {
+      "id": "fusion",
+      "eta": 0.0037607571894612305,
+      "share": 0.1,
+      "overhead": 10000000,
+      "gate": 0,
+      "unlock": 100000000
+    },
+    {
+      "id": "stellar",
+      "eta": 0.007,
+      "share": 0.1,
+      "overhead": 0,
+      "gate": 9.27865870681911e+30,
+      "unlock": 9.27865870681911e+30
+    },
+    {
+      "id": "accretion",
+      "eta": 0.057190958417936644,
+      "share": 0.09000000000000001,
+      "overhead": 0,
+      "gate": 5.96541e+31,
+      "unlock": 5.96541e+31
+    },
+    {
+      "id": "kerr",
+      "eta": 0.15575299199446402,
+      "share": 0.09000000000000001,
+      "overhead": 0,
+      "gate": 5.96541e+31,
+      "unlock": 5.96541e+31
+    }
+  ],
+  "crossovers": [
+    {
+      "mode": "chemical",
+      "fromKg": 2.8709788850787236e-7,
+      "toKg": 4000.0007746651936
+    },
+    {
+      "mode": "fission",
+      "fromKg": 4000.0007746651936,
+      "toKg": 132081561.5474795
+    },
+    {
+      "mode": "fusion",
+      "fromKg": 132081561.5474795,
+      "toKg": 9.27865870681911e+30
+    },
+    {
+      "mode": "stellar",
+      "fromKg": 9.27865870681911e+30,
+      "toKg": 5.96541e+31
+    },
+    {
+      "mode": "kerr",
+      "fromKg": 5.96541e+31,
+      "toKg": 1.1103700617941483e+52
+    }
+  ],
+  "examples": [
+    {
+      "initial": 1,
+      "initialFuelKg": 0.099999999999,
+      "stop": "Fuel exhausted",
+      "durationSeconds": 1589999999998.1646,
+      "sourceSequence": [
+        "chemical"
+      ],
+      "samples": [
+        {
+          "mass": 1,
+          "elapsed": 0,
+          "fuel": 0.099999999999,
+          "energy": 0,
+          "lost": 0
+        },
+        {
+          "mass": 0.9999999999955772,
+          "elapsed": 397499999999.54114,
+          "fuel": 0.07499999999908415,
+          "energy": 397499.99999866204,
+          "lost": 4.422783972798247e-12
+        },
+        {
+          "mass": 0.9999999999911544,
+          "elapsed": 794999999999.0823,
+          "fuel": 0.04999999999927886,
+          "energy": 794999.9999955662,
+          "lost": 8.845567945576934e-12
+        },
+        {
+          "mass": 0.9999999999867316,
+          "elapsed": 1192499999998.6235,
+          "fuel": 0.024999999999584147,
+          "energy": 1192499.9999907122,
+          "lost": 1.326835191833606e-11
+        },
+        {
+          "mass": 0.9999999999823088,
+          "elapsed": 1589999999998.1646,
+          "fuel": 0,
+          "energy": 1589999.9999841,
+          "lost": 1.7691135891075622e-11
+        }
+      ]
+    },
+    {
+      "initial": 1000000,
+      "initialFuelKg": 99600,
+      "stop": "Fuel exhausted",
+      "durationSeconds": 8177532014555846000,
+      "sourceSequence": [
+        "fission"
+      ],
+      "samples": [
+        {
+          "mass": 1000000,
+          "elapsed": 0,
+          "fuel": 99600,
+          "energy": 0,
+          "lost": 0
+        },
+        {
+          "mass": 999977.2534300712,
+          "elapsed": 2044383003638961400,
+          "fuel": 74699.15039950871,
+          "energy": 2044359752200335600,
+          "lost": 22.74656992879465
+        },
+        {
+          "mass": 999954.5073775488,
+          "elapsed": 4088766007277923000,
+          "fuel": 49798.867207934134,
+          "energy": 4088673002228608000,
+          "lost": 45.49262245114577
+        },
+        {
+          "mass": 999931.7618424211,
+          "elapsed": 6133149010916884000,
+          "fuel": 24899.150412392424,
+          "energy": 6132939751142582000,
+          "lost": 68.2381575788226
+        },
+        {
+          "mass": 999909.0168246764,
+          "elapsed": 8177532014555846000,
+          "fuel": 0,
+          "energy": 8177160000000000000,
+          "lost": 90.98317532359407
+        }
+      ]
+    },
+    {
+      "initial": 1000000000000000000,
+      "initialFuelKg": 99999999990000000,
+      "stop": "Fuel exhausted",
+      "durationSeconds": 33806357270196367000,
+      "sourceSequence": [
+        "fusion"
+      ],
+      "samples": [
+        {
+          "mass": 1000000000000000000,
+          "elapsed": 0,
+          "fuel": 99999999990000000,
+          "energy": 0,
+          "lost": 0
+        },
+        {
+          "mass": 999905967808024600,
+          "elapsed": 8451589317549092000,
+          "fuel": 74996473508974130,
+          "energy": 8.451191950586746e+30,
+          "lost": 94032191975402.33
+        },
+        {
+          "mass": 999811944458102300,
+          "elapsed": 16903178635098184000,
+          "fuel": 49995298164350376,
+          "energy": 1.6901589217069573e+31,
+          "lost": 188055541897676.94
+        },
+        {
+          "mass": 999717929949401700,
+          "elapsed": 25354767952647274000,
+          "fuel": 24996473735046240,
+          "energy": 2.535119187417437e+31,
+          "lost": 282070050598261.5
+        },
+        {
+          "mass": 999623924281091500,
+          "elapsed": 33806357270196367000,
+          "fuel": 0,
+          "energy": 3.3799999996620002e+31,
+          "lost": 376075718908515.5
+        }
+      ]
+    },
+    {
+      "initial": 887780938249061900000,
+      "initialFuelKg": 88778093824896200000,
+      "stop": "Fuel exhausted",
+      "durationSeconds": 33806357273573830000,
+      "sourceSequence": [
+        "fusion"
+      ],
+      "samples": [
+        {
+          "mass": 887780938249061900000,
+          "elapsed": 0,
+          "fuel": 88778093824896200000,
+          "energy": 0,
+          "lost": 0
+        },
+        {
+          "mass": 887697458261436000000,
+          "elapsed": 8451589318393458000,
+          "fuel": 66580439623818215000,
+          "energy": 7.502807119964362e+33,
+          "lost": 83479987625878350
+        },
+        {
+          "mass": 887613986123616400000,
+          "elapsed": 16903178636786915000,
+          "fuel": 44384872716821660000,
+          "energy": 1.5004908734529198e+34,
+          "lost": 166952125445533400
+        },
+        {
+          "mass": 887530521834864800000,
+          "elapsed": 25354767955180370000,
+          "fuel": 22191392907633713000,
+          "energy": 2.250630491003472e+34,
+          "lost": 250416414197099620
+        },
+        {
+          "mass": 887447065394443300000,
+          "elapsed": 33806357273573830000,
+          "fuel": 0,
+          "energy": 3.0006995712814916e+34,
+          "lost": 333872854618642050
+        }
+      ]
+    },
+    {
+      "initial": 5.995237049999999e+31,
+      "initialFuelKg": 5.395713345e+30,
+      "stop": "Fuel exhausted",
+      "durationSeconds": 484973701278542000000,
+      "sourceSequence": [
+        "kerr",
+        "stellar"
+      ],
+      "samples": [
+        {
+          "mass": 5.995237049999999e+31,
+          "elapsed": 0,
+          "fuel": 5.395713345e+30,
+          "energy": 0,
+          "lost": 0
+        },
+        {
+          "mass": 5.987154837791109e+31,
+          "elapsed": 121243425319635500000,
+          "fuel": 4.876801181233839e+30,
+          "energy": 7.263930078389907e+45,
+          "lost": 8.082212208890094e+28
+        },
+        {
+          "mass": 5.979083521257177e+31,
+          "elapsed": 242486850639271000000,
+          "fuel": 4.358588565824207e+30,
+          "energy": 1.451806761248599e+46,
+          "lost": 1.615352874282276e+29
+        },
+        {
+          "mass": 5.971023085709682e+31,
+          "elapsed": 363730275958906500000,
+          "fuel": 3.841074555706098e+30,
+          "energy": 2.1762425803671347e+46,
+          "lost": 2.421396429031764e+29
+        },
+        {
+          "mass": 5.962973516479907e+31,
+          "elapsed": 484973701278542000000,
+          "fuel": 0,
+          "energy": 2.8997017835532216e+46,
+          "lost": 3.22635335200927e+29
+        }
+      ]
+    }
+  ]
+}

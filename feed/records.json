@@ -1,5 +1,15 @@
 [
   {
+    "category": "Models",
+    "title": "Computron Architecture",
+    "summary": "Compare fuel yields and automatic power-source transitions by mass. Run a finite lifetime, measure mass loss and explore changes in geometry and energy supply.",
+    "route": "/models/computron-architecture",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/computron-energy-envelope-20261224.json",
+    "sha256": "f7a014a8157e6abc58796ebb064b260b6565820cc0897975ca7868bf7e55225b"
+  },
+  {
     "category": "Terms",
     "title": "Surfaceology",
     "summary": "A formulation of scattering amplitudes using curves on combinatorial surfaces.",
