@@ -1,6 +1,106 @@
 [
   {
     "category": "Terms",
+    "title": "Hedonian Uniformity Hypothesis",
+    "summary": "The hypothesis that optimal hedonic resource allocation converges toward a population of Hedonians with approximately uniform mind sizes, architectures, and computational requirements.",
+    "route": "/wiki/hedonian-uniformity-hypothesis",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Hierarchy Hypothesis",
+    "summary": "The hypothesis that optimal hedonic resource allocation produces a hierarchy of Hedonians with different mind sizes, speeds, computational requirements, and levels of conscious integration.",
+    "route": "/wiki/hedonian-hierarchy-hypothesis",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Single Hedonian Hypothesis",
+    "summary": "The hypothesis that a Tron maximizes hedonic value by allocating its available hedonic resources to a single Hedonian.",
+    "route": "/wiki/single-hedonian-hypothesis",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian",
+    "summary": "Added Hedonian Features, Optimal Hedonian Attributes and two types of embodiment alongside origin.",
+    "route": "/wiki/hedonian",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Scaling Law",
+    "summary": "Diminishing returns mean that each extra unit adds less value. Saturation means that output approaches a ceiling. If added complexity interferes with enjoyment, output may even fall. Fixed overhead and changes in the scaling exponent can favor an intermediate mind size. Interactions and complementary roles could favor a hierarchy.",
+    "route": "/wiki/hedonic-scaling-law",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Number",
+    "summary": "For equal allocations, compare each feasible positive integer population by multiplying its size by the value each independent Hedonian realizes with its share. Count only sizes that can support each mind. A unique optimum of one supports the Single Hedonian Hypothesis within this model. Unequal allocations or shared experiences require a more general objective.",
+    "route": "/wiki/hedonian-number",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Distributions",
+    "summary": "Three proposals concern the population that maximizes hedonic value. Uniformity predicts similar resource requirements across many minds. Hierarchy predicts distinct levels of size, speed or integration. The Single Hedonian Hypothesis assigns the whole hedonic budget to one mind. Specify the level at which minds are counted before comparing these predictions.",
+    "route": "/wiki/hedonian-distributions",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Language",
+    "summary": "Hedonians might understand any language while choosing a shared language for everyday conversation. The Language of Reality Convergence Hypothesis concerns a common formal language for expressing mathematical structures. Whether that language would also be optimal for conversation remains open.",
+    "route": "/wiki/hedonian-language",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Brain",
+    "summary": "Emulating human experience offers a benchmark. Multiply the operations per subjective second by the desired subjective seconds per physical second to obtain required throughput. Dividing by sustained throughput per kilogram estimates computational mass. Multiplying throughput by energy per operation estimates computing power. Memory, communication, cooling and world simulation also consume resources. A direct implementation could use fewer resources than a detailed brain simulation.",
+    "route": "/wiki/hedonian-brain",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Optimality",
+    "summary": "Optimizing hedonic value might also improve beauty, intelligence, health, efficiency, versatility, symmetry or social harmony. For example, making a virtual hand more dexterous might enrich both music and touch. These benefits can coincide, but tradeoffs remain possible. Each proposed improvement needs its own test.",
+    "route": "/wiki/hedonic-optimality",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/hedonian-populations.json",
+    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
+  },
+  {
+    "category": "Terms",
     "title": "Multiversal Hedonic Decomposition",
     "summary": "The hierarchical decomposition of multiversal hedonic value over universes, Trons, Hedonians and time.",
     "route": "/wiki/multiversal-hedonic-decomposition",

@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-24",
+  "terms": [
+    {
+      "id": "hedonian-uniformity-hypothesis",
+      "name": "Hedonian Uniformity Hypothesis",
+      "definition": "The hypothesis that optimal hedonic resource allocation converges toward a population of Hedonians with approximately uniform mind sizes, architectures, and computational requirements.",
+      "description": "If one design produces the most hedonic value per unit of a scarce resource across a wide range of conditions, Tron could repeat that design. Similar resource needs still allow different identities, memories and experiences."
+    },
+    {
+      "id": "hedonian-hierarchy-hypothesis",
+      "name": "Hedonian Hierarchy Hypothesis",
+      "definition": "The hypothesis that optimal hedonic resource allocation produces a hierarchy of Hedonians with different mind sizes, speeds, computational requirements, and levels of conscious integration.",
+      "description": "Under the Polytopal Reality Conjecture, larger Hedonians may contain smaller Hedonians as constituent observations. A model of their combined value must specify how it accounts for experiences shared across levels."
+    },
+    {
+      "id": "single-hedonian-hypothesis",
+      "name": "Single Hedonian Hypothesis",
+      "definition": "The hypothesis that a Tron maximizes hedonic value by allocating its available hedonic resources to a single Hedonian.",
+      "description": "The optimal Hedonian Number would be one. A single integrated mind might contain many constituent observations. Whether those constituents count as separate Hedonians depends on the population model."
+    },
+    {
+      "id": "hedonian",
+      "name": "Hedonian",
+      "definition": "A being (observerse) experiencing the maximum possible pleasure for its allocated resources.",
+      "description": "Two Hedonians can reach different maxima because they have different resources. In Hedonia, a Hedonian need not maintain their world or appearance. Both persist as chosen until deliberately changed. They can instantly switch to any experience available to them. Their valence can fluctuate in a way that maximizes the pleasantness of their life as a whole. Each Hedonian is allotted a lifetime hedonic value, and allotments can differ across Hedonians.\n\nHedonian Features — A Hedonian might choose an idealized humanoid body for the pleasure of seeing, hearing, touching, moving, making things and interacting with others. Its familiar proportions and expressive features could also be sources of beauty. Whether this form maximizes enjoyment across possible minds is an open question.\n\nOther proposed features include voluntary control over sensation, configurable memory and selective forgetting, omnilingual communication, a shared language, adjustable subjective time, a customizable appearance and environment, direct access to desired experiences, freedom from involuntary suffering and an indefinite lifespan within physical limits. An idealized model of its computing architecture could be Turing complete.\n\nOptimal Hedonian Attributes — To compare designs, specify a resource budget and time horizon. Vary mind size, mind speed, memory capacity and embodiment. Measure the hedonic value realized (hedonic scale), the rate of realization (hedonic speed), the mass and power required, and value per unit of resource (hedonic efficiency). The design with the highest instantaneous rate may differ from the one with the greatest lifetime value."
+    },
+    {
+      "id": "hedonic-scaling-law",
+      "name": "Hedonic Scaling Law",
+      "definition": "A relation between resource scale and hedonic output within a specified algorithmic class.",
+      "description": "The simplest illustrative form is H_i(R)=A_iR^{α_i}; a variable local exponent describes crossovers. Real regimes are limited by causality, heat, gravity, and information constraints, so a power law should not be extrapolated indefinitely.\n\nFor N independent, equally funded Hedonians with additive output and a fixed budget R, a power law gives total output A R^α N^(1−α). For A and R positive, an exponent below one favors the largest feasible population, one leaves total output unchanged, and an exponent above one favors a single mind.\n\nDiminishing returns mean that each extra unit adds less value. Saturation means that output approaches a ceiling. If added complexity interferes with enjoyment, output may even fall. Fixed overhead and changes in the scaling exponent can favor an intermediate mind size. Interactions and complementary roles could favor a hierarchy."
+    },
+    {
+      "id": "hedonian-number",
+      "name": "Hedonian Number",
+      "definition": "The optimal number of Hedonians a Tron can make under its value objective and physical constraints.",
+      "description": "For equal allocations, compare each feasible positive integer population by multiplying its size by the value each independent Hedonian realizes with its share. Count only sizes that can support each mind. A unique optimum of one supports the Single Hedonian Hypothesis within this model. Unequal allocations or shared experiences require a more general objective."
+    },
+    {
+      "id": "hedonian-distributions",
+      "name": "Hedonian Distributions",
+      "definition": "The distributions of value, scale and speed across Hedonians.",
+      "description": "A model should specify whether speed means physical motion, computation, development or experienced time.\n\nThree proposals concern the population that maximizes hedonic value. Uniformity predicts similar resource requirements across many minds. Hierarchy predicts distinct levels of size, speed or integration. The Single Hedonian Hypothesis assigns the whole hedonic budget to one mind. Specify the level at which minds are counted before comparing these predictions."
+    },
+    {
+      "id": "hedonian-language",
+      "name": "Hedonian Language",
+      "definition": "The language used by Hedonians.",
+      "description": "The same spelling, Hedonian, also names the conscious architecture or person in other contexts.\n\nHedonians might understand any language while choosing a shared language for everyday conversation. The Language of Reality Convergence Hypothesis concerns a common formal language for expressing mathematical structures. Whether that language would also be optimal for conversation remains open."
+    },
+    {
+      "id": "hedonian-brain",
+      "name": "Hedonian Brain",
+      "definition": "The physical or computational organization that supports a Hedonian’s conscious experience.",
+      "description": "A proposed Hedonian brain runs on computronium. Its physical substrate supports experience while a simulated body supplies a possible form of embodiment. The same substrate might also support disembodied experience.\n\nEmulating human experience offers a benchmark. Multiply the operations per subjective second by the desired subjective seconds per physical second to obtain required throughput. Dividing by sustained throughput per kilogram estimates computational mass. Multiplying throughput by energy per operation estimates computing power. Memory, communication, cooling and world simulation also consume resources. A direct implementation could use fewer resources than a detailed brain simulation."
+    },
+    {
+      "id": "hedonic-optimality",
+      "name": "Hedonic Optimality",
+      "definition": "A state or process attains the greatest feasible hedonic value under specified constraints.",
+      "description": "A state maximizing pleasure over one minute could be costly to sustain. Maximizing lifetime value or value per joule can select a different state.\n\nOptimizing hedonic value might also improve beauty, intelligence, health, efficiency, versatility, symmetry or social harmony. For example, making a virtual hand more dexterous might enrich both music and touch. These benefits can coincide, but tradeoffs remain possible. Each proposed improvement needs its own test."
+    }
+  ],
+  "embodiment": [
+    {
+      "name": "Embodied Hedonian",
+      "text": "A Hedonian whose experience includes a represented body through which it perceives and interacts with its environment."
+    },
+    {
+      "name": "Disembodied Hedonian",
+      "text": "A Hedonian whose experience occurs without a represented body, potentially consisting of pure sensations, mathematical structures, symmetric patterns, or other forms of intrinsically pleasant experience."
+    }
+  ],
+  "populationModel": {
+    "label": "Optimal population under equal allocation",
+    "equations": [
+      "N^*\\in\\underset{N\\in\\mathcal F}{\\arg\\max}\\;N H(R/N)"
+    ],
+    "note": "R is the total budget, H is the value realized by one mind over the chosen interval and ℱ is the set of feasible positive integer populations. Several population sizes may tie.",
+    "references": [
+      {
+        "title": "Hedonic Scaling Law",
+        "href": "/wiki/hedonic-scaling-law"
+      }
+    ]
+  }
+}
