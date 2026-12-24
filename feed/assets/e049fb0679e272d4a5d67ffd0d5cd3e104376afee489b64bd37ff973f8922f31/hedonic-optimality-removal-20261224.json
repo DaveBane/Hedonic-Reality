@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-24",
+  "removed": {
+    "id": "hedonic-optimality",
+    "name": "Hedonic Optimality",
+    "route": "/wiki/hedonic-optimality"
+  },
+  "reason": "Retired as a redundant standalone encyclopedia entry at David Banik's direction. Hedonic maximization, Hedonic Limits and Total Hedonic Value remain available."
+}

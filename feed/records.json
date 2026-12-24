@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Hedonic Optimality",
+    "summary": "Removed the redundant standalone encyclopedia entry; other definitions remain unchanged.",
+    "route": "/wiki",
+    "action": "Removed",
+    "date": "2026-12-24",
+    "asset": "/hedonic-optimality-removal-20261224.json",
+    "sha256": "e049fb0679e272d4a5d67ffd0d5cd3e104376afee489b64bd37ff973f8922f31"
+  },
+  {
+    "category": "Terms",
     "title": "Hedonian Uniformity Hypothesis",
     "summary": "The hypothesis that optimal hedonic resource allocation converges toward a population of Hedonians with approximately uniform mind sizes, architectures, and computational requirements.",
     "route": "/wiki/hedonian-uniformity-hypothesis",
@@ -84,16 +94,6 @@
     "title": "Hedonian Brain",
     "summary": "Emulating human experience offers a benchmark. Multiply the operations per subjective second by the desired subjective seconds per physical second to obtain required throughput. Dividing by sustained throughput per kilogram estimates computational mass. Multiplying throughput by energy per operation estimates computing power. Memory, communication, cooling and world simulation also consume resources. A direct implementation could use fewer resources than a detailed brain simulation.",
     "route": "/wiki/hedonian-brain",
-    "action": "Updated",
-    "date": "2026-12-24",
-    "asset": "/hedonian-populations.json",
-    "sha256": "0335f7ab94960acb594e62a25863f5fe1df414a65023ea72e699aa22da4cef9c"
-  },
-  {
-    "category": "Terms",
-    "title": "Hedonic Optimality",
-    "summary": "Optimizing hedonic value might also improve beauty, intelligence, health, efficiency, versatility, symmetry or social harmony. For example, making a virtual hand more dexterous might enrich both music and touch. These benefits can coincide, but tradeoffs remain possible. Each proposed improvement needs its own test.",
-    "route": "/wiki/hedonic-optimality",
     "action": "Updated",
     "date": "2026-12-24",
     "asset": "/hedonian-populations.json",
