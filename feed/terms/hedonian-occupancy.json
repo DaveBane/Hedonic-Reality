@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-occupancy",
+  "name": "Hedonian Occupancy",
+  "definition": "The number of distinct Hedonians supported wholly or partially by a computron.",
+  "route": "/wiki/hedonian-occupancy"
+}

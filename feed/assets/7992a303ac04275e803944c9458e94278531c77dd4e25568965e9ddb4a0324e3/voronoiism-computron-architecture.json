@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-24",
+  "terms": [
+    {
+      "id": "voronoiism",
+      "name": "Voronoiism",
+      "definition": "The conjecture that maximizing value universally generates Voronoi geometry.",
+      "description": "In Tron Theory, the proposed pattern recurs in the Metatron Lattice, Computron Lattice and Hedonian Lattice. Each resource goes to the center that can serve it at the lowest cost. Ties mark boundaries.\n\nTo test the conjecture, specify the centers and the cost of transport or communication independently of the observed partition. Then compare the predicted cells with the allocation that maximizes Total Hedonic Value.",
+      "route": "/wiki/voronoiism",
+      "formulation": {
+        "label": "Minimum-cost cells",
+        "equations": [
+          "V_i=\\{x\\in X:c(x,p_i)\\le c(x,p_j)\\ \\forall j\\}"
+        ],
+        "note": "Here X is the resource domain, pᵢ is a center and c is the allocation cost. The conjecture concerns whether these cells maximize value."
+      }
+    },
+    {
+      "id": "tron-multiverse",
+      "name": "Tron Multiverse",
+      "definition": "The totality of regions of spacetime across which physical parameters vary, giving rise to different conditions for the emergence, expansion, organization and hedonic potential of Trons. The highest-scale model of Tron Theory.",
+      "description": "The model describes one spacetime. Local conditions affect where Trons can arise, how far they can expand and whether their territories connect.",
+      "route": "/wiki/tron-multiverse",
+      "formulation": {
+        "label": "Local birth probability in the model",
+        "equations": [
+          "\\Pr(\\text{birth in }dV\\,dt\\mid\\boldsymbol\\theta)\\simeq\\lambda(\\boldsymbol\\theta)\\,dV\\,dt"
+        ],
+        "note": "The illustrative rate λ depends on the local physical parameters θ. The model does not establish the actual rate.",
+        "references": [
+          {
+            "title": "Explore the Tron Multiverse model",
+            "href": "/models/tron-multiverse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "computron-architecture-theory",
+      "name": "Computron Architecture Theory",
+      "definition": "The branch of Tron Theory concerned with deriving the optimal physical and computational architecture of computrons for maximizing Total Hedonic Value.",
+      "description": "Compare feasible designs over the same lifetime and resource budget. A design that generates more power may also require more cooling or longer communication paths.",
+      "route": "/wiki/computron-architecture-theory"
+    },
+    {
+      "id": "computron-architecture",
+      "name": "Computron Architecture",
+      "definition": "The physical and computational organization of a computron, including its geometry, energy generation, computronium, communication infrastructure, thermal management and Hedonian Arrangement.",
+      "description": "A compact Balltron and an orbital Cloudtron can draw power from the same source. Their different layouts change the distances signals must travel and the surfaces available for cooling.",
+      "route": "/wiki/computron-architecture"
+    },
+    {
+      "id": "computronium-architecture",
+      "name": "Computronium Architecture",
+      "definition": "The physical and computational organization of computronium, including its Tronistors, computational circuits, memory and communication networks.",
+      "description": "At this scale, the placement of memory and processing elements determines how far information must travel during a computation.",
+      "route": "/wiki/computronium-architecture"
+    },
+    {
+      "id": "computron-lattice",
+      "name": "Computron Lattice",
+      "definition": "The optimal spatial arrangement of computrons within a Tron or Metatron, determined by the maximization of Total Hedonic Value under the prevailing physical and cosmological constraints.",
+      "description": "For an isolated Tron, the proposed solution is the Hyperbolic Computron Lattice. In a homogeneous cooperative regime, the candidate is the body-centered cubic (BCC) arrangement of the Metatron Lattice. Both apply Voronoiism to spatial resource allocation. Whether either solution uniquely maximizes value under its respective constraints remains open.",
+      "route": "/wiki/computron-lattice"
+    },
+    {
+      "id": "subcomputron-hedonian",
+      "name": "Subcomputron Hedonian",
+      "definition": "A Hedonian whose complete brain occupies part of a computron shared with other Hedonians.",
+      "description": "Two minds sharing one computron equally each have a Hedonian Span of 0.5. They need not have the same experiences.",
+      "aliases": [
+        "Cohedonian"
+      ],
+      "route": "/wiki/subcomputron-hedonian"
+    },
+    {
+      "id": "monocomputron-hedonian",
+      "name": "Monocomputron Hedonian",
+      "definition": "A Hedonian whose complete brain is supported exclusively by one computron that supports no other Hedonians.",
+      "description": "The computron can also perform supporting tasks or retain spare capacity. Exclusivity concerns which minds it supports.",
+      "route": "/wiki/monocomputron-hedonian"
+    },
+    {
+      "id": "polycomputron-hedonian",
+      "name": "Polycomputron Hedonian",
+      "definition": "A Hedonian whose brain extends across multiple computrons.",
+      "description": "A mind using a quarter of each of two computrons has a span of 0.5. Its brain is distributed even though it uses less than one computron equivalent.",
+      "route": "/wiki/polycomputron-hedonian"
+    },
+    {
+      "id": "hedonian-occupancy",
+      "name": "Hedonian Occupancy",
+      "definition": "The number of distinct Hedonians supported wholly or partially by a computron.",
+      "description": "A computron supporting two complete brains and part of a third has an occupancy of three. Each mind counts once on each computron that supports it.",
+      "route": "/wiki/hedonian-occupancy",
+      "formulation": {
+        "label": "Distinct minds per computron",
+        "equations": [
+          "O_i=\\left|\\{h:f_{hi}>0\\}\\right|"
+        ],
+        "note": "Count every Hedonian with a positive share of the capacity of computron i once."
+      }
+    },
+    {
+      "id": "hedonian-span",
+      "name": "Hedonian Span",
+      "definition": "The total number of computron equivalents occupied by a Hedonian, calculated by summing the fractions of individual computrons allocated to its brain.",
+      "description": "For each computron, divide the capacity allocated to the brain by that machine’s total capacity. Add those fractions. A whole machine and half of another give a span of 1.5. When machines differ in capacity, this measures shares of machines rather than absolute throughput.",
+      "route": "/wiki/hedonian-span",
+      "formulation": {
+        "label": "Capacity shares",
+        "equations": [
+          "S_h=\\sum_i f_{hi},\\quad 0\\le f_{hi}\\le 1"
+        ],
+        "note": "Each fraction measures the share of computron i allocated to Hedonian h."
+      }
+    },
+    {
+      "id": "hedonian-arrangement",
+      "name": "Hedonian Arrangement",
+      "definition": "The spatial and computational organization of Hedonians within or across computrons.",
+      "description": "Hedonian Packing Density is the number of Hedonians per unit volume of computronium. For distributed minds, specify how each mind contributes to the count. One convention assigns each mind to the region containing its integration center.",
+      "aliases": [
+        "Hedonian Packing"
+      ],
+      "route": "/wiki/hedonian-arrangement"
+    },
+    {
+      "id": "hedonian-integration-center",
+      "name": "Hedonian Integration Center",
+      "definition": "The point or region of a Hedonian Brain at which conscious integration is maximal.",
+      "description": "The proposed model uses this center to assign nearby computational resources to a mind. It requires a measure of integration and a rule for resolving tied maxima. A unique localized maximum is conjectural.",
+      "route": "/wiki/hedonian-integration-center"
+    },
+    {
+      "id": "hedonian-lattice",
+      "name": "Hedonian Lattice",
+      "definition": "An ordered spatial arrangement of Hedonians within or across computrons, proposed to form a Voronoi tessellation generated by Hedonian Integration Centers, with each Voronoi cell constituting an individual Hedonian Cell.",
+      "description": "The Hedonian Voronoi Hypothesis proposes that assigning each unit of computronium to the integration center it can serve at least cost maximizes hedonic value. Equal demands may favor regular cells. Different resource requirements may favor weighted cells.",
+      "aliases": [
+        "Hedonian Voronoi Lattice"
+      ],
+      "route": "/wiki/hedonian-lattice"
+    },
+    {
+      "id": "metatron-lattice",
+      "name": "Metatron Lattice",
+      "definition": "A proposed ordered spatial arrangement of cooperating Trons, with their computrons and supporting infrastructure. In the Tron supercriticality hypothesis it is the dense crystalline phase.",
+      "description": "The existing explorer illustrates collection around prescribed sites on a body-centered cubic lattice. With cell width a, it uses the cube corners and the center of each cube. The expression below gives a finite patch from a chosen finite set I of integer cell indices.\n\nIn a homogeneous Metatron, the proposed optimal Computron Lattice is body-centered cubic (BCC). A site at each cube center and sites at the corners generate truncated octahedral Voronoi cells in the infinite Euclidean lattice. Whether this arrangement uniquely maximizes Total Hedonic Value depends on the physical costs of collection and communication.",
+      "route": "/wiki/metatron-lattice"
+    },
+    {
+      "id": "hyperbolic-computron-lattice",
+      "name": "Hyperbolic Computron Lattice",
+      "definition": "A computron network whose sites or communication links are organized according to a geometry of negative curvature.",
+      "description": "The linked explorer places computrons on a finite patch of a regular hyperbolic honeycomb. The displayed metric gives its distance convention in unit-ball coordinates x. In the textbook’s network interpretation, hyperbolicity can instead describe effective communication paths. Physical signal delays still depend on the spacetime embedding.\n\nFor an isolated Tron, the proposed optimum partitions resources by hyperbolic distance to the computron sites. Uniqueness under the hedonic objective remains open.\n\nThe Central Computron lies at the Tron’s center. For Solotrons that have reached maximal scale, Tron Theory proposes that physical Computron size decreases outward and that expansion ends at a common Mincomputron size. This would give equal sizes at their boundaries. In a lattice with discrete layers, stopping when the next layer would be too small can instead leave the final layer above the minimum. Exact equality requires the boundary to attain the common size.",
+      "route": "/wiki/hyperbolic-computron-lattice"
+    },
+    {
+      "id": "computron",
+      "name": "Computron",
+      "definition": "A physically allocated computational unit in a Tron.",
+      "description": "A computron can support one mind, several minds, part of a distributed mind, or instrumental computation. Physical-qubit count, logical capacity, processing rate, and energy budget are distinct resource notions; the unit does not imply one computron equals one conscious subject.\n\nA Tron or cooperating Metatron can optimize each unit for Total Hedonic Value. One conjectured progression with increasing scale begins with chemical or fission Balltrons, passes through fusion or antimatter Balltrons or Cloudtrons, and ends with black-hole-powered Cloudtrons. Some stages may never be optimal. The power source alone does not fix the geometry.\n\nA Mincomputron attains the minimum and a Maxcomputron the maximum on a specified measure. By physical size, they are the smallest and largest Computrons. By hedonic value, they are the Computrons with the least and greatest value at maximum capability. Whether the same Computrons attain both size and value extremes is open. Tron Theory proposes an attained positive minimum and a finite attained maximum for hedonic value.\n\nFor a specified population and measure, a Meancomputron represents the arithmetic mean, a Mediancomputron the median, and a Modecomputron a most frequent value. For example, the median size in one lattice is calculated by ordering its Computrons by physical size. A mean or median may fall between actual sizes, and several sizes may tie for the mode.\n\nThe Central Computron is the Computron at a Tron’s center. In a lattice where physical size decreases strictly with distance from the origin, the Central Computron is the largest in that lattice.",
+      "aliases": [
+        "Computron Scales",
+        "Kilocomputron",
+        "Megacomputron",
+        "Gigacomputron",
+        "Teracomputron"
+      ],
+      "route": "/wiki/computron",
+      "types": [
+        {
+          "title": "Architecture",
+          "items": [
+            {
+              "name": "Balltron",
+              "href": "/wiki/balltron",
+              "text": "A smaller, compact computron proposed for the periphery of an isolated maximum-scale Tron."
+            },
+            {
+              "name": "Cloudtron",
+              "href": "/wiki/cloudtron",
+              "text": "A larger computron made of orbiting modules, proposed for the deeper volume of such a Tron."
+            }
+          ]
+        },
+        {
+          "title": "Power source",
+          "items": [
+            {
+              "name": "Chemical Computron",
+              "text": "Uses energy from chemical reactions."
+            },
+            {
+              "name": "Fission Computron",
+              "text": "Uses nuclear fission."
+            },
+            {
+              "name": "Antimatter Computron",
+              "text": "Uses matter–antimatter annihilation. For manufactured antimatter the energy budget includes production and storage."
+            },
+            {
+              "name": "Fusion Computron",
+              "id": "fusion-powered-computron",
+              "text": "Draws energy from nuclear fusion."
+            },
+            {
+              "name": "Black Hole Computron",
+              "id": "black-hole-powered-computron",
+              "text": "Draws energy from a black hole system, for example from accreting matter or the black hole’s rotation."
+            },
+            {
+              "name": "Starlight-powered",
+              "id": "starlight-powered-computron",
+              "text": "Harvests energy from stellar radiation."
+            }
+          ]
+        },
+        {
+          "title": "Rotation",
+          "items": [
+            {
+              "name": "Nonrotating Computron",
+              "text": "Has no organized macroscopic rotation."
+            },
+            {
+              "name": "Rotating Computron",
+              "text": "Has organized macroscopic rotation."
+            },
+            {
+              "name": "Corotating Computron",
+              "text": "Most orbiting infrastructure rotates with the central body."
+            },
+            {
+              "name": "Counterrotating Computron",
+              "text": "Most orbiting infrastructure rotates against the central body."
+            },
+            {
+              "name": "Bidirectional Computron",
+              "text": "Distinct populations orbit in opposing directions."
+            },
+            {
+              "name": "Spin-Balanced Computron",
+              "text": "All contributions to angular momentum sum to zero. Individual parts may rotate."
+            }
+          ]
+        },
+        {
+          "title": "Hedonian occupancy",
+          "items": [
+            {
+              "name": "Monohedonian Computron",
+              "text": "Supports exactly one Hedonian, wholly or partially."
+            },
+            {
+              "name": "Polyhedonian Computron",
+              "text": "Supports multiple Hedonians, wholly or partially."
+            }
+          ]
+        }
+      ],
+      "formulation": {
+        "label": "Candidate physical resource model",
+        "equations": [
+          "c_j=(D_j,\\mathcal{H}_j,\\mathcal{G}_j,\\mathbf{R}_j),\\qquad \\mathbf{R}_j=(n_{\\mathrm{phys}},n_{\\mathrm{log}},P_{\\max},\\nu,\\ldots)"
+        ],
+        "note": "For a quantum computron, D_j is its physical domain, H_j its state space, and G_j the physically available operations. The budget separates physical and logical capacity, available power, and processing rate. A hosting relation can assign many units to one agent or several agents to one unit."
+      }
+    },
+    {
+      "id": "computron-cell",
+      "name": "Computron Cell",
+      "definition": "A local organizational subdivision of a computron or an assigned cell in a computron lattice.",
+      "description": "Specify the intended sense in any model.\n\nAt lattice scale, a Computron Cell is the territory assigned to one computron. Under Voronoiism, a boundary occurs where two or more sites tie for the lowest allocation cost.",
+      "route": "/wiki/computron-cell"
+    },
+    {
+      "id": "computron-number",
+      "name": "Computron Number",
+      "definition": "The optimal number of computrons a Tron can build under the objective and constraints in its model.",
+      "description": "For a Tron or a Metatron, compare feasible populations by Total Hedonic Value. A larger Tron may build both more and larger computrons. In the supercritical regime several cooperating Trons may share just one, forming a Monad.",
+      "route": "/wiki/computron-number"
+    },
+    {
+      "id": "computron-architecture-phase-transition",
+      "name": "Computron Architecture Phase Transition",
+      "definition": "The proposed change in preferred computron architecture from a compact Balltron to a distributed, orbitally supported Cloudtron as computron mass increases.",
+      "description": "In the isolated maximum-scale Tron model, the transition separates a peripheral Balltron regime from a deeper Cloudtron regime. It is a change in the preferred design under a specified objective and constraints, not necessarily a thermodynamic phase change or a claim that an existing Balltron must transform in place.\n\nOther possible transitions include changes in power source or computronium architecture. Compare the best feasible designs on both sides of each crossover.",
+      "route": "/wiki/computron-architecture-phase-transition"
+    },
+    {
+      "id": "computron-transition-mass",
+      "name": "Computron Transition Mass",
+      "definition": "The mass at which the preferred architecture changes from Balltron to Cloudtron under specified local conditions and an optimization criterion.",
+      "description": "One way to define it is to compare the best attainable value of each architecture at equal mass and use the crossover where the preferred design changes from compact to distributed. The threshold can depend on material support, gravity, cooling, communication delays and the power available. Neither a unique crossover nor a universal numerical value is assumed.\n\nMore generally, each mass at which the preferred design changes can mark a separate transition, including changes in power supply or computing substrate.",
+      "aliases": [
+        "Computron Architecture Transition Mass"
+      ],
+      "route": "/wiki/computron-transition-mass"
+    },
+    {
+      "id": "balltron",
+      "name": "Balltron",
+      "definition": "A relatively small, compact, roughly spherical computron that functions as one material body.",
+      "description": "In the proposed architecture of an isolated maximum-scale Tron, Balltrons occupy its periphery and are favored below the local transition mass. Spherical shape alone does not make an object a Balltron: it must function as a computron. Fusion is a candidate power source, not a defining property.\n\nA Balltron may support one Hedonian or many. Its compact shape constrains communication distances and the surface available for cooling.",
+      "route": "/wiki/balltron"
+    },
+    {
+      "id": "cloudtron",
+      "name": "Cloudtron",
+      "definition": "A larger, distributed computron whose orbiting modules function together as one computational unit.",
+      "description": "In the proposed architecture of an isolated maximum-scale Tron, Cloudtrons occupy its deeper volume. Spreading mass across orbiting modules can avoid concentrating it in a single compact body when self-gravity makes that design impractical; long-term orbital stability is a separate condition. A swarm of separate computrons is not necessarily one Cloudtron. Black-hole-derived power is a candidate, not a defining property.\n\nThe same orbital architecture might host independent minds on separate modules or distribute one brain across many modules within the Cloudtron.",
+      "route": "/wiki/cloudtron"
+    },
+    {
+      "id": "black-hole-powered-computron",
+      "name": "Black Hole Computron",
+      "definition": "A computron that draws its operating energy from a black hole system, such as from accreting matter or the black hole’s rotation.",
+      "description": "Using energy supplied by a black hole system does not require the computron itself to be built from or inside a black hole.\n\nA proposed large-scale design places computing modules in orbit around a black hole. The accretion disk and the computing swarm can have different geometries. The total spin includes the hole, disk and swarm, so a rotating hole can coexist with zero total angular momentum if the other contributions exactly cancel its spin.",
+      "aliases": [
+        "Black-Hole-Powered Computron"
+      ],
+      "route": "/wiki/black-hole-powered-computron",
+      "types": [
+        {
+          "title": "Central black hole",
+          "items": [
+            {
+              "name": "Schwarzschild Computron",
+              "text": "The black hole has neither spin nor electric charge."
+            },
+            {
+              "name": "Kerr Computron",
+              "text": "The black hole rotates and is electrically neutral. The Penrose process could extract some of its rotational energy."
+            },
+            {
+              "name": "Reissner–Nordström Computron",
+              "text": "The black hole has electric charge and no spin."
+            },
+            {
+              "name": "Kerr–Newman Computron",
+              "text": "The black hole has both spin and electric charge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "computron-spin",
+      "name": "Computron Spin",
+      "definition": "The intrinsic angular momentum of a computron about its center of mass.",
+      "description": "In the spin lattice model each computron rotates about a principal axis with moment of inertia I and signed angular velocity ω. A reversal of rotation reverses its axial angular momentum.\n\nFor a distributed computron, sum the angular momentum vectors of the central body, energy infrastructure and computing modules about the common center of mass. Opposing directions alone do not guarantee cancellation.",
+      "route": "/wiki/computron-spin"
+    },
+    {
+      "id": "computron-spin-lattice",
+      "name": "Computron Spin Lattice",
+      "definition": "A proposed arrangement of computron spins in which Voronoi neighbors preferentially counter-rotate, potentially canceling their contributions to the total angular momentum.",
+      "description": "The independent spin model on the hyperbolic lattice page compares opposed and aligned neighbors. Opposite signs on every shared face can coexist with a residual net spin when the two groups contain different numbers of computrons.\n\nSpin balance within one computron and cancellation between neighboring computrons are separate possibilities. A lattice can have zero total spin even if each site has nonzero spin.",
+      "route": "/wiki/computron-spin-lattice"
+    },
+    {
+      "id": "hedonian",
+      "name": "Hedonian",
+      "definition": "A being (observerse) experiencing the maximum possible pleasure for its allocated resources.",
+      "description": "Two Hedonians can reach different maxima because they have different resources. In Hedonia, a Hedonian need not maintain their world or appearance. Both persist as chosen until deliberately changed. They can instantly switch to any experience available to them. Their valence can fluctuate in a way that maximizes the pleasantness of their life as a whole. Each Hedonian is allotted a lifetime hedonic value, and allotments can differ across Hedonians.\n\nHedonian Features — A Hedonian might choose an idealized humanoid body for the pleasure of seeing, hearing, touching, moving, making things and interacting with others. Its familiar proportions and expressive features could also be sources of beauty. Whether this form maximizes enjoyment across possible minds is an open question.\n\nOther proposed features include voluntary control over sensation, configurable memory and selective forgetting, omnilingual communication, a shared language, adjustable subjective time, a customizable appearance and environment, direct access to desired experiences, freedom from involuntary suffering and an indefinite lifespan within physical limits. An idealized model of its computing architecture could be Turing complete.\n\nOptimal Hedonian Attributes — To compare designs, specify a resource budget and time horizon. Vary mind size, mind speed, memory capacity and embodiment. Measure the hedonic value realized (hedonic scale), the rate of realization (hedonic speed), the mass and power required, and value per unit of resource (hedonic efficiency). The design with the highest instantaneous rate may differ from the one with the greatest lifetime value.\n\nA Hedonian’s origin, embodiment and computational architecture are independent classifications. An embodied or disembodied mind could share a computron, occupy one exclusively or extend across several.\n\nThe hypothesis that a Hedonian also achieves maximal hedonic efficiency asks whether the same pleasure could be realized at lower cost.\n\nA Minhedonian attains the least lifetime hedonic value possible for a Hedonian. A Maxhedonian attains the greatest. Tron Theory proposes that both extremes are attained and that the lower bound is positive and the upper bound finite. The Hedonian Cutoff concerns who becomes a Hedonian. The minimum concerns lifetime value among those who are Hedonians.\n\nFor a specified population, a Meanhedonian represents the arithmetic mean of lifetime hedonic value, a Medianhedonian the median, and a Modehedonian a most frequent value. A mean or median can be a reference value that no individual attains. Multiple modes can tie.",
+      "aliases": [
+        "Hedonian Scales",
+        "Kilohedonian",
+        "Megahedonian",
+        "Gigahedonian",
+        "Terahedonian",
+        "Terahedomian"
+      ],
+      "route": "/wiki/hedonian",
+      "types": [
+        {
+          "title": "Origin",
+          "items": [
+            {
+              "name": "Native Hedonian",
+              "id": "native-hedonian",
+              "text": "A being born as a Hedonian."
+            },
+            {
+              "name": "Non-Native Hedonian",
+              "id": "non-native-hedonian",
+              "text": "A being who began life as a non-Hedonian and later became one.",
+              "children": [
+                {
+                  "name": "Reality-Evolved Hedonian",
+                  "id": "reality-evolved-hedonian",
+                  "text": "A Non-Native Hedonian who became Hedonian in base reality."
+                },
+                {
+                  "name": "Simulation-Evolved Hedonian",
+                  "id": "simulation-evolved-hedonian",
+                  "text": "A Non-Native Hedonian who became Hedonian in a simulation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Embodiment",
+          "items": [
+            {
+              "name": "Embodied Hedonian",
+              "text": "A Hedonian whose experience includes a represented body through which it perceives and interacts with its environment."
+            },
+            {
+              "name": "Disembodied Hedonian",
+              "text": "A Hedonian whose experience occurs without a represented body, potentially consisting of pure sensations, mathematical structures, symmetric patterns, or other forms of intrinsically pleasant experience."
+            }
+          ]
+        },
+        {
+          "title": "Computational architecture",
+          "items": [
+            {
+              "name": "Subcomputron Hedonian",
+              "href": "/wiki/subcomputron-hedonian",
+              "text": "The whole brain shares one computron with other minds."
+            },
+            {
+              "name": "Monocomputron Hedonian",
+              "href": "/wiki/monocomputron-hedonian",
+              "text": "One computron supports the whole brain and no other mind."
+            },
+            {
+              "name": "Polycomputron Hedonian",
+              "href": "/wiki/polycomputron-hedonian",
+              "text": "The brain extends across multiple computrons."
+            }
+          ]
+        }
+      ],
+      "formulation": {
+        "label": "Maximum pleasure for an allocated budget",
+        "equations": [
+          "O_i\\in\\operatorname*{arg\\,max}_{O\\in\\mathcal F(R_i)} A(O)"
+        ],
+        "note": "For the same observation interval, compare the hedonic amplitude A of all experiences feasible with the resources Rᵢ allocated to this being. The definition requires an attained maximum. The choice of how to distribute resources across beings is a separate problem."
+      }
+    },
+    {
+      "id": "hedonian-brain",
+      "name": "Hedonian Brain",
+      "definition": "The physical or computational organization that supports a Hedonian’s conscious experience.",
+      "description": "A proposed Hedonian brain runs on computronium. Its physical substrate supports experience while a simulated body supplies a possible form of embodiment. The same substrate might also support disembodied experience.\n\nEmulating human experience offers a benchmark. Multiply the operations per subjective second by the desired subjective seconds per physical second to obtain required throughput. Dividing by sustained throughput per kilogram estimates computational mass. Multiplying throughput by energy per operation estimates computing power. Memory, communication, cooling and world simulation also consume resources. A direct implementation could use fewer resources than a detailed brain simulation.\n\nThe brain may share one computron with other brains, occupy one exclusively or span several. A localized center of maximal integration is a proposed feature of the Voronoi model.",
+      "route": "/wiki/hedonian-brain"
+    },
+    {
+      "id": "hedonian-architecture",
+      "name": "Hedonian Architecture",
+      "definition": "The computational organization of a Hedonian, encompassing cognitive, sensory, and somatic architecture.",
+      "description": "Consider catching a ball in Hedonia. A Hedonian sees the arc, anticipates the catch, and closes a hand around the ball. These functions work together even if the virtual hand contains no muscles.\n\nPhysical placement affects the communication required to integrate sensory, cognitive and bodily processes. A simulated body can remain the same while the brain moves between computing substrates.",
+      "route": "/wiki/hedonian-architecture",
+      "types": [
+        {
+          "title": "How a Hedonian experiences a world",
+          "items": [
+            {
+              "name": "Cognitive Architecture",
+              "text": "The organization of thought, memory, reasoning, imagination, and preferences."
+            },
+            {
+              "name": "Sensory Architecture",
+              "text": "The organization of sensory modalities and how they produce perceptions such as sight, hearing, taste, and touch."
+            },
+            {
+              "name": "Somatic Architecture",
+              "text": "The organization of a virtual body, including its form, movement, and interactions with its surroundings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hedonian-cell",
+      "name": "Hedonian Cell",
+      "definition": "A unit of hedonium or computronium that contains a Hedonian.",
+      "description": "Hedotron is an alternative name.\n\nUnder the Hedonian Voronoi Hypothesis, the cell consists of the computronium assigned to one Hedonian Integration Center by minimum communication cost.",
+      "aliases": [
+        "Hedotron"
+      ],
+      "route": "/wiki/hedonian-cell"
+    },
+    {
+      "id": "hedonian-number",
+      "name": "Hedonian Number",
+      "definition": "The optimal number of Hedonians a Tron can make under its value objective and physical constraints.",
+      "description": "For equal allocations, compare each feasible positive integer population by multiplying its size by the value each independent Hedonian realizes with its share. Count only sizes that can support each mind. A unique optimum of one supports the Single Hedonian Hypothesis within this model. Unequal allocations or shared experiences require a more general objective.\n\nThe same optimization can be posed for one computron or a cooperative Metatron. Count a distributed mind once across the system. Summing local occupancies can count it more than once.",
+      "route": "/wiki/hedonian-number",
+      "formulation": {
+        "label": "Optimal population under equal allocation",
+        "equations": [
+          "N^*\\in\\underset{N\\in\\mathcal F}{\\arg\\max}\\;N H(R/N)"
+        ],
+        "note": "R is the total budget, H is the value realized by one mind over the chosen interval and ℱ is the set of feasible positive integer populations. Several population sizes may tie.",
+        "references": [
+          {
+            "title": "Hedonic Scaling Law",
+            "href": "/wiki/hedonic-scaling-law"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hedonian-distributions",
+      "name": "Hedonian Distributions",
+      "definition": "The distributions of value, scale and speed across Hedonians.",
+      "description": "A model should specify whether speed means physical motion, computation, development or experienced time.\n\nThree proposals concern the population that maximizes hedonic value. Uniformity predicts similar resource requirements across many minds. Hierarchy predicts distinct levels of size, speed or integration. The Single Hedonian Hypothesis assigns the whole hedonic budget to one mind. Specify the level at which minds are counted before comparing these predictions.\n\nSpatial comparisons can also track the locations and spans of minds and the occupancy of each computron. Specify whether each sample represents a mind or a machine.",
+      "route": "/wiki/hedonian-distributions"
+    },
+    {
+      "id": "hedonian-uniformity-hypothesis",
+      "name": "Hedonian Uniformity Hypothesis",
+      "definition": "The hypothesis that optimal hedonic resource allocation converges toward a population of Hedonians with approximately uniform mind sizes, architectures, and computational requirements.",
+      "description": "If one design produces the most hedonic value per unit of a scarce resource across a wide range of conditions, Tron could repeat that design. Similar resource needs still allow different identities, memories and experiences.\n\nUniform resource requirements may favor a regular Hedonian Lattice when the computing substrate is homogeneous.",
+      "route": "/wiki/hedonian-uniformity-hypothesis"
+    },
+    {
+      "id": "hedonian-hierarchy-hypothesis",
+      "name": "Hedonian Hierarchy Hypothesis",
+      "definition": "The hypothesis that optimal hedonic resource allocation produces a hierarchy of Hedonians with different mind sizes, speeds, computational requirements, and levels of conscious integration.",
+      "description": "Under the Polytopal Reality Conjecture, larger Hedonians may contain smaller Hedonians as constituent observations. A model of their combined value must specify how it accounts for experiences shared across levels.\n\nA weighted Voronoi model can assign larger cells to minds with greater computational requirements.",
+      "route": "/wiki/hedonian-hierarchy-hypothesis"
+    },
+    {
+      "id": "single-hedonian-hypothesis",
+      "name": "Single Hedonian Hypothesis",
+      "definition": "The hypothesis that a Tron maximizes hedonic value by allocating its available hedonic resources to a single Hedonian.",
+      "description": "The optimal Hedonian Number would be one. A single integrated mind might contain many constituent observations. Whether those constituents count as separate Hedonians depends on the population model.\n\nThat one mind could be a Monocomputron Hedonian or a Polycomputron Hedonian spanning the infrastructure of the Tron.",
+      "route": "/wiki/single-hedonian-hypothesis"
+    }
+  ]
+}

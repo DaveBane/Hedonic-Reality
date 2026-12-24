@@ -1,0 +1,6 @@
+{
+  "id": "hedonian-span",
+  "name": "Hedonian Span",
+  "definition": "The total number of computron equivalents occupied by a Hedonian, calculated by summing the fractions of individual computrons allocated to its brain.",
+  "route": "/wiki/hedonian-span"
+}

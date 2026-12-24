@@ -1,6 +1,356 @@
 [
   {
     "category": "Terms",
+    "title": "Voronoiism",
+    "summary": "The conjecture that maximizing value universally generates Voronoi geometry.",
+    "route": "/wiki/voronoiism",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Multiverse",
+    "summary": "The totality of regions of spacetime across which physical parameters vary, giving rise to different conditions for the emergence, expansion, organization and hedonic potential of Trons. The highest-scale model of Tron Theory.",
+    "route": "/wiki/tron-multiverse",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Architecture Theory",
+    "summary": "The branch of Tron Theory concerned with deriving the optimal physical and computational architecture of computrons for maximizing Total Hedonic Value.",
+    "route": "/wiki/computron-architecture-theory",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Architecture",
+    "summary": "The physical and computational organization of a computron, including its geometry, energy generation, computronium, communication infrastructure, thermal management and Hedonian Arrangement.",
+    "route": "/wiki/computron-architecture",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computronium Architecture",
+    "summary": "The physical and computational organization of computronium, including its Tronistors, computational circuits, memory and communication networks.",
+    "route": "/wiki/computronium-architecture",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Lattice",
+    "summary": "The optimal spatial arrangement of computrons within a Tron or Metatron, determined by the maximization of Total Hedonic Value under the prevailing physical and cosmological constraints.",
+    "route": "/wiki/computron-lattice",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Subcomputron Hedonian",
+    "summary": "A Hedonian whose complete brain occupies part of a computron shared with other Hedonians.",
+    "route": "/wiki/subcomputron-hedonian",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Monocomputron Hedonian",
+    "summary": "A Hedonian whose complete brain is supported exclusively by one computron that supports no other Hedonians.",
+    "route": "/wiki/monocomputron-hedonian",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Polycomputron Hedonian",
+    "summary": "A Hedonian whose brain extends across multiple computrons.",
+    "route": "/wiki/polycomputron-hedonian",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Occupancy",
+    "summary": "The number of distinct Hedonians supported wholly or partially by a computron.",
+    "route": "/wiki/hedonian-occupancy",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Span",
+    "summary": "The total number of computron equivalents occupied by a Hedonian, calculated by summing the fractions of individual computrons allocated to its brain.",
+    "route": "/wiki/hedonian-span",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Arrangement",
+    "summary": "The spatial and computational organization of Hedonians within or across computrons.",
+    "route": "/wiki/hedonian-arrangement",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Integration Center",
+    "summary": "The point or region of a Hedonian Brain at which conscious integration is maximal.",
+    "route": "/wiki/hedonian-integration-center",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Lattice",
+    "summary": "An ordered spatial arrangement of Hedonians within or across computrons, proposed to form a Voronoi tessellation generated by Hedonian Integration Centers, with each Voronoi cell constituting an individual Hedonian Cell.",
+    "route": "/wiki/hedonian-lattice",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Metatron Lattice",
+    "summary": "In a homogeneous Metatron, the proposed optimal Computron Lattice is body-centered cubic (BCC). A site at each cube center and sites at the corners generate truncated octahedral Voronoi cells in the infinite Euclidean lattice. Whether this arrangement uniquely maximizes Total Hedonic Value depends on the physical costs of collection and communication.",
+    "route": "/wiki/metatron-lattice",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hyperbolic Computron Lattice",
+    "summary": "For an isolated Tron, the proposed optimum partitions resources by hyperbolic distance to the computron sites. Uniqueness under the hedonic objective remains open.",
+    "route": "/wiki/hyperbolic-computron-lattice",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron",
+    "summary": "A Tron or cooperating Metatron can optimize each unit for Total Hedonic Value. One conjectured progression with increasing scale begins with chemical or fission Balltrons, passes through fusion or antimatter Balltrons or Cloudtrons, and ends with black-hole-powered Cloudtrons. Some stages may never be optimal. The power source alone does not fix the geometry.",
+    "route": "/wiki/computron",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Cell",
+    "summary": "At lattice scale, a Computron Cell is the territory assigned to one computron. Under Voronoiism, a boundary occurs where two or more sites tie for the lowest allocation cost.",
+    "route": "/wiki/computron-cell",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Number",
+    "summary": "For a Tron or a Metatron, compare feasible populations by Total Hedonic Value. A larger Tron may build both more and larger computrons. In the supercritical regime several cooperating Trons may share just one, forming a Monad.",
+    "route": "/wiki/computron-number",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Architecture Phase Transition",
+    "summary": "Other possible transitions include changes in power source or computronium architecture. Compare the best feasible designs on both sides of each crossover.",
+    "route": "/wiki/computron-architecture-phase-transition",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Transition Mass",
+    "summary": "More generally, each mass at which the preferred design changes can mark a separate transition, including changes in power supply or computing substrate.",
+    "route": "/wiki/computron-transition-mass",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Balltron",
+    "summary": "A Balltron may support one Hedonian or many. Its compact shape constrains communication distances and the surface available for cooling.",
+    "route": "/wiki/balltron",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Cloudtron",
+    "summary": "The same orbital architecture might host independent minds on separate modules or distribute one brain across many modules within the Cloudtron.",
+    "route": "/wiki/cloudtron",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Black Hole Computron",
+    "summary": "A proposed large-scale design places computing modules in orbit around a black hole. The accretion disk and the computing swarm can have different geometries. The total spin includes the hole, disk and swarm, so a rotating hole can coexist with zero total angular momentum if the other contributions exactly cancel its spin.",
+    "route": "/wiki/black-hole-powered-computron",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Spin",
+    "summary": "For a distributed computron, sum the angular momentum vectors of the central body, energy infrastructure and computing modules about the common center of mass. Opposing directions alone do not guarantee cancellation.",
+    "route": "/wiki/computron-spin",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Computron Spin Lattice",
+    "summary": "Spin balance within one computron and cancellation between neighboring computrons are separate possibilities. A lattice can have zero total spin even if each site has nonzero spin.",
+    "route": "/wiki/computron-spin-lattice",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian",
+    "summary": "A Hedonian’s origin, embodiment and computational architecture are independent classifications. An embodied or disembodied mind could share a computron, occupy one exclusively or extend across several.",
+    "route": "/wiki/hedonian",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Brain",
+    "summary": "The brain may share one computron with other brains, occupy one exclusively or span several. A localized center of maximal integration is a proposed feature of the Voronoi model.",
+    "route": "/wiki/hedonian-brain",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Architecture",
+    "summary": "Physical placement affects the communication required to integrate sensory, cognitive and bodily processes. A simulated body can remain the same while the brain moves between computing substrates.",
+    "route": "/wiki/hedonian-architecture",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Cell",
+    "summary": "Under the Hedonian Voronoi Hypothesis, the cell consists of the computronium assigned to one Hedonian Integration Center by minimum communication cost.",
+    "route": "/wiki/hedonian-cell",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Number",
+    "summary": "The same optimization can be posed for one computron or a cooperative Metatron. Count a distributed mind once across the system. Summing local occupancies can count it more than once.",
+    "route": "/wiki/hedonian-number",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Distributions",
+    "summary": "Spatial comparisons can also track the locations and spans of minds and the occupancy of each computron. Specify whether each sample represents a mind or a machine.",
+    "route": "/wiki/hedonian-distributions",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Uniformity Hypothesis",
+    "summary": "Uniform resource requirements may favor a regular Hedonian Lattice when the computing substrate is homogeneous.",
+    "route": "/wiki/hedonian-uniformity-hypothesis",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Hierarchy Hypothesis",
+    "summary": "A weighted Voronoi model can assign larger cells to minds with greater computational requirements.",
+    "route": "/wiki/hedonian-hierarchy-hypothesis",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
+    "title": "Single Hedonian Hypothesis",
+    "summary": "That one mind could be a Monocomputron Hedonian or a Polycomputron Hedonian spanning the infrastructure of the Tron.",
+    "route": "/wiki/single-hedonian-hypothesis",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/voronoiism-computron-architecture.json",
+    "sha256": "7992a303ac04275e803944c9458e94278531c77dd4e25568965e9ddb4a0324e3"
+  },
+  {
+    "category": "Terms",
     "title": "Hedonic Optimality",
     "summary": "Removed the redundant standalone encyclopedia entry; other definitions remain unchanged.",
     "route": "/wiki",
