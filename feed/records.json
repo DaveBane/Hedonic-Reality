@@ -1,5 +1,85 @@
 [
   {
+    "category": "Terms",
+    "title": "Multiversal Hedonic Decomposition",
+    "summary": "The hierarchical decomposition of multiversal hedonic value over universes, Trons, Hedonians and time.",
+    "route": "/wiki/multiversal-hedonic-decomposition",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Function",
+    "summary": "A function describing the rate of hedonic value realization over time.",
+    "route": "/wiki/hedonic-function",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
+    "category": "Terms",
+    "title": "Total Hedonic Value (THV)",
+    "summary": "The total hedonic value realized over a specified system's entire history.",
+    "route": "/wiki/total-hedonic-value",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron-Limited Growth",
+    "summary": "Tron growth limited by neighboring Trons.",
+    "route": "/wiki/tron-limited-growth",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
+    "category": "Terms",
+    "title": "Cosmic Expansion-Limited Growth",
+    "summary": "Tron growth limited by cosmic expansion.",
+    "route": "/wiki/cosmic-expansion-limited-growth",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Universe Selection",
+    "summary": "The conjectured preferential observer weighting of universes with greater total hedonic value.",
+    "route": "/wiki/hedonic-universe-selection",
+    "action": "Added",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
+    "category": "Terms",
+    "title": "Lifetime Hedonic Value",
+    "summary": "Lifetime Hedonic Value is the individual-lifetime case of THV and is now a section of that entry.",
+    "route": "/wiki/total-hedonic-value#lifetime-hedonic-value",
+    "action": "Merged",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Prophecy",
+    "summary": "Four conjectural predictions: Early Hedonian / LEV Proximity, Hedonian Greatness, Cosmic Earliness, and Near-maximal-TFHV Universe / Fast Trons / Fermi Paradox.",
+    "route": "/wiki/hedonic-prophecy",
+    "action": "Updated",
+    "date": "2026-12-24",
+    "asset": "/multiversal-hedonic-terms-20261224.json",
+    "sha256": "a49da8be4907b3979dc639326e29e963c226459d0a32a186e02706e14c4a743e"
+  },
+  {
     "category": "Models",
     "title": "Multiversal Hedonic Decomposition",
     "summary": "A conditional mean universe hedonic function decomposed into Tron and Hedonian slices over cosmic time. Four conjectural predictions of the Hedonic Prophecy are investigated with a finite adjustable model.",

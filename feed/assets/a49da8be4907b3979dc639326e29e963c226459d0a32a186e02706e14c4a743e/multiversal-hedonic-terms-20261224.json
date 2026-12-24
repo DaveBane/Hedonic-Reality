@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-24",
+  "terms": [
+    {
+      "id": "multiversal-hedonic-decomposition",
+      "name": "Multiversal Hedonic Decomposition",
+      "domain": "hedodynamics",
+      "definition": "The hierarchical decomposition of multiversal hedonic value over universes, Trons, Hedonians and time.",
+      "description": "The universe hedonic function is the sum of its Tron hedonic functions, and each Tron function is the sum of its Hedonian functions. At fixed total hedonic value q, the average universe hedonic function is the conditional mean of these universe functions. The model uses these nested slices to examine the four conjectural predictions of the Hedonic Prophecy. Its finite numerical assumptions do not establish those predictions.",
+      "equation": "H_u(t)=\\sum_j H_{uj}(t)=\\sum_j\\sum_i h_{uji}(t)",
+      "sources": [],
+      "related": [
+        "hedonic-function",
+        "total-hedonic-value",
+        "hedonic-prophecy",
+        "hedonic-universe-selection",
+        "tron-limited-growth",
+        "cosmic-expansion-limited-growth"
+      ],
+      "status": "Research model",
+      "inventionDate": null,
+      "inventionDateStatus": "Definition approved December 24, 2026; first invention date not established",
+      "route": "/wiki/multiversal-hedonic-decomposition",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    },
+    {
+      "id": "hedonic-function",
+      "name": "Hedonic Function",
+      "domain": "hedodynamics",
+      "definition": "A function describing the rate of hedonic value realization over time.",
+      "description": "Includes universe, average universe, Tron and Hedonian hedonic functions. The integral over a history gives Total Hedonic Value. In a discrete model, sum the hedonic values realized in each time step (or rate times the duration of that step). For an average universe of given THV q, average the functions conditional on that THV, using a specified universe measure.",
+      "equation": "H_S(t)=\\frac{dV_S(t)}{dt},\\quad \\overline H_q(t)=\\mathbb E[H_u(t)\\mid\\mathrm{THV}(u)=q]",
+      "sources": [],
+      "related": [
+        "hedonic-value",
+        "total-hedonic-value",
+        "total-future-hedonic-value",
+        "multiversal-hedonic-decomposition"
+      ],
+      "status": "Research terminology",
+      "inventionDate": null,
+      "inventionDateStatus": "Definition approved December 24, 2026; first invention date not established",
+      "route": "/wiki/hedonic-function",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    },
+    {
+      "id": "total-hedonic-value",
+      "name": "Total Hedonic Value (THV)",
+      "domain": "hedodynamics",
+      "definition": "The total hedonic value realized over a specified system's entire history.",
+      "description": "The sum of hedonic value realized over the full history of a system, whether a Hedonian, Tron or universe. Unlike TFHV, it includes the whole history rather than only its remaining future. Use the same valence measure, population accounting and time convention for comparisons.",
+      "equation": "\\mathrm{THV}(S)=\\int_{t_{\\mathrm{start}}}^{t_{\\mathrm{end}}} H_S(t)\\,dt",
+      "sources": [],
+      "related": [
+        "hedonic-value",
+        "hedonic-function",
+        "total-future-hedonic-value",
+        "lifetime-hedonic-value-distribution",
+        "hedonian-baseline",
+        "hedonian-life",
+        "multiversal-hedonic-decomposition"
+      ],
+      "status": "Research terminology",
+      "inventionDate": null,
+      "inventionDateStatus": "Definition approved December 24, 2026; first invention date not established",
+      "route": "/wiki/total-hedonic-value",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    },
+    {
+      "id": "tron-limited-growth",
+      "name": "Tron-Limited Growth",
+      "domain": "tron-theory",
+      "definition": "Tron growth limited by neighboring Trons.",
+      "description": "A Tron frontier may expand into unassimilated space until adjacent Trons occupy the available territory. In the multiversal model, a finite resource cap approximates that obstruction; an actual spatial model must account for contact, overlap and boundaries.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "tron",
+        "cubic-tron-growth",
+        "metasystem-growth-curve",
+        "cosmic-expansion-limited-growth",
+        "multiversal-hedonic-decomposition"
+      ],
+      "status": "Research terminology",
+      "inventionDate": null,
+      "inventionDateStatus": "Definition approved December 24, 2026; first invention date not established",
+      "route": "/wiki/tron-limited-growth",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    },
+    {
+      "id": "cosmic-expansion-limited-growth",
+      "name": "Cosmic Expansion-Limited Growth",
+      "domain": "tron-theory",
+      "definition": "Tron growth limited by cosmic expansion.",
+      "description": "Accelerating cosmic expansion limits the comoving distance that a frontier can eventually reach. For constant local propagation speed v in an exponentially expanding scale factor with Hubble parameter H>0, and scale factor normalized to one at birth, the comoving reach approaches v/H. A Tron may encounter this limit without being surrounded by other Trons.",
+      "equation": "r(t)=\\frac{v}{H}(1-e^{-H(t-t_b)}),\\qquad r_{\\infty}=\\frac vH",
+      "sources": [],
+      "related": [
+        "tron",
+        "cubic-tron-growth",
+        "cosmic-expansion",
+        "tron-limited-growth",
+        "metasystem-growth-curve",
+        "multiversal-hedonic-decomposition"
+      ],
+      "status": "Research terminology",
+      "inventionDate": null,
+      "inventionDateStatus": "Definition approved December 24, 2026; first invention date not established",
+      "route": "/wiki/cosmic-expansion-limited-growth",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    },
+    {
+      "id": "hedonic-universe-selection",
+      "name": "Hedonic Universe Selection",
+      "domain": "hedodynamics",
+      "definition": "The conjectured preferential observer weighting of universes with greater total hedonic value.",
+      "description": "Under the Hedonic Prophecy, observers should disproportionately find themselves in universes with high attainable hedonic value. A multiversal distribution of universes and a rule assigning weights to their observations are required to quantify this conjecture. A bias toward high THV alone does not establish the further connection to fast Tron expansion or the Fermi Paradox.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "hedonic-prophecy",
+        "hedonic-anthropics",
+        "total-hedonic-value",
+        "hedonium-universe",
+        "multiversal-hedonic-decomposition",
+        "future-integrated-hedonic-observer-weight"
+      ],
+      "status": "Conjecture",
+      "inventionDate": null,
+      "inventionDateStatus": "Definition approved December 24, 2026; first invention date not established",
+      "route": "/wiki/hedonic-universe-selection",
+      "image": null,
+      "imageHint": "Conceptual diagram"
+    }
+  ],
+  "sections": {
+    "total-hedonic-value": [
+      {
+        "id": "lifetime-hedonic-value",
+        "title": "Lifetime Hedonic Value (LHV)",
+        "text": "The total hedonic value a being experiences over its lifetime.",
+        "equations": [
+          "\\mathrm{LHV}(i)=\\mathrm{THV}(i)"
+        ],
+        "note": "This is the individual-lifetime case of THV. LHV measures what is experienced; a Hedonian’s allotment describes the lifetime value assigned to them. The Lifetime Hedonic Value Distribution describes the distribution of these totals."
+      }
+    ]
+  },
+  "predictions": [
+    "Early Hedonian → LEV Proximity",
+    "Hedonian Greatness → exceptionally high individual total hedonic value",
+    "Early in a Hedonium Universe → Cosmic Earliness",
+    "Near-maximal-TFHV Universe → Fast Trons → Fermi Paradox"
+  ],
+  "model": "/models/multiversal-hedonic-decomposition"
+}

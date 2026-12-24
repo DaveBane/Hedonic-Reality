@@ -1,0 +1,6 @@
+{
+  "id": "total-hedonic-value",
+  "name": "Total Hedonic Value (THV)",
+  "definition": "The total hedonic value realized over a specified system's entire history.",
+  "route": "/wiki/total-hedonic-value"
+}
