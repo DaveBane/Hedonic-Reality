@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-25",
+  "terms": [
+    {
+      "id": "computron-lattice",
+      "name": "Computron Lattice",
+      "route": "/wiki/computron-lattice",
+      "addedParagraph": "In models that maximize condensation, each computron gathers the largest amount of matter that can be brought together at one site. If two computrons could merge under the same constraints, their matter could have been condensed into one computron from the outset. Their existence as separate computrons therefore reflects the limits of condensation. This is the sense in which the lattice isolates them."
+    },
+    {
+      "id": "hyperbolic-computron-lattice",
+      "name": "Hyperbolic Computron Lattice",
+      "route": "/wiki/hyperbolic-computron-lattice",
+      "addedParagraph": "Consider two neighboring sites in a lattice constructed for maximal condensation. If their matter could be gathered at a single site, the optimal construction would already have done so. The two computrons remain separate because their combined matter exceeds what can be brought together. This isolation follows from the collection constraints and still allows the computrons to exchange signals."
+    }
+  ]
+}

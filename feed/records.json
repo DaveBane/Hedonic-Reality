@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Computron Lattice",
+    "summary": "If two computrons could merge under the same constraints, their matter could have been condensed into one from the outset.",
+    "route": "/wiki/computron-lattice",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/computron-lattice-condensation-20261225.json",
+    "sha256": "337e2bfbaa106227d07fbb0119364dc1b3e7b2039cff8d65e33434e58dfc5118"
+  },
+  {
+    "category": "Terms",
+    "title": "Hyperbolic Computron Lattice",
+    "summary": "Explains why neighboring computrons remain separate under maximal condensation even when they can exchange signals.",
+    "route": "/wiki/hyperbolic-computron-lattice",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/computron-lattice-condensation-20261225.json",
+    "sha256": "337e2bfbaa106227d07fbb0119364dc1b3e7b2039cff8d65e33434e58dfc5118"
+  },
+  {
+    "category": "Terms",
     "title": "Tron Structure",
     "summary": "A physical structure constructed by a Tron.",
     "route": "/wiki/tron-structure",
