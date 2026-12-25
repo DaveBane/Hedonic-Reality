@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Encyclopedia illustrations",
+    "summary": "Explore 803 definitions with individual diagrams. Enlarge any figure or open the original image for closer study.",
+    "route": "/wiki",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/encyclopedia-diagrams-20261225.json",
+    "sha256": "703317ea297c6fbcfb2e939b1296c7c0a48ddc75302388c2bdda79f432dae9e3"
+  },
+  {
+    "category": "Terms",
     "title": "Computron Lattice",
     "summary": "If two computrons could merge under the same constraints, their matter could have been condensed into one from the outset.",
     "route": "/wiki/computron-lattice",
