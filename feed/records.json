@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Accumulatronium",
+    "summary": "Tronium organized as an optimal accumulator for storing energy and releasing it when needed.",
+    "route": "/wiki/accumulatronium",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/accumulatronium-20261225.json",
+    "sha256": "f6c0c58c02f86da308600ff00a5d4bb48935178c1474cc05637d40013e9cb725"
+  },
+  {
+    "category": "Terms",
     "title": "Encyclopedia illustrations",
     "summary": "Explore 803 definitions with individual diagrams. Enlarge any figure or open the original image for closer study.",
     "route": "/wiki",

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-25",
+  "terms": [
+    {
+      "id": "accumulatronium",
+      "name": "Accumulatronium",
+      "definition": "Tronium organized as an optimal accumulator for storing energy and releasing it when needed.",
+      "description": "An accumulator is any device or system that stores energy for later use. A rechargeable battery stores energy chemically, a flywheel stores it in rotation, and a capacitor stores it in an electric field. The optimal design depends on how much energy the Tron needs, how long it must be stored and how quickly it must be delivered.",
+      "status": "Tron Theory terminology"
+    }
+  ],
+  "illustrations": {
+    "accumulatronium": {
+      "src": "/definition-art/plate-accumulatronium-energy.svg",
+      "alt": "A battery, a spinning flywheel and a capacitor illustrate chemical, rotational and electric field energy storage.",
+      "caption": "Each device takes in energy, holds it and releases it later."
+    }
+  }
+}
