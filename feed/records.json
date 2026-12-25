@@ -1,5 +1,15 @@
 [
   {
+    "category": "Terms",
+    "title": "Remnantron",
+    "summary": "A computron that has depleted its usable mass and reached its minimum sustainable mass, beyond which it can no longer generate hedonic value through further self-consumption.",
+    "route": "/wiki/remnantron",
+    "action": "Added",
+    "date": "2026-12-25",
+    "asset": "/remnantron-20261225.json",
+    "sha256": "b26e6dd0be87db8cc578d6841863c3fc17830276228468f3b9557f1ede352d1a"
+  },
+  {
     "category": "Models",
     "title": "Computron Architecture",
     "summary": "Follow a shrinking computron through each preferred energy source down to minimum mass. Jump to any stage or compare against a finite fuel reserve.",

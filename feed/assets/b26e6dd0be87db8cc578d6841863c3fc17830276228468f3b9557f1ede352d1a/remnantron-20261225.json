@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-25",
+  "terms": [
+    {
+      "id": "remnantron",
+      "name": "Remnantron",
+      "definition": "A computron that has depleted its usable mass and reached its minimum sustainable mass, beyond which it can no longer generate hedonic value through further self-consumption.",
+      "description": "In the Computron Architecture model, a Remnantron is the endpoint of a computron’s full lifetime. The minimum mass depends on the design assumptions. Tron Remnants is a broader term for what a Tron leaves behind.",
+      "status": "Proposed Tron Theory terminology",
+      "domain": "tron-theory",
+      "related": [
+        "computron",
+        "tron-remnants",
+        "computron-transition-mass"
+      ],
+      "route": "/wiki/remnantron"
+    }
+  ]
+}
