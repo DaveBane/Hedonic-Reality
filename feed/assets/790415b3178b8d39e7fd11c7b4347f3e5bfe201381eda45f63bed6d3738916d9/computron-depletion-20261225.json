@@ -1,0 +1,17 @@
+{
+  "model": "Computron Architecture",
+  "date": "2026-12-25",
+  "summary": "Follow a shrinking computron through each preferred energy source down to minimum mass. Jump to any stage or compare against a finite fuel reserve.",
+  "initialKg": 1e+36,
+  "defaultStages": [
+    "Kerr accretion",
+    "Stellar fusion",
+    "D–T fusion",
+    "Fission",
+    "Chemical",
+    "Remnantron"
+  ],
+  "activeMassLaw": "dM/dt = -D(M) w M / (eta c²)",
+  "assumptions": "Ideal reconfiguration with interchangeable feedstock. Spent material leaves active inventory. Only eta of processed mass becomes radiation. Stop at minimum mass or loss of eligible power. Equal playback intervals per source with logarithmic mass interpolation.",
+  "alternative": "Finite fuel retains spent material and stops at exhaustion or an operating limit."
+}

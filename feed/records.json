@@ -2,6 +2,16 @@
   {
     "category": "Models",
     "title": "Computron Architecture",
+    "summary": "Follow a shrinking computron through each preferred energy source down to minimum mass. Jump to any stage or compare against a finite fuel reserve.",
+    "route": "/models/computron-architecture",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/computron-depletion-20261225.json",
+    "sha256": "790415b3178b8d39e7fd11c7b4347f3e5bfe201381eda45f63bed6d3738916d9"
+  },
+  {
+    "category": "Models",
+    "title": "Computron Architecture",
     "summary": "Compare fuel yields and automatic power-source transitions by mass. Run a finite lifetime, measure mass loss and explore changes in geometry and energy supply.",
     "route": "/models/computron-architecture",
     "action": "Updated",
