@@ -1,6 +1,6 @@
 {
   "id": "dandelion-model",
   "name": "Dandelion Model",
-  "definition": "David Banik’s model of a Tron fractal in which radial Expandtrons land at equal first distances, then launch mirror-image daughter branches. The distinct landing sites seed a hyperbolic Voronoi partition of the Tron’s finite affectable universe.",
+  "definition": "David Banik’s branching model of Tron expansion in which radial Expandtrons land at equal first distances, then launch mirror-image daughter branches. The distinct landing sites seed a hyperbolic Voronoi partition of the Tron’s finite affectable universe.",
   "route": "/wiki/dandelion-model"
 }

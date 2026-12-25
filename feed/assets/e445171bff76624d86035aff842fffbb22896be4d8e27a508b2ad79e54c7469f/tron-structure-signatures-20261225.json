@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-25",
+  "terms": [
+    {
+      "id": "tron-structure",
+      "name": "Tron Structure",
+      "definition": "A physical structure constructed by a Tron.",
+      "description": "A computron is a Tron Structure throughout its working life and remains one when it becomes a Remnantron. Whether an observer can detect the structure is a separate question.",
+      "domain": "tron-theory",
+      "related": [
+        "computron",
+        "remnantron",
+        "tron-signatures"
+      ],
+      "route": "/wiki/tron-structure"
+    },
+    {
+      "id": "tron-signatures",
+      "name": "Tron Signatures",
+      "definition": "Observable phenomena indicative of the past or present existence or activity of a Tron.",
+      "description": "A working computron could emit detectable waste heat. A depleted one might retain a recognizable artificial structure. Both could provide evidence of Tron activity. An unusual heat source or a disappearing star would require comparison with natural explanations before it could be attributed to a Tron.",
+      "domain": "tron-theory",
+      "related": [
+        "tron-structure",
+        "tron-radiation",
+        "remnantron",
+        "cosmic-detection-zone",
+        "vanishing-star"
+      ],
+      "route": "/wiki/tron-signatures"
+    },
+    {
+      "id": "remnantron",
+      "name": "Remnantron",
+      "definition": "A computron that has depleted its usable mass and reached its minimum sustainable mass, beyond which it can no longer generate hedonic value through further self-consumption.",
+      "description": "In the Computron Architecture model, a Remnantron is the endpoint of a computron’s full lifetime. The minimum mass depends on the design assumptions. A Remnantron is a Tron Structure. If an observer can identify its artificial origin, it may also provide a Tron Signature.",
+      "status": "Proposed Tron Theory terminology",
+      "domain": "tron-theory",
+      "related": [
+        "computron",
+        "tron-structure",
+        "tron-signatures",
+        "computron-transition-mass"
+      ],
+      "route": "/wiki/remnantron"
+    },
+    {
+      "id": "voronoiism",
+      "name": "Voronoiism",
+      "definition": "The conjecture that maximizing value universally generates Voronoi geometry.",
+      "description": "In Tron Theory, the Metatron Lattice partitions territory among Trons. Within a Tron, the Computron Lattice allocates resources among computrons. Within a computron, the Hedonian Lattice can partition computronium among Hedonians. At each scale, a resource belongs to the center that can serve it at the lowest cost. Ties mark boundaries.\n\nWhen each cell is subdivided by the same allocation rule, the result is a hierarchical Voronoi tessellation. The centers, distances and costs can differ at each level. Recurrence of the rule alone does not establish fractal self-similarity.\n\nTo test the conjecture, specify the centers and the cost of transport or communication independently of the observed partition. Then compare the predicted cells with the allocation that maximizes Total Hedonic Value.",
+      "status": "Conjecture",
+      "domain": "tron-theory",
+      "related": [
+        "metatron-lattice",
+        "computron-lattice",
+        "hedonian-lattice",
+        "tron-foam"
+      ],
+      "route": "/wiki/voronoiism"
+    },
+    {
+      "id": "dandelion-model",
+      "name": "Dandelion Model",
+      "domain": "tron-theory",
+      "definition": "David Banik’s branching model of Tron expansion in which radial Expandtrons land at equal first distances, then launch mirror-image daughter branches. The distinct landing sites seed a hyperbolic Voronoi partition of the Tron’s finite affectable universe.",
+      "description": "N initial geodesics leave the origin at equal angular intervals. When an Expandtron lands, assimilation begins there and two daughters launch immediately. One daughter turns left and the other right by the same angle from the forward direction. Repeating this rule produces the Dandelion branching pattern.\n\nEvery point of the finite affectable region belongs to its nearest landing site under hyperbolic distance. Equally near seeds share a boundary when they are closest. The launch origin is excluded from the seeds. Each cell carries the cumulative travel time along its seed’s branch. That weight sets the start of assimilation within the cell.\n\nThe earlier textbooks describe a branching genealogy inside a region of causal reach. This entry follows Banik’s subsequent geometric clarification. The interactive explorer renders a finite two-dimensional section with illustrative speeds and branch lengths.",
+      "equation": null,
+      "sources": [
+        {
+          "sourceId": "tron-theory-textbook",
+          "location": "Earlier branching model and reachability, chapter 21, PDF pp. 55–56, and chapter 64, PDF pp. 129–130"
+        },
+        {
+          "sourceId": "hedonic-reality-textbook",
+          "location": "Earlier Dandelion and reachability description, §24.2, PDF p. 75"
+        }
+      ],
+      "related": [
+        "tron",
+        "expandtron",
+        "affectable-universe",
+        "assimilation-wave"
+      ],
+      "status": "Proposed expansion geometry",
+      "inventionDate": null,
+      "inventionDateStatus": "Not established by the inspected manuscripts",
+      "route": "/wiki/dandelion-model",
+      "image": null,
+      "imageHint": "Radial bifurcating geodesics and hyperbolic Voronoi cells"
+    }
+  ],
+  "redirects": {
+    "/wiki/tron-remnants": "/wiki/tron-signatures",
+    "/wiki/tron-fractal": "/wiki/voronoiism"
+  },
+  "formulation": {
+    "label": "Minimum-cost cells",
+    "equations": [
+      "V_i=\\{x\\in X:c(x,p_i)\\le c(x,p_j)\\ \\forall j\\}"
+    ],
+    "note": "Here X is the resource domain, pᵢ is a center and c is the allocation cost. For a nested partition, use each parent cell as the next resource domain X and choose local centers and costs. Whether these cells maximize value remains conjectural."
+  }
+}

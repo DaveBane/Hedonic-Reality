@@ -1,6 +1,66 @@
 [
   {
     "category": "Terms",
+    "title": "Tron Structure",
+    "summary": "A physical structure constructed by a Tron.",
+    "route": "/wiki/tron-structure",
+    "action": "Added",
+    "date": "2026-12-25",
+    "asset": "/tron-structure-signatures-20261225.json",
+    "sha256": "e445171bff76624d86035aff842fffbb22896be4d8e27a508b2ad79e54c7469f"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Signatures",
+    "summary": "Observable phenomena indicative of the past or present existence or activity of a Tron.",
+    "route": "/wiki/tron-signatures",
+    "action": "Renamed",
+    "date": "2026-12-25",
+    "asset": "/tron-structure-signatures-20261225.json",
+    "sha256": "e445171bff76624d86035aff842fffbb22896be4d8e27a508b2ad79e54c7469f"
+  },
+  {
+    "category": "Terms",
+    "title": "Remnantron",
+    "summary": "A depleted computron remains a Tron Structure and may provide observable evidence of Tron activity.",
+    "route": "/wiki/remnantron",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/tron-structure-signatures-20261225.json",
+    "sha256": "e445171bff76624d86035aff842fffbb22896be4d8e27a508b2ad79e54c7469f"
+  },
+  {
+    "category": "Terms",
+    "title": "Voronoiism",
+    "summary": "Nested allocations among Trons, computrons and Hedonians may form a hierarchical Voronoi tessellation without fractal self-similarity.",
+    "route": "/wiki/voronoiism",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/tron-structure-signatures-20261225.json",
+    "sha256": "e445171bff76624d86035aff842fffbb22896be4d8e27a508b2ad79e54c7469f"
+  },
+  {
+    "category": "Terms",
+    "title": "Dandelion Model",
+    "summary": "Clarified how repeated branching produces landing sites for a hyperbolic Voronoi partition.",
+    "route": "/wiki/dandelion-model",
+    "action": "Updated",
+    "date": "2026-12-25",
+    "asset": "/tron-structure-signatures-20261225.json",
+    "sha256": "e445171bff76624d86035aff842fffbb22896be4d8e27a508b2ad79e54c7469f"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Fractal",
+    "summary": "The discussion of recurring spatial partitions now appears under Voronoiism.",
+    "route": "/wiki/voronoiism",
+    "action": "Removed",
+    "date": "2026-12-25",
+    "asset": "/tron-structure-signatures-20261225.json",
+    "sha256": "e445171bff76624d86035aff842fffbb22896be4d8e27a508b2ad79e54c7469f"
+  },
+  {
+    "category": "Terms",
     "title": "Remnantron",
     "summary": "A computron that has depleted its usable mass and reached its minimum sustainable mass, beyond which it can no longer generate hedonic value through further self-consumption.",
     "route": "/wiki/remnantron",
