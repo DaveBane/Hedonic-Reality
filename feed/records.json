@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Tron Escape Velocity",
+    "summary": "The velocity in phase spacetime required to escape becoming a Tron, which increases asymptotically toward the Tron horizon, beyond which systems inevitably become Trons.",
+    "route": "/wiki/tron-escape-velocity",
+    "action": "Added",
+    "date": "2026-12-25",
+    "asset": "/tron-escape-velocity-20261225.json",
+    "sha256": "9560d7306cbac90a456dfb89a7f916ed0d4c0636f9d498b682f6393e1449a500"
+  },
+  {
+    "category": "Terms",
     "title": "Accumulatronium",
     "summary": "Tronium organized as an optimal accumulator for storing energy and releasing it when needed.",
     "route": "/wiki/accumulatronium",

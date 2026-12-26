@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-25",
+  "terms": [
+    {
+      "id": "tron-escape-velocity",
+      "name": "Tron Escape Velocity",
+      "domain": "tron-theory",
+      "definition": "The velocity in phase spacetime required to escape becoming a Tron, which increases asymptotically toward the Tron horizon, beyond which systems inevitably become Trons.",
+      "description": "Tron Escape Velocity is a proposed property of trajectories in Phase Spacetime, not an ordinary spatial velocity. Approaching the Tron Horizon from the escape-capable side, the conjectured escape threshold increases without bound; beyond the horizon, the system is trapped and converges toward the Tron Attractor. A phase-spacetime metric, admissible transitions and a dynamical law are needed to quantify the threshold and test the conjecture.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "tron-horizon",
+        "tron-attractor",
+        "phase-spacetime",
+        "phaseon-trapping",
+        "metaspace",
+        "tron-theory"
+      ],
+      "status": "Tron Theory conjecture",
+      "inventionDate": "2026-12-25",
+      "inventionDateStatus": "Documented December 25, 2026",
+      "route": "/wiki/tron-escape-velocity",
+      "image": null,
+      "imageHint": "Phase-spacetime escape threshold diagram"
+    }
+  ],
+  "relatedUpdates": [
+    {
+      "id": "tron-horizon",
+      "addedRelated": "tron-escape-velocity"
+    },
+    {
+      "id": "phase-spacetime",
+      "addedRelated": "tron-escape-velocity"
+    }
+  ],
+  "illustrations": {
+    "tron-escape-velocity": {
+      "src": "/definition-art/tron-escape-velocity.svg",
+      "alt": "A schematic escape threshold rises without bound approaching the Tron Horizon from the escape-capable region. The trapped region is shaded.",
+      "caption": "Conjectured phase-spacetime escape threshold. The curve is qualitative, not a derived velocity law."
+    }
+  }
+}
