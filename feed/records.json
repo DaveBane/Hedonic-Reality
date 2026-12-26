@@ -2,6 +2,166 @@
   {
     "category": "Terms",
     "title": "Realizability",
+    "summary": "The capacity of a mathematical structure to be instantiated within a given structure.",
+    "route": "/wiki/realizability",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Realizability Space",
+    "summary": "The space of all mathematical structures realizable within a given structure.",
+    "route": "/wiki/realizability-space",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Reality Conditions",
+    "summary": "The necessary conditions governing the fundamental structure of Reality and the Realizability of its emergent structures.",
+    "route": "/wiki/reality-conditions",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Fundamentality",
+    "summary": "The property of existing independently of emergent realization within another structure.",
+    "route": "/wiki/fundamentality",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Emergence",
+    "summary": "The arising of structures, properties or phenomena through the organization and relationships of underlying structures.",
+    "route": "/wiki/emergence",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Nariai Principle",
+    "summary": "The conjecture that no emergent structure can equal or exceed the information capacity of its containing structure.",
+    "route": "/wiki/nariai-principle",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Realityhedron Boundary",
+    "summary": "The boundary of the Realityhedron, conjectured to consist of all fundamental physical limits.",
+    "route": "/wiki/realityhedron-boundary",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Physical Limit",
+    "summary": "A bound imposed by the laws of physics on the possible states, properties or transformations of a physical system.",
+    "route": "/wiki/physical-limit",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Zero–Limit–Boundary Conjecture",
+    "summary": "The conjecture that Realityhedron Zeros, fundamental physical limits and the Realityhedron Boundary are equivalent descriptions of the same underlying structure.",
+    "route": "/wiki/zlb-conjecture",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Event Horizon",
+    "summary": "A causal boundary in spacetime separating events according to whether they can communicate with a specified observer or asymptotic region.",
+    "route": "/wiki/event-horizon",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Black Hole",
+    "summary": "A region of spacetime from which no signal, including light, can escape to the distant exterior.",
+    "route": "/wiki/black-hole",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Observable Universe",
+    "summary": "The region of the Universe from which signals could have reached a given observer by the present time.",
+    "route": "/wiki/observable-universe",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Positive Geometry",
+    "summary": "An oriented geometric region characterized by a unique, recursively defined canonical form.",
+    "route": "/wiki/positive-geometry",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Canonical Form",
+    "summary": "The unique rational differential form of top degree on a positive geometry with only logarithmic boundary singularities and residues equal to the canonical forms of its facets, up to orientation.",
+    "route": "/wiki/canonical-form",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Grassmannian",
+    "summary": "The space of all k-dimensional linear subspaces of an n-dimensional vector space.",
+    "route": "/wiki/grassmannian",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Recursive Holography",
+    "summary": "The conjectured principle that every positive-dimensional observerse, including Reality itself, is holographically encoded on its boundary, recursively throughout Obserspace.",
+    "route": "/wiki/recursive-holography",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/realizability-zlb-20261226.json",
+    "sha256": "0d1e8ed28b9502397a145d25c03ed30e3b783c15245b6cf3c45da4d2033b8c48"
+  },
+  {
+    "category": "Terms",
+    "title": "Realizability",
     "summary": "The property of a mathematical structure being capable of constituting Reality or a constituent of Reality.",
     "route": "/wiki/realizability",
     "action": "Added",

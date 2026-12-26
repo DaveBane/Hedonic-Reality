@@ -1,6 +1,6 @@
 {
   "id": "realizability",
   "name": "Realizability",
-  "definition": "The property of a mathematical structure being capable of constituting Reality or a constituent of Reality.",
+  "definition": "The capacity of a mathematical structure to be instantiated within a given structure.",
   "route": "/wiki/realizability"
 }

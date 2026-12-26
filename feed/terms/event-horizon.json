@@ -1,0 +1,6 @@
+{
+  "id": "event-horizon",
+  "name": "Event Horizon",
+  "definition": "A causal boundary in spacetime separating events according to whether they can communicate with a specified observer or asymptotic region.",
+  "route": "/wiki/event-horizon"
+}

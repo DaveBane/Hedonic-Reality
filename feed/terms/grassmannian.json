@@ -1,0 +1,6 @@
+{
+  "id": "grassmannian",
+  "name": "Grassmannian",
+  "definition": "The space of all k-dimensional linear subspaces of an n-dimensional vector space.",
+  "route": "/wiki/grassmannian"
+}

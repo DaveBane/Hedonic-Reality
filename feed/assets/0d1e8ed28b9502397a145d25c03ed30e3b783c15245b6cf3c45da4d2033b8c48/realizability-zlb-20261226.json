@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-26",
+  "terms": [
+    {
+      "id": "realizability",
+      "name": "Realizability",
+      "domain": "hedonic-reality",
+      "definition": "The capacity of a mathematical structure to be instantiated within a given structure.",
+      "description": "Realizability depends on the host. A finite observer can write a rule for the infinite sequence of natural numbers. Writing the rule and storing every number separately require different capacities.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realizability-space",
+        "reality-conditions",
+        "fundamentality",
+        "emergence",
+        "nariai-principle",
+        "axiom-of-reality",
+        "realityhedron",
+        "polytopal-reality-conjecture"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/realizability",
+      "image": null
+    },
+    {
+      "id": "realizability-space",
+      "name": "Realizability Space",
+      "domain": "hedonic-reality",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realizability",
+        "mathematical-universe",
+        "reality-conditions",
+        "realityhedron",
+        "realityhedron-boundary"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/realizability-space",
+      "image": null,
+      "definition": "The space of all mathematical structures realizable within a given structure.",
+      "description": "The Realizability Space of the Mathematical Universe is mathematics itself. By definition, the Mathematical Universe contains all mathematical structures. A particular observerse may be able to instantiate only some of them.",
+      "status": "Definition"
+    },
+    {
+      "id": "reality-conditions",
+      "name": "Reality Conditions",
+      "domain": "hedonic-reality",
+      "definition": "The necessary conditions governing the fundamental structure of Reality and the Realizability of its emergent structures.",
+      "description": "A single failed necessary condition rules out a candidate. Passing every known test leaves the candidate open unless those tests have also been shown to be jointly sufficient.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realizability",
+        "realizability-space",
+        "physical-limit",
+        "fundamentality",
+        "axiom-of-reality",
+        "realityhedron",
+        "polytopal-reality-conjecture"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/reality-conditions",
+      "image": null
+    },
+    {
+      "id": "fundamentality",
+      "name": "Fundamentality",
+      "domain": "hedonic-reality",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realizability",
+        "emergence",
+        "realityhedron",
+        "polytopal-reality-conjecture",
+        "obserposet"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/fundamentality",
+      "image": null,
+      "definition": "The property of existing independently of emergent realization within another structure.",
+      "description": "A face belongs to a polytope by geometric inclusion. Its membership alone says nothing about whether a system inside the polytope implements a copy of that face.",
+      "status": "Definition"
+    },
+    {
+      "id": "emergence",
+      "name": "Emergence",
+      "domain": "hedonic-reality",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "fundamentality",
+        "realizability",
+        "realizability-space",
+        "nariai-principle"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/emergence",
+      "image": null,
+      "definition": "The arising of structures, properties or phenomena through the organization and relationships of underlying structures.",
+      "description": "Consider a wave travelling around a stadium. Each spectator stands and sits in place, while the coordinated pattern moves around the stands. The motion of the wave is a property of the pattern.",
+      "status": "Definition"
+    },
+    {
+      "id": "nariai-principle",
+      "name": "Nariai Principle",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "emergence",
+        "realizability-space",
+        "horizon-entropy",
+        "event-horizon",
+        "black-hole",
+        "cosmic-event-horizon",
+        "physical-limit"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/nariai-principle",
+      "image": null,
+      "definition": "The conjecture that no emergent structure can equal or exceed the information capacity of its containing structure.",
+      "description": "A system might describe itself with a short rule. The proposed bound concerns the capacity needed to instantiate a complete internal copy. It applies to emergent realization. Face inclusion alone implies no such inequality.",
+      "status": "Conjecture"
+    },
+    {
+      "id": "realityhedron-boundary",
+      "name": "Realityhedron Boundary",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realityhedron",
+        "zlb-conjecture",
+        "physical-limit",
+        "realizability-space",
+        "canonical-form",
+        "recursive-holography"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/realityhedron-boundary",
+      "image": null,
+      "definition": "The boundary of the Realityhedron, conjectured to consist of all fundamental physical limits.",
+      "description": "For a polytope, the boundary in its affine hull is the union of its proper faces. A point on several facets satisfies several defining inequalities at equality. The physical interpretation of those equalities is the subject of the ZLB Conjecture.",
+      "status": "Proposed correspondence"
+    },
+    {
+      "id": "physical-limit",
+      "name": "Physical Limit",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "reality-conditions",
+        "zlb-conjecture",
+        "nariai-principle",
+        "event-horizon"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/physical-limit",
+      "image": null,
+      "definition": "A bound imposed by the laws of physics on the possible states, properties or transformations of a physical system.",
+      "description": "A bound can restrict which signals arrive, how much information a system can hold or which transformations it can perform. Whether equality can be reached is a separate question.",
+      "status": "Definition"
+    },
+    {
+      "id": "zlb-conjecture",
+      "name": "Zero–Limit–Boundary Conjecture",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realityhedron-boundary",
+        "physical-limit",
+        "event-horizon",
+        "canonical-form",
+        "recursive-holography"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/zlb-conjecture",
+      "image": null,
+      "definition": "The conjecture that Realityhedron Zeros, fundamental physical limits and the Realityhedron Boundary are equivalent descriptions of the same underlying structure.",
+      "description": "Every fundamental zero would mark a saturated physical limit on the boundary, and every boundary point would correspond to such a zero. Event horizons are proposed spacetime manifestations of this correspondence.\n\nThe ordinary canonical form has poles along facets. A test must identify the amplitude that vanishes and show how it relates to that form.",
+      "status": "Conjecture",
+      "aliases": [
+        "ZLB Conjecture",
+        "ZLB",
+        "Zero-Limit-Boundary Conjecture"
+      ]
+    },
+    {
+      "id": "event-horizon",
+      "name": "Event Horizon",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "cosmic-event-horizon",
+        "black-hole",
+        "observable-universe",
+        "nariai-principle",
+        "zlb-conjecture",
+        "horizon-entropy"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/event-horizon",
+      "image": null,
+      "definition": "A causal boundary in spacetime separating events according to whether they can communicate with a specified observer or asymptotic region.",
+      "description": "For a black hole, the question is whether light can escape to the distant exterior. For a cosmic event horizon, the question is whether light can ever reach a particular observer. In Schwarzschild–de Sitter spacetime the two horizons bound a static region.\n\nHedonic Reality proposes that both are spacetime manifestations of Realityhedron Zeros. This interpretation is conjectural.",
+      "status": "General relativity"
+    },
+    {
+      "id": "black-hole",
+      "name": "Black Hole",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "event-horizon",
+        "cosmic-event-horizon",
+        "nariai-principle",
+        "horizon-entropy"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/black-hole",
+      "image": null,
+      "definition": "A region of spacetime from which no signal, including light, can escape to the distant exterior.",
+      "description": "Light from hot matter orbiting outside the horizon can reach a distant telescope. This is how a black hole can be surrounded by a bright ring even though light from inside cannot escape.",
+      "status": "General relativity"
+    },
+    {
+      "id": "observable-universe",
+      "name": "Observable Universe",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "cosmic-event-horizon",
+        "event-horizon",
+        "cosmic-scale-factor",
+        "cosmic-expansion"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/observable-universe",
+      "image": null,
+      "definition": "The region of the Universe from which signals could have reached a given observer by the present time.",
+      "description": "The particle horizon marks the reach of signals received so far. The cosmic event horizon concerns signals sent now and received at any future time. A galaxy can be visible in ancient light even when a signal it emits today will never arrive.",
+      "status": "Standard cosmology"
+    },
+    {
+      "id": "positive-geometry",
+      "name": "Positive Geometry",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "canonical-form",
+        "grassmannian",
+        "realityhedron-boundary",
+        "recursive-holography"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/positive-geometry",
+      "image": null,
+      "definition": "An oriented geometric region characterized by a unique, recursively defined canonical form.",
+      "description": "An oriented interval is the simplest positive-dimensional example. Its endpoints carry opposite signs. In a polygon, the edges carry interval forms, and their endpoints supply the next step of the recursion.",
+      "status": "Established mathematics"
+    },
+    {
+      "id": "canonical-form",
+      "name": "Canonical Form",
+      "domain": "hedohedral-geometry",
+      "definition": "The unique rational differential form of top degree on a positive geometry with only logarithmic boundary singularities and residues equal to the canonical forms of its facets, up to orientation.",
+      "description": "For an interval the form has a simple pole at each endpoint with oppositely signed residues. The form remembers both boundary positions. In higher dimensions the residue on each boundary facet is its own canonical form with the induced orientation.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "positive-geometry",
+        "recursive-holography",
+        "realityhedron-boundary",
+        "zlb-conjecture",
+        "stringy-canonical-form",
+        "amplitude-polytope",
+        "polytope-stratification",
+        "hedohedron"
+      ],
+      "status": "Established mathematics",
+      "inventionDate": null,
+      "route": "/wiki/canonical-form",
+      "image": null
+    },
+    {
+      "id": "grassmannian",
+      "name": "Grassmannian",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "positive-geometry",
+        "canonical-form"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/grassmannian",
+      "image": null,
+      "definition": "The space of all k-dimensional linear subspaces of an n-dimensional vector space.",
+      "description": "Each point of the real Grassmannian Gr(2, 3) represents a plane through the origin in three-dimensional space. Two independent vectors spanning that plane can be written as rows of a matrix. A change of row basis leaves the plane unchanged.",
+      "status": "Established mathematics"
+    },
+    {
+      "id": "recursive-holography",
+      "name": "Recursive Holography",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "canonical-form",
+        "positive-geometry",
+        "realityhedron-boundary",
+        "observerse",
+        "obserspace"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/recursive-holography",
+      "image": null,
+      "definition": "The conjectured principle that every positive-dimensional observerse, including Reality itself, is holographically encoded on its boundary, recursively throughout Obserspace.",
+      "description": "The boundary of a polygon consists of edges, each with its own endpoints. The same pattern continues through every dimension of a polytope down to its vertices.\n\nCanonical Form Recursion supplies a mathematical model for reconstruction. Physical reconstruction would additionally require the canonical form to encode the complete physical information of each observerse and that information to be recoverable from its boundary data.",
+      "status": "Conjecture"
+    }
+  ],
+  "conceptSections": {
+    "realizability": [
+      {
+        "id": "fundamental-realizability",
+        "title": "Fundamental Realizability",
+        "text": "The capacity of a mathematical structure to exist as a fundamental constituent of Reality.",
+        "equations": [],
+        "note": "Under the Polytopal Reality Conjecture, a proposed fundamental observerse must occur as a face of the Realityhedron."
+      },
+      {
+        "id": "emergent-realizability",
+        "title": "Emergent Realizability",
+        "text": "The capacity of a mathematical structure to be instantiated emergently within another structure.",
+        "equations": [],
+        "note": "For example, a computer can implement a finite cellular automaton by encoding its states and carrying out its update rule."
+      }
+    ],
+    "realizability-space": [
+      {
+        "id": "fundamental-realizability-space",
+        "title": "Fundamental Realizability Space",
+        "text": "The space of all fundamental constituents of Reality.",
+        "equations": [],
+        "note": "The constituency order records how these structures fit together."
+      },
+      {
+        "id": "emergent-realizability-space",
+        "title": "Emergent Realizability Space",
+        "text": "The space of all structures emergently realizable within a given structure.",
+        "equations": [],
+        "note": "Changing the host can change which structures it can implement."
+      },
+      {
+        "id": "realizability-boundary",
+        "title": "Realizability Boundary",
+        "text": "The boundary of a given Realizability Space.",
+        "equations": [],
+        "note": "A boundary needs an ambient geometry or a rule for adjacency. In a discrete model one can mark realizable configurations adjacent to excluded ones."
+      },
+      {
+        "id": "fundamental-realizability-space-conjecture",
+        "title": "Fundamental Realizability Space Conjecture",
+        "text": "The conjecture that Fundamental Realizability Space is the Realityhedron.",
+        "equations": [],
+        "note": "A precise identification must explain how the space of constituents carries the geometry of the polytope. Face inclusion alone gives an order on constituents."
+      }
+    ],
+    "reality-conditions": [
+      {
+        "id": "intrinsic-reality-conditions",
+        "title": "Intrinsic Reality Conditions",
+        "text": "Conditions arising from independent necessities for Reality.",
+        "equations": [],
+        "note": "These apply to any proposed structure of Reality. Logical consistency is one example. Physical finitism would belong here if it could be established independently of any particular model."
+      },
+      {
+        "id": "structural-reality-conditions",
+        "title": "Structural Reality Conditions",
+        "text": "Conditions arising from the fundamental structure of Reality itself.",
+        "equations": [],
+        "note": "For example, if observerses are faces of the Realityhedron, a proposed observerse must occur as a face of that particular polytope. An ordinary permutohedron rules out a pentagonal face, while some generalized permutohedra allow one."
+      },
+      {
+        "id": "ultimate-reality-condition",
+        "title": "Ultimate Reality Condition",
+        "text": "The necessary and sufficient condition from which all other Reality Conditions follow.",
+        "equations": [],
+        "note": "The research goal is to derive the individual constraints from one independently motivated principle."
+      }
+    ],
+    "fundamentality": [
+      {
+        "id": "fundamental-polytope",
+        "title": "Fundamental Polytope",
+        "text": "A face of the Realityhedron, including the Realityhedron itself.",
+        "equations": [],
+        "note": "In this model, the whole Realityhedron is the greatest face in the constituency order."
+      }
+    ],
+    "nariai-principle": [
+      {
+        "id": "nariai-limit",
+        "title": "Nariai Limit",
+        "text": "The extremal Schwarzschild–de Sitter limit at which the black hole and cosmological horizon radii coincide.",
+        "equations": [
+          "r_{\\rm bh}=r_{\\rm c}=\\frac{1}{\\sqrt{\\Lambda}}"
+        ],
+        "note": "In four dimensions with positive cosmological constant Λ, the two roots coincide in areal radius. The rescaled limiting geometry still has distinct horizons."
+      },
+      {
+        "id": "realizability-limit",
+        "title": "Realizability Limit",
+        "text": "The upper bound on the information capacity of structures realizable within a containing structure.",
+        "equations": [],
+        "note": "Under the proposed strict inequality, the capacity of the host is an excluded upper bound."
+      },
+      {
+        "id": "realizability-saturation",
+        "title": "Realizability Saturation",
+        "text": "The limiting condition in which the information capacity of a proposed internal structure equals that of its containing structure.",
+        "equations": [
+          "S_{\\max}(P)=S_{\\max}(Q)"
+        ],
+        "note": "The Nariai Principle would rule out a distinct internal realization at equality."
+      }
+    ],
+    "realityhedron-boundary": [
+      {
+        "id": "realityhedron-zeros",
+        "title": "Realityhedron Zeros",
+        "text": "The zeros of the fundamental amplitudes of the Realityhedron.",
+        "equations": [],
+        "note": "A test of the conjecture requires an independently specified amplitude. Multiplying the facet constraints together would build boundary zeros into the definition."
+      },
+      {
+        "id": "zero-inheritance-conjecture",
+        "title": "Zero Inheritance Conjecture",
+        "text": "The conjecture that the zeros of derivative physical theories are inherited from Realityhedron Zeros.",
+        "equations": [],
+        "note": "A test would map a fundamental zero into a derived theory and show why the corresponding amplitude vanishes there."
+      }
+    ],
+    "physical-limit": [
+      {
+        "id": "fundamental-physical-limit",
+        "title": "Fundamental Physical Limit",
+        "text": "A physical limit arising directly from the fundamental structure of Reality.",
+        "equations": [],
+        "note": "The ZLB Conjecture associates each such limit with a zero on the Realityhedron Boundary."
+      },
+      {
+        "id": "emergent-physical-limit",
+        "title": "Emergent Physical Limit",
+        "text": "A physical limit arising from the organization, dynamics or constraints of emergent structures.",
+        "equations": [],
+        "note": "For example, the speed of small sound disturbances in a fluid depends on the state and composition of the fluid."
+      }
+    ],
+    "black-hole": [
+      {
+        "id": "black-hole-event-horizon",
+        "title": "Black Hole Event Horizon",
+        "text": "The causal boundary beyond which signals can never escape to the exterior asymptotic region.",
+        "equations": [
+          "r_s=\\frac{2GM}{c^2}"
+        ],
+        "note": "The Schwarzschild radius gives the horizon’s areal radius for an isolated, nonrotating, uncharged black hole with zero cosmological constant."
+      }
+    ],
+    "positive-geometry": [
+      {
+        "id": "positivity",
+        "title": "Positivity",
+        "text": "The property of specified mathematical quantities being positive.",
+        "equations": [],
+        "note": "For a triangle, all three barycentric coordinates are positive in the interior. Allowing zero includes the edges and vertices."
+      }
+    ],
+    "canonical-form": [
+      {
+        "id": "canonical-form-recursion",
+        "title": "Canonical Form Recursion",
+        "text": "The recursive determination of a positive geometry’s canonical form through the canonical forms of its boundaries.",
+        "equations": [],
+        "note": "Taking the residue on a facet lowers the degree by one. Recursion ends at an oriented point, whose form is +1 or −1."
+      }
+    ],
+    "grassmannian": [
+      {
+        "id": "positive-grassmannian",
+        "title": "Positive Grassmannian",
+        "text": "The region of the real Grassmannian admitting matrix representatives whose ordered maximal minors are all positive.",
+        "equations": [
+          "A=\\begin{pmatrix}1&1&1\\\\0&1&2\\end{pmatrix}"
+        ],
+        "note": "For the matrix below, the minors on column pairs (1,2), (1,3) and (2,3) are 1, 2 and 1. Allowing zero minors gives the totally nonnegative Grassmannian."
+      }
+    ]
+  },
+  "formulations": {
+    "realizability-space": {
+      "label": "Relative and universal cases",
+      "equations": [
+        "\\mathcal R(Q)=\\{P:P\\text{ is realizable within }Q\\}",
+        "\\mathcal R(\\mathcal M)=\\mathcal M"
+      ],
+      "note": "Q denotes the host. In the universal case, membership in the Mathematical Universe counts as realization by definition."
+    },
+    "nariai-principle": {
+      "label": "Strict capacity bound",
+      "equations": [
+        "P\\prec_{\\mathrm{emergent}}Q\\ \\Longrightarrow\\ S_{\\max}(P)<S_{\\max}(Q)"
+      ],
+      "note": "P is the emergent structure and Q is its host. Both capacities must use the same information measure. The Nariai limit motivates the analogy but does not prove this inequality.",
+      "references": [
+        {
+          "title": "Schwarzschild de Sitter and extremal surfaces",
+          "href": "https://doi.org/10.1140/epjc/s10052-020-08437-2"
+        }
+      ]
+    },
+    "zlb-conjecture": {
+      "label": "Proposed equality of loci",
+      "equations": [
+        "Z(\\mathcal A_R)=\\mathcal L_R=\\partial R"
+      ],
+      "note": "The three loci in R are the zeros of the proposed fundamental amplitude, the points where fundamental physical limits are saturated, and the relative boundary of the Realityhedron."
+    },
+    "event-horizon": {
+      "label": "Four-dimensional Schwarzschild–de Sitter horizons",
+      "equations": [
+        "f(r)=1-\\frac{2GM}{c^2r}-\\frac{\\Lambda r^2}{3}",
+        "f(r_{\\rm bh})=f(r_{\\rm c})=0"
+      ],
+      "note": "For a positive mass below the Nariai limit and positive Λ, the smaller positive root gives the black hole horizon and the larger gives the cosmological horizon. The function f is a metric coefficient. Identifying its roots with fundamental amplitude zeros would require a further derivation.",
+      "references": [
+        {
+          "title": "Schwarzschild de Sitter and extremal surfaces",
+          "href": "https://doi.org/10.1140/epjc/s10052-020-08437-2"
+        }
+      ]
+    },
+    "observable-universe": {
+      "label": "Particle horizon",
+      "equations": [
+        "R_p(t)=a(t)\\int_{t_i}^{t}\\frac{c\\,du}{a(u)}"
+      ],
+      "note": "In a spatially flat expanding cosmology, this is the proper radial distance at time t. The integration starts at the initial epoch and ends at observation."
+    },
+    "positive-geometry": {
+      "label": "Interior of a triangle",
+      "equations": [
+        "x>0,\\quad y>0,\\quad 1-x-y>0"
+      ],
+      "note": "Replacing the strict inequalities by weak inequalities gives the closed triangle.",
+      "references": [
+        {
+          "title": "Arkani-Hamed, Bai & Lam, Positive Geometries and Canonical Forms",
+          "href": "https://arxiv.org/abs/1703.04541"
+        }
+      ]
+    },
+    "grassmannian": {
+      "label": "Real Grassmannian",
+      "equations": [
+        "\\mathrm{Gr}(k,n)=\\{V\\subseteq\\mathbb R^n:V\\text{ is a linear subspace},\\ \\dim V=k\\}"
+      ],
+      "note": "Each full-rank k by n matrix represents its row space.",
+      "references": [
+        {
+          "title": "Postnikov, Total positivity, Grassmannians, and networks",
+          "href": "https://math.mit.edu/~apost/papers/tpgrass.pdf"
+        }
+      ]
+    },
+    "canonical-form": {
+      "label": "Boundary recursion and the interval",
+      "equations": [
+        "\\operatorname{Res}_F\\Omega(P)=\\Omega(F),\\qquad \\Omega(\\mathrm{pt})=\\pm1",
+        "\\Omega([a,b])=\\frac{(b-a)\\,dx}{(x-a)(b-x)}\\quad(a<x<b)"
+      ],
+      "note": "Only logarithmic poles on the boundary are allowed. For a full-dimensional convex polytope, the coefficient in affine volume coordinates at an interior point can also be written as a normalized volume of the polar of the polytope translated to that point.",
+      "references": [
+        {
+          "title": "Arkani-Hamed, Bai & Lam, Positive Geometries and Canonical Forms",
+          "href": "https://arxiv.org/abs/1703.04541"
+        }
+      ]
+    }
+  },
+  "cosmicEventHorizonLinks": [
+    "event-horizon",
+    "observable-universe",
+    "black-hole",
+    "nariai-principle"
+  ]
+}
