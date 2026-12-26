@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Encyclopedia diagrams",
+    "summary": "All 819 lexicon entries now have diagrams. Explore 57 new illustrations, including the ZLB Conjecture, the Nariai limit, and the boundary recursion of canonical forms. Subterm diagrams support enlargement and 2× zoom.",
+    "route": "/wiki",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/encyclopedia-diagrams-20261226.json",
+    "sha256": "83d8c8b2c31907db31607a5ca19989cb04c1528d32449009f3ddbe7a1253a118"
+  },
+  {
+    "category": "Terms",
     "title": "Zero–Limit–Boundary Conjecture",
     "summary": "The conjecture that amplitude zeros, physical limits, and observer boundaries are equivalent manifestations of the same fundamental structure of Reality.",
     "route": "/wiki/zlb-conjecture",
