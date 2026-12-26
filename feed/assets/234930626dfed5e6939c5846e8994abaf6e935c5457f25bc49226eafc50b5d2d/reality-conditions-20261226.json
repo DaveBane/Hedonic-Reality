@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "terms": [
+    {
+      "id": "realizability",
+      "name": "Realizability",
+      "domain": "hedonic-reality",
+      "definition": "The property of a mathematical structure being capable of constituting Reality or a constituent of Reality.",
+      "description": "A candidate for the whole of Reality and a proposed part of it pose different questions. Could this geometry describe the entire Realityhedron? Could it instead occur as a face of a particular Realityhedron?",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "reality-conditions",
+        "axiom-of-reality",
+        "realityhedron",
+        "polytopal-reality-conjecture"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/realizability",
+      "image": null
+    },
+    {
+      "id": "reality-conditions",
+      "name": "Reality Conditions",
+      "domain": "hedonic-reality",
+      "definition": "The necessary conditions for Realizability.",
+      "description": "A single failed necessary condition rules out a candidate. Passing every known test leaves the candidate open unless those tests have also been shown to be jointly sufficient.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realizability",
+        "axiom-of-reality",
+        "realityhedron",
+        "polytopal-reality-conjecture"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/reality-conditions",
+      "image": null
+    }
+  ],
+  "conceptSections": {
+    "reality-conditions": [
+      {
+        "id": "intrinsic-reality-conditions",
+        "title": "Intrinsic Reality Conditions",
+        "text": "Conditions arising from independent necessities for Reality.",
+        "equations": [],
+        "note": "These apply to any proposed structure of Reality. Logical consistency is one example. Physical finitism would belong here if it could be established independently of any particular model."
+      },
+      {
+        "id": "structural-reality-conditions",
+        "title": "Structural Reality Conditions",
+        "text": "Conditions arising from the structure of Reality itself.",
+        "equations": [],
+        "note": "For example, if observerses are faces of the Realityhedron, a proposed observerse must occur as a face of that particular polytope. An ordinary permutohedron rules out a pentagonal face, while some generalized permutohedra allow one."
+      }
+    ]
+  }
+}

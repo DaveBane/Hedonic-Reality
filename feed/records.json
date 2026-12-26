@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Realizability",
+    "summary": "The property of a mathematical structure being capable of constituting Reality or a constituent of Reality.",
+    "route": "/wiki/realizability",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/reality-conditions-20261226.json",
+    "sha256": "234930626dfed5e6939c5846e8994abaf6e935c5457f25bc49226eafc50b5d2d"
+  },
+  {
+    "category": "Terms",
+    "title": "Reality Conditions",
+    "summary": "The necessary conditions for Realizability.",
+    "route": "/wiki/reality-conditions",
+    "action": "Added",
+    "date": "2026-12-26",
+    "asset": "/reality-conditions-20261226.json",
+    "sha256": "234930626dfed5e6939c5846e8994abaf6e935c5457f25bc49226eafc50b5d2d"
+  },
+  {
+    "category": "Terms",
     "title": "Tron Escape Velocity",
     "summary": "The velocity in phase spacetime required to escape becoming a Tron, which increases asymptotically toward the Tron horizon, beyond which systems inevitably become Trons.",
     "route": "/wiki/tron-escape-velocity",
