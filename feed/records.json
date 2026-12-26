@@ -1,6 +1,46 @@
 [
   {
     "category": "Terms",
+    "title": "Zero–Limit–Boundary Conjecture",
+    "summary": "The conjecture that amplitude zeros, physical limits, and observer boundaries are equivalent manifestations of the same fundamental structure of Reality.",
+    "route": "/wiki/zlb-conjecture",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/zlb-observer-boundaries-20261226.json",
+    "sha256": "3b171b860852721ebc857f9c8cb03e40a5ba83797d13d93b9a39667557fd0512"
+  },
+  {
+    "category": "Terms",
+    "title": "Realityhedron Boundary",
+    "summary": "The boundary of the Realityhedron, proposed to represent the observer boundary of Reality as a whole.",
+    "route": "/wiki/realityhedron-boundary",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/zlb-observer-boundaries-20261226.json",
+    "sha256": "3b171b860852721ebc857f9c8cb03e40a5ba83797d13d93b9a39667557fd0512"
+  },
+  {
+    "category": "Terms",
+    "title": "Physical Limit",
+    "summary": "The ZLB Conjecture proposes that reaching a physical limit corresponds to an amplitude zero and an observer boundary.",
+    "route": "/wiki/physical-limit",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/zlb-observer-boundaries-20261226.json",
+    "sha256": "3b171b860852721ebc857f9c8cb03e40a5ba83797d13d93b9a39667557fd0512"
+  },
+  {
+    "category": "Terms",
+    "title": "Event Horizon",
+    "summary": "The ZLB Conjecture treats both horizons as observer boundaries. It predicts that each causal limit corresponds to a zero of an associated amplitude.",
+    "route": "/wiki/event-horizon",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/zlb-observer-boundaries-20261226.json",
+    "sha256": "3b171b860852721ebc857f9c8cb03e40a5ba83797d13d93b9a39667557fd0512"
+  },
+  {
+    "category": "Terms",
     "title": "Realizability",
     "summary": "The capacity of a mathematical structure to be instantiated within a given structure.",
     "route": "/wiki/realizability",

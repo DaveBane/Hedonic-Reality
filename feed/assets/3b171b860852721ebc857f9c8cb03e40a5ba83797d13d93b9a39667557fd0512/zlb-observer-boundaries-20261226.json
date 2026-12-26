@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-26",
+  "terms": [
+    {
+      "id": "zlb-conjecture",
+      "name": "Zero–Limit–Boundary Conjecture",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realityhedron-boundary",
+        "physical-limit",
+        "event-horizon",
+        "canonical-form",
+        "recursive-holography",
+        "observerse",
+        "observerse-face",
+        "observerse-causal-geometry",
+        "cosmic-event-horizon",
+        "black-hole"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/zlb-conjecture",
+      "image": null,
+      "definition": "The conjecture that amplitude zeros, physical limits, and observer boundaries are equivalent manifestations of the same fundamental structure of Reality.",
+      "description": "An amplitude vanishes, a physical limit is reached, and an observer encounters a boundary. The ZLB Conjecture proposes that these describe the same condition in mathematical, physical, and observational terms.\n\nFor example, a cosmic event horizon marks the limit of which signals sent now can ever reach a given observer. Testing ZLB in this case requires an independently defined amplitude that vanishes precisely at that observer’s horizon.\n\nThe canonical form of a positive geometry generally has poles on its facets. A derivation must explain which amplitude vanishes and how it relates to the canonical form.",
+      "status": "Conjecture",
+      "aliases": [
+        "ZLB Conjecture",
+        "ZLB",
+        "Zero-Limit-Boundary Conjecture"
+      ]
+    },
+    {
+      "id": "realityhedron-boundary",
+      "name": "Realityhedron Boundary",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realityhedron",
+        "zlb-conjecture",
+        "physical-limit",
+        "realizability-space",
+        "canonical-form",
+        "recursive-holography",
+        "observerse-face"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/realityhedron-boundary",
+      "image": null,
+      "definition": "The boundary of the Realityhedron, proposed to represent the observer boundary of Reality as a whole.",
+      "description": "The boundary of a polytope in its affine hull is the union of its proper faces. Each positive-dimensional face also has a boundary of its own. An edge, for example, has two endpoints.\n\nUnder the Polytopal Reality Conjecture, each observerse corresponds to a face. The ZLB Conjecture connects observer boundaries at these different scales with amplitude zeros and physical limits.",
+      "status": "Proposed correspondence"
+    },
+    {
+      "id": "physical-limit",
+      "name": "Physical Limit",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "reality-conditions",
+        "zlb-conjecture",
+        "nariai-principle",
+        "event-horizon"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/physical-limit",
+      "image": null,
+      "definition": "A bound imposed by the laws of physics on the possible states, properties or transformations of a physical system.",
+      "description": "A bound can restrict which signals arrive, how much information a system can hold or which transformations it can perform. Whether equality can be reached is a separate question.\n\nThe ZLB Conjecture proposes that reaching a physical limit corresponds to an amplitude zero and an observer boundary.",
+      "status": "Definition"
+    },
+    {
+      "id": "event-horizon",
+      "name": "Event Horizon",
+      "domain": "hedohedral-geometry",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "cosmic-event-horizon",
+        "black-hole",
+        "observable-universe",
+        "nariai-principle",
+        "zlb-conjecture",
+        "horizon-entropy"
+      ],
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/event-horizon",
+      "image": null,
+      "definition": "A causal boundary in spacetime separating events according to whether they can communicate with a specified observer or asymptotic region.",
+      "description": "For a black hole, the question is whether light can escape to the distant exterior. For a cosmic event horizon, the question is whether light can ever reach a particular observer. In Schwarzschild–de Sitter spacetime the two horizons bound a static region.\n\nThe ZLB Conjecture treats both horizons as observer boundaries. It predicts that each causal limit corresponds to a zero of an associated amplitude.",
+      "status": "General relativity"
+    }
+  ],
+  "conceptSections": {
+    "realityhedron-boundary": [
+      {
+        "id": "realityhedron-zeros",
+        "title": "Realityhedron Zeros",
+        "text": "The zeros of the fundamental amplitudes of the Realityhedron.",
+        "equations": [],
+        "note": "In the global case of the ZLB Conjecture, these amplitude zeros would mark physical limits on the observer boundary of Reality. Testing this requires defining the amplitudes independently of the boundary."
+      },
+      {
+        "id": "zero-inheritance-conjecture",
+        "title": "Zero Inheritance Conjecture",
+        "text": "The conjecture that the zeros of derivative physical theories are inherited from Realityhedron Zeros.",
+        "equations": [],
+        "note": "A test would map a fundamental zero into a derived theory and show why the corresponding amplitude vanishes there."
+      }
+    ],
+    "physical-limit": [
+      {
+        "id": "fundamental-physical-limit",
+        "title": "Fundamental Physical Limit",
+        "text": "A physical limit arising directly from the fundamental structure of Reality.",
+        "equations": [],
+        "note": "The ZLB Conjecture associates each such limit with an amplitude zero and an observer boundary."
+      },
+      {
+        "id": "emergent-physical-limit",
+        "title": "Emergent Physical Limit",
+        "text": "A physical limit arising from the organization, dynamics or constraints of emergent structures.",
+        "equations": [],
+        "note": "For example, the speed of small sound disturbances in a fluid depends on the state and composition of the fluid."
+      }
+    ]
+  },
+  "formulations": {
+    "zlb-conjecture": {
+      "label": "Proposed correspondence for an observer",
+      "equations": [
+        "Z(\\mathcal A_O)\\;\\longleftrightarrow\\;\\mathcal L_O\\;\\longleftrightarrow\\;\\partial O"
+      ],
+      "note": "For an observerse O, the three symbols denote the zeros of the associated amplitude, the locus of saturated physical limits, and the observer boundary. The arrows express the conjectured correspondence. A model must specify how the three are mapped to one another."
+    },
+    "event-horizon": {
+      "label": "Four-dimensional Schwarzschild–de Sitter horizons",
+      "equations": [
+        "f(r)=1-\\frac{2GM}{c^2r}-\\frac{\\Lambda r^2}{3}",
+        "f(r_{\\rm bh})=f(r_{\\rm c})=0"
+      ],
+      "note": "For a positive mass below the Nariai limit and positive Λ, the smaller positive root gives the black hole horizon and the larger gives the cosmological horizon. The function f is a metric coefficient. Its roots locate the horizons. The amplitude zeros proposed by the ZLB Conjecture remain to be derived.",
+      "references": [
+        {
+          "title": "Schwarzschild de Sitter and extremal surfaces",
+          "href": "https://doi.org/10.1140/epjc/s10052-020-08437-2"
+        }
+      ]
+    }
+  }
+}
