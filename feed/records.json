@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Pleasure Maximization",
+    "summary": "Renamed Hedomaxxing to Pleasure Maximization, retaining the definition and redirecting the old page.",
+    "route": "/wiki/pleasure-maximization",
+    "action": "Updated",
+    "date": "2026-12-26",
+    "asset": "/pleasure-maximization-20261226.json",
+    "sha256": "e6e00b5fb1f2c43b1d5b3da6d01f1d1302b974a878c25f8d2096a2e69736da62"
+  },
+  {
+    "category": "Terms",
     "title": "Encyclopedia diagrams",
     "summary": "All 819 lexicon entries now have diagrams. Explore 57 new illustrations, including the ZLB Conjecture, the Nariai limit, and the boundary recursion of canonical forms. Subterm diagrams support enlargement and 2× zoom.",
     "route": "/wiki",

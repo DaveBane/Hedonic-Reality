@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "renamedFrom": {
+    "id": "hedomaxxing",
+    "name": "Hedomaxxing",
+    "route": "/wiki/hedomaxxing"
+  },
+  "entry": {
+    "id": "pleasure-maximization",
+    "name": "Pleasure Maximization",
+    "definition": "The practice of maximizing pleasure.",
+    "description": "The objective may concern an experience, a life, or a larger system, depending on what is being optimized.",
+    "route": "/wiki/pleasure-maximization"
+  },
+  "related": [
+    "hedomax",
+    "hedonic-algorithm",
+    "optimal-hedonic-allocation"
+  ],
+  "illustration": {
+    "src": "/definition-art/diagram-pleasure-maximization.svg",
+    "sha256": "516dc5b02f8648e33f6738a3b073c855cd9d1899ceae8e1f351a142cbce5e2eb"
+  },
+  "reason": "Renamed to established terminology at David Banik’s request; definition unchanged and former URL redirects to the canonical entry."
+}
