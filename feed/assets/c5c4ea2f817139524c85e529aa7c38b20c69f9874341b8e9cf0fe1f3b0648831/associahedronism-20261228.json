@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-28",
+  "terms": [
+    {
+      "id": "associahedronism",
+      "name": "Associahedronism",
+      "domain": "hedohedral-geometry",
+      "definition": "The conjecture that the Realityhedron is an associahedron.",
+      "description": "An associahedron organizes triangulations of a convex polygon, or equivalently the possible parenthesizations of an ordered sequence. Its faces encode partial triangulations, and its edges correspond to flips of a single diagonal. Associahedronism proposes that this combinatorial structure determines the canonical obserposet.\n\nThe kinematic associahedron encodes tree-level scattering amplitudes in the biadjoint cubic scalar theory (Arkani-Hamed, Bai, He and Yan, arXiv:1711.09102). This motivates the hypothesis but does not establish that the Realityhedron itself is an associahedron.\n\nAssociahedra admit generalized-permutohedral realizations and have simplicial polar duals. A standard associahedron of dimension at least three is not itself simplicial: it has proper pentagonal faces. Therefore a direct identification with the Realityhedron is distinct from identifying its dual, or an associahedral sector, with part of the observerse geometry.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "realityhedron",
+        "polytopal-reality-conjecture",
+        "associahedron",
+        "permutohedronism",
+        "simplicialism",
+        "generalized-permutohedron",
+        "amplitude-geometry",
+        "canonical-form"
+      ],
+      "status": "Open hypothesis",
+      "inventionDate": "2026-12-28",
+      "route": "/wiki/associahedronism",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    },
+    {
+      "id": "polytopal-reality-conjecture",
+      "name": "Polytopal Reality Conjecture",
+      "domain": "hedohedral-geometry",
+      "definition": "Reality is a convex polytope called the Realityhedron. Every face is an observerse, and face inclusion defines the order of observerses in Obserspace.",
+      "description": "The canonical obserposet of Obserspace is order-isomorphic to the full face lattice of the Realityhedron. The correspondence assigns each observerse exactly one face and each face exactly one observerse. One observerse precedes another precisely when its face is included in the other’s face.\n\nThe conjecture includes the empty face and the whole polytope. It therefore predicts a least and a greatest element in the constituent inclusion order. Identifying these with the proposed extrema of abstraction requires a relation between the two orders.\n\nA proposed derivation starts with a unique elementary observation, a greatest observation, an ultrafinite horizon and a holographic network. Identifying indiscernible occurrences would have to yield the same face order as the independent dependence construction. The endpoint assumptions alone do not establish this.\n\nIn the proposed holographic interpretation, the faces contained in each face describe its subobserverses. Each corresponds to a bulk node dual to a boundary region. The proposal associates rank with a shell of cosmic time. Deriving this physical interpretation from inclusion alone remains open.\n\nCandidate geometries include generalized permutohedra (Permutohedronism), simplicial polytopes (Simplicialism), and associahedra (Associahedronism). Associahedra admit generalized-permutohedral realizations and their polar duals are simplicial. A higher-dimensional associahedron itself is not simplicial. Secondary polytopes and polypositroids are further candidates for investigation. These classes overlap; determining which, if any, satisfies the canonical obserposet and physical constraints is an open research problem.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "leibnizian-polytopization-conjecture",
+        "dependence-face-correspondence-conjecture",
+        "obserposet-unimodality-conjecture",
+        "realityhedron",
+        "obserspace",
+        "obserposet",
+        "obserlattice",
+        "observerse-face",
+        "observerse-interval",
+        "observerse-stratification",
+        "reality-dimension",
+        "permutohedral-reality-conjecture",
+        "local-global-polytopal-correspondence-conjecture",
+        "observerse-assembly-equivalence-conjecture",
+        "observerse-index-complementarity-conjecture",
+        "maxobserverse",
+        "minobserverse-hypothesis",
+        "permutohedronism",
+        "simplicialism",
+        "polytopism",
+        "associahedronism",
+        "associahedron"
+      ],
+      "status": "Conjecture",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/polytopal-reality-conjecture",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    },
+    {
+      "id": "realityhedron",
+      "name": "Realityhedron",
+      "domain": "hedohedral-geometry",
+      "definition": "A hypothetical convex polytope whose faces, ordered by inclusion, reproduce the canonical obserposet of Obserspace.",
+      "description": "The Polytopal Reality Conjecture assigns one observerse to every face, including the empty face and the whole Realityhedron. Face inclusion records which observerses are constituents of others. Many shapes can share a face lattice, so this order alone leaves lengths, angles and conscious volume undetermined.\n\nThe Permutohedral Reality Conjecture makes a more specific proposal. A single submodular dependence function generates the Realityhedron as a generalized permutohedron. The three-dimensional permutohedron in the Obserspace model illustrates this possibility. The actual dimension and the dependence function remain open questions.\n\nGeometric symmetries induce permutations of faces that preserve inclusion. Central inversion, when present, pairs opposite faces of equal dimension. A self-duality reverses inclusion and pairs complementary ranks.\n\nUnder PQSH the face lattice provides candidate histories as chains of nested faces. A theory of quantum spacetime must also determine which chains contribute and how their amplitudes interfere.\n\nFurther candidate classes include simplicial polytopes and associahedra. Secondary polytopes encode regular triangulations and subdivisions of point configurations in arbitrary dimensions; the associahedron is the polygon case. Polypositroids are generalized permutohedra that are also alcoved polytopes (Lam and Postnikov, arXiv:2010.07120). Both classes offer additional mathematical structure to test against the observerse face order. The candidate geometry must be distinguished from a sector or dual description: the existence of an associahedral scattering construction alone does not determine the global Realityhedron.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "face-lattice",
+        "symmetries-of-reality",
+        "reality-self-duality-conjecture",
+        "polytopal-reality-conjecture",
+        "obserspace",
+        "observerse-face",
+        "reality-dimension",
+        "permutohedral-reality-conjecture",
+        "permutohedronism",
+        "associahedronism",
+        "associahedron",
+        "simplicialism"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/realityhedron",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    }
+  ],
+  "illustration": {
+    "src": "/definition-art/plate-associahedronism.svg",
+    "alt": "Five distinct triangulations of a convex pentagon surround a pentagonal associahedron. Adjacent vertices differ by exactly one diagonal flip.",
+    "caption": "The pentagonal associahedron is the smallest two-dimensional example of the proposed fundamental geometry.",
+    "sha256": "d57d7133e2f93691d7d6fa78b277b748c52ebcce62f3a6a4638c6b83f37549fa"
+  },
+  "mathematicalReferences": [
+    {
+      "title": "Scattering Forms and the Positive Geometry of Kinematics, Color and the Worldsheet",
+      "url": "https://arxiv.org/abs/1711.09102"
+    },
+    {
+      "title": "Permutohedra, associahedra, and beyond",
+      "url": "https://arxiv.org/abs/math/0507163"
+    },
+    {
+      "title": "Many non-equivalent realizations of the associahedron",
+      "url": "https://arxiv.org/abs/1109.5544"
+    },
+    {
+      "title": "Polypositroids",
+      "url": "https://arxiv.org/abs/2010.07120"
+    }
+  ]
+}

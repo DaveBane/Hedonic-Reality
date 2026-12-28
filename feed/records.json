@@ -1,6 +1,36 @@
 [
   {
     "category": "Terms",
+    "title": "Associahedronism",
+    "summary": "The conjecture that the Realityhedron is an associahedron.",
+    "route": "/wiki/associahedronism",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/associahedronism-20261228.json",
+    "sha256": "c5c4ea2f817139524c85e529aa7c38b20c69f9874341b8e9cf0fe1f3b0648831"
+  },
+  {
+    "category": "Terms",
+    "title": "Polytopal Reality Conjecture",
+    "summary": "Specified candidate classes and their relationships, including Associahedronism.",
+    "route": "/wiki/polytopal-reality-conjecture",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/associahedronism-20261228.json",
+    "sha256": "c5c4ea2f817139524c85e529aa7c38b20c69f9874341b8e9cf0fe1f3b0648831"
+  },
+  {
+    "category": "Terms",
+    "title": "Realityhedron",
+    "summary": "Added secondary polytopes and polypositroids as further candidate geometries.",
+    "route": "/wiki/realityhedron",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/associahedronism-20261228.json",
+    "sha256": "c5c4ea2f817139524c85e529aa7c38b20c69f9874341b8e9cf0fe1f3b0648831"
+  },
+  {
+    "category": "Terms",
     "title": "Pleasure Maximization",
     "summary": "Renamed Hedomaxxing to Pleasure Maximization, retaining the definition and redirecting the old page.",
     "route": "/wiki/pleasure-maximization",
