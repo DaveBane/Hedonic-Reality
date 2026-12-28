@@ -1,0 +1,6 @@
+{
+  "id": "horizon-bound-observerse",
+  "name": "Horizon-Bound Observerse",
+  "definition": "An observerse whose causal horizon permanently excludes part of the obsernet.",
+  "route": "/wiki/horizon-bound-observerse"
+}

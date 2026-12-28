@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-28",
+  "terms": [
+    {
+      "id": "obsernet",
+      "name": "Obsernet",
+      "domain": "hedohedral-geometry",
+      "definition": "An Observer Network or Observerse Network consisting of an obserset and a specified network of relations between its elements.",
+      "description": "Each node represents an observer together with its observed universe. The two names emphasize different aspects of the same node. The links specify how nodes relate.\n\nFor example, draw an arrow from each immediate constituent to the observerse that integrates it. Following arrows recovers the constituent order of the obserposet. A network of shared constituents would give different links on the same obserset.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "obserset",
+        "obserposet",
+        "obserspace",
+        "observerse",
+        "observogenesis",
+        "observerse-cover",
+        "observogenic-spacetime-expansion"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": null,
+      "route": "/wiki/obsernet",
+      "image": null,
+      "aliases": [
+        "Observer Network",
+        "Observerse Network"
+      ]
+    },
+    {
+      "id": "observerse-boundedness",
+      "name": "Observerse Boundedness",
+      "domain": "hedohedral-geometry",
+      "definition": "The bounded extent of what an observerse can encompass, proposed as a consequence of Boundism.",
+      "description": "What sets the limit? On a given Realityhedron level, the obsernet itself may be finite and entirely accessible. Alternatively, a causal horizon may permanently exclude some of its members. Even a finite network can contain such a horizon.\n\nA boundary can therefore exist without a horizon. A temporarily incomplete view alone cannot tell us which limit applies.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "boundism",
+        "observerse",
+        "obsernet",
+        "horizon-bound-observerse",
+        "obsernet-bound-observerse",
+        "observerse-cover"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": null,
+      "route": "/wiki/observerse-boundedness",
+      "image": null
+    },
+    {
+      "id": "horizon-bound-observerse",
+      "name": "Horizon-Bound Observerse",
+      "domain": "hedohedral-geometry",
+      "definition": "An observerse whose causal horizon permanently excludes part of the obsernet.",
+      "description": "Choose a level and follow the central observer through its entire subsequent history. If some members of that level can never contribute to any later state, its Ultimate Observerse Cover is partial.\n\nAn observer may still see light from an earlier state of a distant source even when signals emitted by that source today will never arrive.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "observerse-boundedness",
+        "horizon-formation",
+        "cosmic-event-horizon",
+        "observerse-cover",
+        "obsernet-bound-observerse"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": null,
+      "route": "/wiki/horizon-bound-observerse",
+      "image": null
+    },
+    {
+      "id": "obsernet-bound-observerse",
+      "name": "Obsernet-Bound Observerse",
+      "domain": "hedohedral-geometry",
+      "definition": "An observerse whose extent is limited by the finitude of the obsernet, with every member of the chosen level causally accessible.",
+      "description": "Imagine a finite population spread over a static sphere. Given enough time, signals can arrive from every location, including the antipode. The size of the population sets the limit on how many distinct observers can contribute.\n\nComplete ultimate access allows different arrival times. It does not require simultaneous observation or unlimited memory.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "observerse-boundedness",
+        "obsernet",
+        "observerse-cover",
+        "horizon-bound-observerse"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": null,
+      "route": "/wiki/obsernet-bound-observerse",
+      "image": null,
+      "aliases": [
+        "Observer-Network-Bound Observerse"
+      ]
+    },
+    {
+      "id": "observogenesis",
+      "name": "Observogenesis",
+      "domain": "hedohedral-geometry",
+      "definition": "The formation of new observers through the Combinatorial Integration of preceding observers.",
+      "description": "Combinatorial Integration is the proposed process by which earlier observers become constituents of a new observer. Two new observers can share some constituents while integrating different combinations of others.\n\nIn an obserposet model, immediate constituents appear one cover step below the new observer. Earlier constituents enter through transitivity. The order records these relationships. A dynamical theory must still specify which combinations arise.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "obsernet",
+        "obserposet",
+        "observerse-rank",
+        "observogenic-spacetime-expansion",
+        "hedodynamics"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": null,
+      "route": "/wiki/observogenesis",
+      "image": null,
+      "aliases": [
+        "Combinatorial Integration"
+      ]
+    },
+    {
+      "id": "observogenic-spacetime-expansion",
+      "name": "Observogenic Spacetime Expansion",
+      "domain": "hedodynamics",
+      "definition": "The hypothesis that spacetime expands through observogenesis as new observers form from combinations of preceding observers.",
+      "description": "Also called Observogenic Expansion, this proposal connects the Combinatorial Expansion of the obsernet to the growth of spatial separations. A new level can contain more observers simply because they occupy the same region more densely.\n\nTo test the hypothesis, track corresponding comoving markers across levels and reconstruct their separations from the network. If typical separations grow by a common factor, compare that factor with the cosmic scale factor. The relation between rank and elapsed time also needs a derivation.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "observogenesis",
+        "obsernet",
+        "hedodynamics",
+        "observerse-expansion-hypothesis",
+        "observerse-scale-factor",
+        "cosmic-expansion",
+        "cosmic-scale-factor",
+        "horizon-formation"
+      ],
+      "status": "Open hypothesis",
+      "inventionDate": null,
+      "route": "/wiki/observogenic-spacetime-expansion",
+      "image": null,
+      "aliases": [
+        "Observogenic Expansion",
+        "Combinatorial Expansion",
+        "Observogenic Expansion Hypothesis"
+      ]
+    },
+    {
+      "id": "observerse-cover",
+      "name": "Observerse Cover",
+      "domain": "hedohedral-geometry",
+      "definition": "The subset of a given Realityhedron rank that an observerse integrates into itself.",
+      "description": "Select a level of the graded obserposet and trace the central observer’s constituents back to it. Complete Cover includes every member of that level. Partial Cover leaves at least one out. On a finite, nonempty level the Observerse Cover Ratio is the number included divided by the total.\n\nFor example, integrating four of six members gives a ratio of 2/3. The Ultimate Observerse Cover takes the union over the observer’s entire continuing history while keeping the source level fixed. Only permanent gaps imply a horizon in this model.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "observerse-rank",
+        "obserposet",
+        "obsernet",
+        "observerse-boundedness",
+        "horizon-formation"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": null,
+      "route": "/wiki/observerse-cover",
+      "image": null,
+      "aliases": [
+        "Observerse Cover Ratio",
+        "Complete Cover",
+        "Partial Cover",
+        "Ultimate Observerse Cover"
+      ]
+    },
+    {
+      "id": "horizon-formation",
+      "name": "Horizon Formation",
+      "domain": "hedohedral-geometry",
+      "definition": "The emergence of a causal limit that permanently excludes some events from an observer’s reach. In the obsernet model this is called Causal Partitioning.",
+      "description": "For an observer history, find the union of the causal pasts of all its states. A source outside that union can never contribute to the history. Two observer histories can still share a past even when later signals cannot pass between them.\n\nOn a round sphere with radius a(t), the remaining angular reach of light is the integral of c/a(t) over the remaining cosmic time. The threshold for reaching the antipode is π radians. Equality attained only at infinite time gives no finite arrival.\n\nThe Horizon Formation Boundary separates parameter choices with and without permanent exclusion. In a model with fixed expansion law and specified later evolution, the Horizon Formation Surface can be plotted against initial radius, expansion rate and duration. A finite burst followed by eternal stasis permits eventual contact.\n\nHorizon Formation offers a possible test of the conjecture. Causal Partitioning can prevent future influence while preserving correlations from a shared past. Deriving a zero requires identifying which dependence actually vanishes.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "cosmic-event-horizon",
+        "observerse-cover",
+        "horizon-bound-observerse",
+        "observogenic-spacetime-expansion",
+        "zlb-conjecture"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": null,
+      "route": "/wiki/horizon-formation",
+      "image": null,
+      "aliases": [
+        "Causal Partitioning",
+        "Horizon Formation Boundary",
+        "Horizon Formation Surface"
+      ]
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "obsernet",
+      "src": "/definition-art/plate-obsernet.svg",
+      "sha256": "639a20a0285ab7c06346e9b4ba1dfc6f15bcbdc350ed138b1d2b50619ae2849e"
+    },
+    {
+      "id": "observerse-boundedness",
+      "src": "/definition-art/plate-observerse-boundedness.svg",
+      "sha256": "664af7e9d88c7f78f6491c3450412ac97303401da8df773ad7b1f50677f50d17"
+    },
+    {
+      "id": "horizon-bound-observerse",
+      "src": "/definition-art/plate-horizon-bound-observerse.svg",
+      "sha256": "625af7d7786bf6fe245b119f09fbc92d7369eea6bedda9757947a1ecdf3216c0"
+    },
+    {
+      "id": "obsernet-bound-observerse",
+      "src": "/definition-art/plate-obsernet-bound-observerse.svg",
+      "sha256": "2efa40fbdfeb3e1c56896c0747300fa0cc4b4d15db95fa8a4bb9aa6e9c9892ce"
+    },
+    {
+      "id": "observogenesis",
+      "src": "/definition-art/plate-observogenesis.svg",
+      "sha256": "b107bcd535286e94289cf1e993116371874397e0ff669f3ab9d40510406efb33"
+    },
+    {
+      "id": "observogenic-spacetime-expansion",
+      "src": "/definition-art/plate-observogenic-spacetime-expansion.svg",
+      "sha256": "b7ee7b3c1a344660705187ffa3a3a1f32f9912ecb7c77d838a2196f3e6850ace"
+    },
+    {
+      "id": "observerse-cover",
+      "src": "/definition-art/plate-observerse-cover.svg",
+      "sha256": "fa4a72e48a4f2288b11326c2654d8613e23b496ef82b852e03b1198429d380d2"
+    },
+    {
+      "id": "horizon-formation",
+      "src": "/definition-art/plate-horizon-formation.svg",
+      "sha256": "4ce9cbce5976949cfbfb2e4ae76d49caaba665f947a4bf27312662ac304a82bc"
+    }
+  ],
+  "updates": {
+    "observerse": {
+      "description": "",
+      "related": [
+        "observerse-boundedness",
+        "observerse-cover",
+        "obsernet"
+      ]
+    },
+    "obserset": {
+      "description": "Specifying links between members turns an obserset into an Obsernet.",
+      "related": [
+        "obsernet"
+      ]
+    },
+    "obserposet": {
+      "description": "In the Observogenesis model, the links of the Obsernet record immediate integration. Intersecting the principal order ideal of an observerse with a chosen rank gives its Observerse Cover.",
+      "related": [
+        "obsernet",
+        "observogenesis",
+        "observerse-cover"
+      ]
+    },
+    "observerse-rank": {
+      "description": "In the Realityhedron face lattice, observerses of equal rank form a Realityhedron Level, also called a combinatorial stratum. Observerse Cover selects the members of this level integrated by a given observerse.",
+      "related": [
+        "observerse-cover",
+        "observogenesis"
+      ]
+    },
+    "boundism": {
+      "description": "Observerse Boundedness applies this principle to causal access. A finite Obsernet may be entirely accessible even when observation is bounded.",
+      "related": [
+        "observerse-boundedness",
+        "obsernet-bound-observerse"
+      ]
+    },
+    "hedodynamics": {
+      "description": "Observogenesis describes how new observers may form within a history. Observogenic Spacetime Expansion asks when that process increases reconstructed spatial separations.",
+      "related": [
+        "observogenesis",
+        "observogenic-spacetime-expansion"
+      ]
+    },
+    "zlb-conjecture": {
+      "description": "",
+      "related": [
+        "horizon-formation"
+      ]
+    },
+    "observerse-expansion-hypothesis": {
+      "description": "Deepening adds layers of history. Observogenic Spacetime Expansion proposes a mechanism through which the formation of observers could also increase spatial separations.",
+      "related": [
+        "observogenic-spacetime-expansion"
+      ]
+    },
+    "cosmic-expansion": {
+      "description": "Observogenic Spacetime Expansion proposes that the increase in spatial scale emerges from the formation of new observers.",
+      "related": [
+        "observogenic-spacetime-expansion"
+      ]
+    },
+    "cosmic-scale-factor": {
+      "description": "A test of Observogenic Spacetime Expansion would compare this factor with the growth of reconstructed separations between corresponding markers.",
+      "related": [
+        "observogenic-spacetime-expansion"
+      ]
+    },
+    "observerse-scale-factor": {
+      "description": "In Observogenic Spacetime Expansion, a larger population at a later depth could reflect increasing density. The separation of corresponding markers distinguishes this from spatial growth.",
+      "related": [
+        "observogenic-spacetime-expansion"
+      ]
+    },
+    "cosmic-event-horizon": {
+      "description": "In the Obsernet model, Horizon Formation leaves a permanent gap in the Ultimate Observerse Cover of a source level.",
+      "related": [
+        "horizon-formation",
+        "observerse-cover"
+      ]
+    }
+  }
+}

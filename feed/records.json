@@ -1,6 +1,86 @@
 [
   {
     "category": "Terms",
+    "title": "Obsernet",
+    "summary": "An Observer Network or Observerse Network consisting of an obserset and a specified network of relations between its elements.",
+    "route": "/wiki/obsernet",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Boundedness",
+    "summary": "The bounded extent of what an observerse can encompass, proposed as a consequence of Boundism.",
+    "route": "/wiki/observerse-boundedness",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
+    "title": "Horizon-Bound Observerse",
+    "summary": "An observerse whose causal horizon permanently excludes part of the obsernet.",
+    "route": "/wiki/horizon-bound-observerse",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
+    "title": "Obsernet-Bound Observerse",
+    "summary": "An observerse whose extent is limited by the finitude of the obsernet, with every member of the chosen level causally accessible.",
+    "route": "/wiki/obsernet-bound-observerse",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
+    "title": "Observogenesis",
+    "summary": "The formation of new observers through the Combinatorial Integration of preceding observers.",
+    "route": "/wiki/observogenesis",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
+    "title": "Observogenic Spacetime Expansion",
+    "summary": "The hypothesis that spacetime expands through observogenesis as new observers form from combinations of preceding observers.",
+    "route": "/wiki/observogenic-spacetime-expansion",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Cover",
+    "summary": "The subset of a given Realityhedron rank that an observerse integrates into itself.",
+    "route": "/wiki/observerse-cover",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
+    "title": "Horizon Formation",
+    "summary": "The emergence of a causal limit that permanently excludes some events from an observer’s reach. In the obsernet model this is called Causal Partitioning.",
+    "route": "/wiki/horizon-formation",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/obsernet-20261228.json",
+    "sha256": "ebdf5200e27640367d17f2af9b53de7450ee57cba0dd23e7c651953bdbfc022f"
+  },
+  {
+    "category": "Terms",
     "title": "Tronverse Parameter Space",
     "summary": "The mathematical space of possible Tronverses parameterized by Tron expansion speed, spacetime expansion rate, Tron nucleation function, and other relevant parameters.",
     "route": "/wiki/tronverse-parameter-space",
