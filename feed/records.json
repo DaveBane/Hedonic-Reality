@@ -1,6 +1,146 @@
 [
   {
     "category": "Terms",
+    "title": "Tronverse Parameter Space",
+    "summary": "The mathematical space of possible Tronverses parameterized by Tron expansion speed, spacetime expansion rate, Tron nucleation function, and other relevant parameters.",
+    "route": "/wiki/tronverse-parameter-space",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Fractal",
+    "summary": "A stochastic fractal arrangement of infinitely many Trons in which occupied and unoccupied space asymptotically retain nonzero volume fractions.",
+    "route": "/wiki/tron-fractal",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Subpercoland",
+    "summary": "The collective region of Sparseland and Clusterland in which Trons exist without forming a spatially unbounded connected cluster.",
+    "route": "/wiki/subpercoland",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Cluster Probability Field",
+    "summary": "The field assigning a probability distribution over Tron cluster sizes to every point in Tronverse Parameter Space, with corresponding distributions across the Tron Multiverse.",
+    "route": "/wiki/tron-cluster-probability-field",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Percolation Surface",
+    "summary": "The surface in Tronverse Parameter Space separating Clusterland from Percoland.",
+    "route": "/wiki/tron-percolation-surface",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Saturation Surface",
+    "summary": "The surface in Tronverse Parameter Space separating Percoland from Satureland.",
+    "route": "/wiki/tron-saturation-surface",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Badlands",
+    "summary": "A region of physical-constant space in which no Trons can form.",
+    "route": "/wiki/badlands",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Minimal Tron Boundary",
+    "summary": "The frontier in physical-constant space at which Tron formation first becomes possible.",
+    "route": "/wiki/minimal-tron-boundary",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Sparseland",
+    "summary": "The part of Subpercoland where at least half of the Trons remain isolated.",
+    "route": "/wiki/sparseland",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Clusterland",
+    "summary": "The part of Subpercoland where strictly more than half of the Trons belong to clusters.",
+    "route": "/wiki/clusterland",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Percoland",
+    "summary": "The region between the Tron Percolation Surface and the Tron Saturation Surface where Tron territory percolates while some space remains unoccupied.",
+    "route": "/wiki/percoland",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Satureland",
+    "summary": "A region where the union of Tron domains saturates the reference space.",
+    "route": "/wiki/satureland",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Tronverse",
+    "summary": "A universe or observerse considered in terms of the emergence, expansion and organization of Trons.",
+    "route": "/wiki/tronverse",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Multiverse",
+    "summary": "The totality of regions of spacetime across which physical parameters vary, giving rise to different conditions for the emergence, expansion, organization and hedonic potential of Trons. The highest-scale model of Tron Theory.",
+    "route": "/wiki/tron-multiverse",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/tronverse-phases-20261228.json",
+    "sha256": "30442bc4c95941c74c579342e9a928e03fadaaaa1e582522b71742ed3bd3d242"
+  },
+  {
+    "category": "Terms",
     "title": "Associahedronism",
     "summary": "The conjecture that the Realityhedron is an associahedron.",
     "route": "/wiki/associahedronism",

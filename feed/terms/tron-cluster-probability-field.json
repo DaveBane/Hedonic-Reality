@@ -1,0 +1,6 @@
+{
+  "id": "tron-cluster-probability-field",
+  "name": "Tron Cluster Probability Field",
+  "definition": "The field assigning a probability distribution over Tron cluster sizes to every point in Tronverse Parameter Space, with corresponding distributions across the Tron Multiverse.",
+  "route": "/wiki/tron-cluster-probability-field"
+}

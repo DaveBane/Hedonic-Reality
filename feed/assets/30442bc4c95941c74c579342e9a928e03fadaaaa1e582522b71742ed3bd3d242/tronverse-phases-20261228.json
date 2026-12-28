@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-28",
+  "terms": [
+    {
+      "id": "tronverse-parameter-space",
+      "name": "Tronverse Parameter Space",
+      "route": "/wiki/tronverse-parameter-space",
+      "domain": "tron-theory",
+      "definition": "The mathematical space of possible Tronverses parameterized by Tron expansion speed, spacetime expansion rate, Tron nucleation function, and other relevant parameters.",
+      "description": "A point specifies the conditions under which Trons emerge and expand. Two universes at the same point can have different birth sites and cluster patterns. Repeated realizations at that point give a distribution of outcomes.\n\nIn the Tron Multiverse, local physical conditions assign each region a point in this space. Distant regions can therefore share a phase. The Empty Limit Surface, Tron Percolation Surface and Tron Saturation Surface mark changes in formation, connectivity and coverage respectively.",
+      "status": "Tron Theory model space",
+      "related": [
+        "tronverse",
+        "tron-multiverse",
+        "badlands",
+        "subpercoland",
+        "tron-fractal",
+        "tron-percolation-surface",
+        "tron-saturation-surface",
+        "tron-cluster-probability-field"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "tron-fractal",
+      "name": "Tron Fractal",
+      "route": "/wiki/tron-fractal",
+      "domain": "tron-theory",
+      "definition": "A stochastic fractal arrangement of infinitely many Trons in which occupied and unoccupied space asymptotically retain nonzero volume fractions.",
+      "description": "A universe exhibiting this arrangement is a Fractal Tronverse. The Tron Fractal Region consists of the points in Tronverse Parameter Space that produce it. Under continuing nucleation in exponentially expanding space, later Trons can reach progressively smaller comoving distances. In the proposed geometry, Tron territory occurs on arbitrarily small scales even though some volume remains unclaimed forever.\n\nBelow the Tron Percolation Surface, a Subcritical Tron Fractal has only spatially bounded clusters. A Critical Tron Fractal lies at the threshold. Above it, a Supercritical Tron Fractal contains a spatially unbounded cluster. If the unoccupied space also has an unbounded connected component, the result is a Bicontinuous Tron Fractal. Whether this occurs depends on the model.",
+      "status": "Proposed stochastic geometry",
+      "related": [
+        "tronverse-parameter-space",
+        "tron-foam",
+        "subpercoland",
+        "percoland",
+        "tron-percolation-surface",
+        "tron-saturation-surface"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "subpercoland",
+      "name": "Subpercoland",
+      "route": "/wiki/subpercoland",
+      "domain": "tron-theory",
+      "definition": "The collective region of Sparseland and Clusterland in which Trons exist without forming a spatially unbounded connected cluster.",
+      "description": "In Sparseland at least half of the Trons are isolated. In Clusterland more than half belong to groups of two or more. Even a population made up entirely of pairs can remain in Subpercoland if the pairs stay separate.\n\nThe Tron Percolation Surface marks the transition to Percoland. In a Fractal Tronverse, Subpercoland corresponds to the subcritical regime.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "sparseland",
+        "clusterland",
+        "percoland",
+        "tron-percolation-surface",
+        "tron-fractal",
+        "tron-cluster-probability-field"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "tron-cluster-probability-field",
+      "name": "Tron Cluster Probability Field",
+      "route": "/wiki/tron-cluster-probability-field",
+      "domain": "tron-theory",
+      "definition": "The field assigning a probability distribution over Tron cluster sizes to every point in Tronverse Parameter Space, with corresponding distributions across the Tron Multiverse.",
+      "description": "Choose a Tron at random at a fixed epoch and count the Trons in its connected component. An isolated Tron counts as one. The Tron Cluster Probability Ranking orders sizes by how likely the chosen Tron is to belong to each. The most probable size is the Dominant Tron Cluster Size. For example, among four isolated Trons and three pairs, six of ten Trons belong to pairs, so size two ranks first.\n\nA Tron Cluster Dominance Region is a region where the same size ranks first. Its Tron Cluster Dominance Level is that size. A Tron Cluster Dominance Surface separates neighboring regions where different sizes take the lead and their probabilities tie at the boundary. Mapping local conditions into parameter space gives the corresponding layers across the Tron Multiverse.\n\nIncreasing Tron density may favor larger clusters. Whether the dominant size rises in sequence is an open question. Many different sizes can collectively account for most Trons even when size one ranks first.",
+      "status": "Proposed statistical description",
+      "related": [
+        "tronverse-parameter-space",
+        "tron-multiverse",
+        "tron-density",
+        "tron-spacetime-distribution",
+        "sparseland",
+        "clusterland",
+        "tron-percolation-surface"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "tron-percolation-surface",
+      "name": "Tron Percolation Surface",
+      "definition": "The surface in Tronverse Parameter Space separating Clusterland from Percoland.",
+      "description": "Above this threshold, touching or overlapping Tron domains form a spatially unbounded connected cluster in the infinite model. Large gaps can remain. In a finite region, choose a spanning criterion and a time horizon, then estimate the probability of spanning over repeated runs. A chosen probability level gives an operational boundary.\n\nA proposed Void Percolation Surface marks where unoccupied space loses its own unbounded connected component as coverage increases. If the occupied network appears before the void network breaks up, both can span space in the intervening region.",
+      "status": "Proposed CUPT geometry",
+      "route": "/wiki/tron-percolation-surface",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "clusterland",
+        "percoland",
+        "subpercoland",
+        "tron-fractal",
+        "tronverse-parameter-space",
+        "tron-saturation-surface",
+        "tron-percolation-time",
+        "tron-arrangement",
+        "computronium-universe-percolation-theory",
+        "tron-domain",
+        "tron-spacetime-distribution",
+        "reachifold"
+      ]
+    },
+    {
+      "id": "tron-saturation-surface",
+      "name": "Tron Saturation Surface",
+      "definition": "The surface in Tronverse Parameter Space separating Percoland from Satureland.",
+      "description": "On a phase map based on occupied volume, this is where the fraction covered by Trons first tends to one. A connected chain can span the universe well before that happens.\n\nStrict Tronverse Saturation requires every point to be reached. Even a residual set of zero volume would prevent complete coverage. For a finite experiment, specify the region, time horizon and probability level. Coverage at every sampled point alone cannot certify coverage between samples.",
+      "status": "Proposed CUPT geometry",
+      "route": "/wiki/tron-saturation-surface",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "percoland",
+        "satureland",
+        "tronverse-saturation",
+        "tronverse-parameter-space",
+        "tron-fractal",
+        "tron-percolation-surface",
+        "earliest-cosmic-saturation-time",
+        "latest-cosmic-saturation-time",
+        "computronium-universe-percolation-theory",
+        "tron-domain",
+        "tron-spacetime-distribution",
+        "reachifold"
+      ]
+    },
+    {
+      "id": "badlands",
+      "name": "Badlands",
+      "route": "/wiki/badlands",
+      "domain": "tron-theory",
+      "definition": "A region of physical-constant space in which no Trons can form.",
+      "description": "A homogeneous Badlands universe has no native Trons. In a landscape with varying constants, a Tron born elsewhere could reach a locally nonviable patch. Even a viable patch may have no births during a short observation.\n\nThe Empty Limit Surface separates Badlands from Sparseland in Tronverse Parameter Space. Approaching zero occupied volume fraction gives the Empty Tronverse Limit. For example, progressively rarer births and slower fronts in ever faster expanding space can drive the fraction toward zero. A vanishing fraction alone does not show that births are impossible.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tronverse-parameter-space",
+        "minimal-tron-boundary",
+        "sparseland",
+        "tron",
+        "minimal-tron-density"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "aliases": [
+        "Badland"
+      ]
+    },
+    {
+      "id": "minimal-tron-boundary",
+      "name": "Minimal Tron Boundary",
+      "route": "/wiki/minimal-tron-boundary",
+      "domain": "tron-theory",
+      "definition": "The frontier in physical-constant space at which Tron formation first becomes possible.",
+      "description": "Approaching this boundary from viable conditions gives the rarest births if the birth rate rises continuously from zero. Banik proposes that the smallest typical affectable universes may also occur here. Their size depends on the reach available to a Tron once it forms.\n\nWhere the onset of viable births also marks the transition from Badlands to Sparseland, the Minimal Tron Boundary coincides with the Empty Limit Surface. The two criteria measure birth viability and limiting coverage respectively.",
+      "status": "Proposed viability boundary",
+      "related": [
+        "tronverse-parameter-space",
+        "badlands",
+        "tron-habitability",
+        "sparseland",
+        "mintron",
+        "tron-gap",
+        "minimal-tron-density"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "sparseland",
+      "name": "Sparseland",
+      "route": "/wiki/sparseland",
+      "domain": "tron-theory",
+      "definition": "The part of Subpercoland where at least half of the Trons remain isolated.",
+      "description": "Two Trons belong to the same cluster when a connected chain of reached territory joins them. In the explorer, Sparseland has at least one birth and no connected domain spanning the patch.\n\nSparseland borders Badlands at the Empty Limit Surface. It gives way to Clusterland when the share of Trons in groups exceeds one half while the occupied territory remains nonpercolating.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "badlands",
+        "subpercoland",
+        "tron-cluster-probability-field",
+        "minimal-tron-boundary",
+        "clusterland",
+        "percoland"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "clusterland",
+      "name": "Clusterland",
+      "route": "/wiki/clusterland",
+      "domain": "tron-theory",
+      "definition": "The part of Subpercoland where strictly more than half of the Trons belong to clusters.",
+      "description": "A cluster is a connected component of reached territory containing two or more Trons. Several separate clusters can contain most of the population while leaving large gaps between them. The explorer classifies a spanning component as Percoland and complete coverage as Satureland.\n\nThe Tron Percolation Surface separates Clusterland from Percoland. The Tron Cluster Probability Field distinguishes which group sizes are most common within Clusterland.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "subpercoland",
+        "tron-cluster-probability-field",
+        "tron-percolation-surface",
+        "sparseland",
+        "percoland",
+        "tron-supercriticality"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "percoland",
+      "name": "Percoland",
+      "route": "/wiki/percoland",
+      "domain": "tron-theory",
+      "definition": "The region between the Tron Percolation Surface and the Tron Saturation Surface where Tron territory percolates while some space remains unoccupied.",
+      "description": "On a finite map a connected path of reached cells links two opposite edges. The path can cross narrow connections while most of the surrounding space is still empty.\n\nIn an infinite Tronverse, a connected component extends arbitrarily far. In a Bicontinuous Tron Fractal, an unbounded path through unoccupied space also exists. Connections between territories alone do not establish cooperation between Trons.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tron-percolation-surface",
+        "tron-saturation-surface",
+        "tron-fractal",
+        "clusterland",
+        "satureland",
+        "tron-supercriticality"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "satureland",
+      "name": "Satureland",
+      "route": "/wiki/satureland",
+      "domain": "tron-theory",
+      "definition": "A region where the union of Tron domains saturates the reference space.",
+      "description": "Every location in the reference space must be reached by at least one Tron. If even one location is unreached, the space is not saturated. Overlap does not compensate for an unreached location.\n\nThe Tron Saturation Surface separates Percoland from Satureland. In an asymptotic phase map, saturation by volume means the occupied fraction tends to one. Complete coverage as defined here also excludes any remaining set of zero volume.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tron-saturation-surface",
+        "tronverse-saturation",
+        "percoland",
+        "tron-scale-inflection-density",
+        "maxland",
+        "tron-habitability"
+      ],
+      "sources": [],
+      "inventionDate": null
+    },
+    {
+      "id": "tronverse",
+      "name": "Tronverse",
+      "definition": "A universe or observerse considered in terms of the emergence, expansion and organization of Trons.",
+      "description": "In the stronger sense, a Tronverse is saturated with Trons and organized for pleasure maximization, with pure Tronium as an ideal limit. Tronverse Parameter Space also describes partially occupied cases such as a Fractal Tronverse.\n\nThe proposed classification assigns Type I to the observable universe, Type II to the multiverse, Type III to the quantum multiverse and Type IV to mathematics. A proposed brane-based class remains unnumbered.",
+      "route": "/wiki/tronverse",
+      "domain": "tron-theory",
+      "status": "Research terminology",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "tron",
+        "tron-agent-hierarchy",
+        "xtron",
+        "tronnet",
+        "tronverse-parameter-space",
+        "tron-fractal",
+        "tron-multiverse",
+        "tron-homogeneity-scale",
+        "cosmic-homogeneity-breaking",
+        "tronverse-hedonic-range",
+        "tronverse-dawn",
+        "tronverse-saturation",
+        "tronverse-senescence",
+        "tronverse-dusk"
+      ],
+      "aliases": [
+        "Tronverse Scales",
+        "Kilotronverse",
+        "Gigatronverse"
+      ]
+    },
+    {
+      "id": "tron-multiverse",
+      "name": "Tron Multiverse",
+      "definition": "The totality of regions of spacetime across which physical parameters vary, giving rise to different conditions for the emergence, expansion, organization and hedonic potential of Trons. The highest-scale model of Tron Theory.",
+      "description": "The model describes one spacetime. Local conditions affect where Trons can arise, how far they can expand and whether their territories connect. Each region maps to a point in Tronverse Parameter Space. The Tron Cluster Probability Field ranks the cluster sizes a randomly chosen Tron is most likely to belong to under those conditions. Regions with the same dominant size form layers on the multiverse map.",
+      "status": "Proposed cosmological model",
+      "route": "/wiki/tron-multiverse",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "tronverse-parameter-space",
+        "tron-cluster-probability-field",
+        "tron-fractal",
+        "metatron-lattice",
+        "computron-lattice",
+        "hedonian-lattice",
+        "tron-foam"
+      ]
+    }
+  ]
+}
