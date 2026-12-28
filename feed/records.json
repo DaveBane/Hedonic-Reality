@@ -1,6 +1,66 @@
 [
   {
     "category": "Terms",
+    "title": "Hedonic Apotheosis",
+    "summary": "The attainment of the Maxobserverse through causal evolution.",
+    "route": "/wiki/hedonic-apotheosis",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/observerse-histories-20261228.json",
+    "sha256": "2e70a3f4b3020dd6785a13f31e95afcb9d96eed05f5369c6471c78f643482d68"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Arrow of Time",
+    "summary": "A proposed direction of experienced time, favored by hedonic selection, in which observers accumulate records of the past while the future remains uncertain.",
+    "route": "/wiki/hedonic-arrow-of-time",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/observerse-histories-20261228.json",
+    "sha256": "2e70a3f4b3020dd6785a13f31e95afcb9d96eed05f5369c6471c78f643482d68"
+  },
+  {
+    "category": "Terms",
+    "title": "Spatiotemporal Observerse Integration",
+    "summary": "The integration of constituent observations distributed across space and time into a single conscious observation.",
+    "route": "/wiki/spatiotemporal-observerse-integration",
+    "action": "Added",
+    "date": "2026-12-28",
+    "asset": "/observerse-histories-20261228.json",
+    "sha256": "2e70a3f4b3020dd6785a13f31e95afcb9d96eed05f5369c6471c78f643482d68"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Depth",
+    "summary": "Causal Depth counts layers in a history. It can increase even when the observerse descends in rank. The Maximum Causal Depth Conjecture proposes a bound on that count.",
+    "route": "/wiki/observerse-depth",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/observerse-histories-20261228.json",
+    "sha256": "2e70a3f4b3020dd6785a13f31e95afcb9d96eed05f5369c6471c78f643482d68"
+  },
+  {
+    "category": "Terms",
+    "title": "Obserspace",
+    "summary": "Causal and entropic orders compare precedence and entropy respectively. The Conscious Volume Monotonicity Conjecture relates conscious volume to constituent inclusion.",
+    "route": "/wiki/obserspace",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/observerse-histories-20261228.json",
+    "sha256": "2e70a3f4b3020dd6785a13f31e95afcb9d96eed05f5369c6471c78f643482d68"
+  },
+  {
+    "category": "Terms",
+    "title": "Observerse Distance",
+    "summary": "In a shortest-path model with a chosen origin, observerse distance gives causal depth and defines one possible causal order.",
+    "route": "/wiki/observerse-distance",
+    "action": "Updated",
+    "date": "2026-12-28",
+    "asset": "/observerse-histories-20261228.json",
+    "sha256": "2e70a3f4b3020dd6785a13f31e95afcb9d96eed05f5369c6471c78f643482d68"
+  },
+  {
+    "category": "Terms",
     "title": "Encyclopedia categories",
     "summary": "Observerse Theory is the foundational theory of Hedonic Reality. The encyclopedia now groups terms into five categories and illustrates four Tron Theory entries on clustering and parameter space.",
     "route": "/wiki",

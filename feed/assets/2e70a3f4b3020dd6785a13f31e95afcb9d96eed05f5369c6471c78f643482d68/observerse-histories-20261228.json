@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-28",
+  "terms": [
+    {
+      "id": "hedonic-apotheosis",
+      "name": "Hedonic Apotheosis",
+      "status": "Proposed event",
+      "definition": "The attainment of the Maxobserverse through causal evolution.",
+      "description": "An observer undergoes Hedonic Apotheosis if the Maxobserverse occurs in that observer’s own history. A history may lie entirely within the Maxobserverse without the observer ever experiencing the whole.\n\nIn the hexagon example, the observer passes from a vertex through an edge to the whole hexagon, then descends through another edge to a different vertex. This counts as apotheosis if the whole face represents the Maxobserverse and the transitions preserve the observer’s identity.\n\nHedonic Apotheosis Conjecture (HAC) — Hedonic maximization favors histories in which the observer attains the Maxobserverse.\n\nWeak HAC — Histories that attain the Maxobserverse carry more than half of the total observer weight assigned to the histories under consideration.\n\nStrong HAC — Every complete history that maximizes total hedonic value under the specified conditions attains the Maxobserverse.\n\nThe two claims need separate tests. Even if every maximizing history reaches the Maxobserverse, many lower-value histories could collectively carry most of the weight. Conversely, most weight could favor apotheosis while one tied optimum bypasses it.",
+      "route": "/wiki/hedonic-apotheosis",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "maxobserverse",
+        "maxobserverse-coincidence-hypothesis",
+        "maxtron-maxobserverse-conjecture",
+        "law-of-maximal-hedonic-action",
+        "observerse-depth",
+        "hedonic-peak-hypothesis",
+        "spatiotemporal-observerse-integration",
+        "hedonic-arrow-of-time",
+        "hedodynamics",
+        "hedonic-observer-weight"
+      ],
+      "category": "hedodynamics"
+    },
+    {
+      "id": "hedonic-arrow-of-time",
+      "name": "Hedonic Arrow of Time",
+      "status": "Proposed explanation",
+      "definition": "A proposed direction of experienced time, favored by hedonic selection, in which observers accumulate records of the past while the future remains uncertain.",
+      "description": "A memory can tell an observer which of two events occurred. The same memory may leave several future outcomes open. This asymmetry allows the observer to use experience to guide a decision.\n\nHedonic Arrow of Time Conjecture — Hedonic selection favors histories with this asymmetry because learning from records and acting under uncertainty may enable greater hedonic value. A weighting rule that gives every history and its reversal equal weight cannot by itself select a global direction.\n\nIn Historical Layering, each tick adds a layer of history to an observerse. Entropy can order epochs over a range where it increases strictly. Computational complexity can continue growing during an entropy plateau, yet it can also fall as operations undo earlier work. Each proposal needs a rule connecting the quantity it measures to elapsed time.\n\nHedonic amplitudes could influence which histories carry the most observer weight. Deriving that weight and explaining the initial conditions that make reliable memories possible remain open problems.",
+      "route": "/wiki/hedonic-arrow-of-time",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "historical-layering",
+        "observerse-depth",
+        "obserspace",
+        "hedonic-amplitudes",
+        "observerse-path-integral",
+        "conscious-volume",
+        "hedonic-apotheosis",
+        "spatiotemporal-observerse-integration",
+        "hedodynamics",
+        "hedonic-observer-weight"
+      ],
+      "category": "hedodynamics"
+    },
+    {
+      "id": "spatiotemporal-observerse-integration",
+      "name": "Spatiotemporal Observerse Integration",
+      "status": "Proposed mechanism",
+      "definition": "The integration of constituent observations distributed across space and time into a single conscious observation.",
+      "description": "An observer sees a flash of lightning (A), hears thunder (B) and later feels the first raindrop (C). A higher observerse could integrate all three observations into a single experience. At the moment of thunder, the observer could still be uncertain whether it will rain.\n\nCausal order specifies which observation precedes another. Constituent inclusion specifies which observations belong to the higher whole. An observation later than one constituent can belong to that whole without sending a signal back to the earlier constituent.\n\nIn an obserlattice, the join captures the smallest observerse containing the selected observations. Different sequences can have the same join. The order in which events occurred, the records available to each constituent and the conditions for a unified experience require further structure.",
+      "route": "/wiki/spatiotemporal-observerse-integration",
+      "domain": "hedohedral-geometry",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "observogenesis",
+        "obserspace",
+        "observerse-shell",
+        "historical-layering",
+        "observerse-causal-geometry",
+        "maxobserverse",
+        "polytopal-quantum-spacetime-hypothesis",
+        "hedonic-apotheosis",
+        "hedonic-arrow-of-time",
+        "observerse",
+        "obserlattice"
+      ],
+      "category": "observerse-theory"
+    }
+  ],
+  "updates": [
+    {
+      "id": "observerse-depth",
+      "name": "Observerse Depth",
+      "definition": "The number of successive layers from the elementary observation to a given observerse in a graded model.",
+      "description": "In the Realityhedron model, count cover steps from the least face to the observerse face. An edge has depth two when the empty face has depth zero. A shell counts steps back from the selected observerse instead. Horizon Depth measures a spatial distance.\n\nCausal Depth — Count the successive elementary causal layers from a chosen origin. This count agrees with Observerse Depth when both start at the least face and each causal step is one upward cover. In a history that moves from an edge through a square to another edge, the ranks are 2, 3, 2 while the causal depths from the first edge are 0, 1, 2.\n\nMaximum Causal Depth Conjecture — There is a finite upper bound on the causal depth of an observer history. The bound depends on the admissible transitions. For example, if each history follows a shortest path on the nonempty faces of a d-dimensional polytope, its length is at most 2d steps. Any two faces can be connected through the whole polytope in at most that many steps. The conjecture needs a physical reason for restricting histories in this way.",
+      "status": "Proposed correspondence",
+      "route": "/wiki/observerse-depth",
+      "domain": "hedohedral-geometry",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "observerse-expansion-hypothesis",
+        "observerse-rank",
+        "observerse-shell",
+        "horizon-depth",
+        "observerse-deepening",
+        "historical-layering",
+        "realityhedron",
+        "observerse",
+        "obserspace",
+        "cosmic-time",
+        "polytopal-quantum-spacetime-hypothesis",
+        "hedonic-apotheosis",
+        "hedonic-arrow-of-time",
+        "observerse-scale-factor"
+      ]
+    },
+    {
+      "id": "obserspace",
+      "name": "Obserspace",
+      "domain": "hedohedral-geometry",
+      "definition": "The space of all observerses, equipped with its canonical constituent inclusion order and observerse volume.",
+      "description": "Each observerse is an element of the global obserset O. Constituent inclusion specifies which observerses are constituents of others. The function Vc assigns observerse volume to each observerse. Whether comparisons by volume, assembly, abstraction and hedonic amplitude agree with inclusion is a research question.\n\nThe Obserposet–Agent Hierarchy Correspondence identifies this canonical constituent inclusion order with the global agent hierarchy in the dynamical description.\n\nThe Reality Unity Principle formulates connectivity by valid elementary transformations. Observerse Distance measures separation within shared emergent spacetimes and across different worlds in Obserspace.\n\nThe Polytopal Reality Conjecture proposes a global realization of this inclusion order as the face lattice of the Realityhedron. The volume assigned to each observerse remains an additional part of Obserspace.\n\nCould the Maxobserverse’s bulk graph recover all of Obserspace? The proposed quotient must recover every observerse and the canonical order. Recovering conscious volumes would additionally require their values or a rule deriving them.\n\nPQSH asks whether this single global order can encode quantum spacetime. Relative to a chosen observation, its lower interval describes constituents, its upper interval describes encompassing observations, and the rest are incomparable.\n\nCausal Order compares observations by causal precedence. Entropic Order compares a specified entropy. Two observations at different times can have equal entropy. The Conscious Volume Monotonicity Conjecture asks whether a whole always has at least as much conscious volume as each of its constituents.\n\nTwo observerses of equal rank can have different horizon entropies. A common time assignment across histories requires a consistency test.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "leibnizian-polytopization-conjecture",
+        "symmetry-group-of-reality",
+        "polytopal-reality-conjecture",
+        "realityhedron",
+        "observerse-stratification",
+        "obserset",
+        "obserposet",
+        "maxobserverse",
+        "observerse-unification-hypothesis",
+        "observerse",
+        "obserbit",
+        "assembly-obserposet",
+        "observerse-assembly-conjecture",
+        "universal-observerse-conjecture",
+        "cosmic-mera",
+        "minimum-hedonic-horizon-conjecture",
+        "agent-hierarchy",
+        "obserposet-agent-hierarchy-correspondence",
+        "reality-unity-principle",
+        "observerse-distance",
+        "observerse-spacetime-emergence-hypothesis",
+        "hedonic-arrow-of-time",
+        "spatiotemporal-observerse-integration",
+        "observerse-depth",
+        "horizon-entropy",
+        "superobserposet",
+        "polytopal-quantum-spacetime-hypothesis",
+        "observerse-path-integral"
+      ],
+      "status": "Proposed unified structure",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/obserspace",
+      "image": null,
+      "imageHint": "Geometric diagram"
+    },
+    {
+      "id": "observerse-distance",
+      "name": "Observerse Distance",
+      "domain": "hedohedral-geometry",
+      "definition": "The minimum number of valid elementary transformations connecting two observerses, allowing steps in either direction.",
+      "description": "This distance applies within a shared emergent spacetime and across different worlds in Obserspace.\n\nWhen the elementary transformations are exactly the cover relations, observerse distance is the shortest path length in the undirected Hasse diagram. A rank difference then gives a lower bound, with equality for comparable endpoints in a finite graded order.\n\nFor a proposed Causal Order, choose an origin S and allow a history to extend only along shortest paths. Then F precedes or equals G exactly when D(S,G) = D(S,F) + D(F,G). The distance D(S,F) gives the Causal Depth of F in this model. The origin and the permitted transitions determine the result. If transitions through the empty face are allowed, any two distinct vertices are only two cover steps apart.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "obserposet",
+        "observerse-rank",
+        "observerse-interval",
+        "observerse-transformation",
+        "reality-unity-principle",
+        "observerse-spacetime-emergence-hypothesis",
+        "obserspace"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "route": "/wiki/observerse-distance",
+      "image": null
+    }
+  ],
+  "orders": [
+    {
+      "name": "Inclusion order",
+      "criterion": "Constituent inclusion."
+    },
+    {
+      "name": "Assembly order",
+      "criterion": "Reachability through valid observerse assembly operations."
+    },
+    {
+      "name": "Conscious volume order",
+      "criterion": "Conscious bulk volume."
+    },
+    {
+      "name": "Hedonic order",
+      "criterion": "Hedonic value, or hedonic amplitude under the proposed valence–amplitude correspondence. Ordering complex amplitudes requires a specified real-valued criterion."
+    },
+    {
+      "name": "Abstraction order",
+      "criterion": "Degree of abstraction."
+    },
+    {
+      "name": "Causal order",
+      "criterion": "Causal precedence between observations. Observations can remain incomparable."
+    },
+    {
+      "name": "Entropic order",
+      "criterion": "A specified entropy measure. Horizon entropy order uses the entropy of the cosmic horizon."
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "hedonic-apotheosis",
+      "src": "/definition-art/plate-hedonic-apotheosis.svg",
+      "alt": "One possible history rises from a vertex to an edge and the whole hexagon, then descends through the opposite edge to a different vertex. Rank falls while causal depth increases.",
+      "caption": "The observer reaches the whole hexagon at the third observation. Rank then falls as causal depth increases.",
+      "sha256": "48ebfde268df9ec8d97c0fa08b4e78fb0f11abb6e2c26fbad61440d887ba50e5"
+    },
+    {
+      "id": "hedonic-arrow-of-time",
+      "src": "/definition-art/plate-hedonic-arrow-of-time.svg",
+      "alt": "A present observer remembers a triangle and a circle from two earlier events. Dashed arrows lead to two possible futures. The same memory is compatible with either outcome.",
+      "caption": "The present contains two records. Either of the two illustrated outcomes can follow.",
+      "sha256": "386fc03a57cc84cf54521fa806db769a4cc1eccc75b7e2ca0caafb904eed492c"
+    },
+    {
+      "id": "spatiotemporal-observerse-integration",
+      "src": "/definition-art/plate-spatiotemporal-observerse-integration.svg",
+      "alt": "Dashed links show that the higher observerse H contains earlier A, present B and later C. Solid arrows show causal order from A through B to C. Containment in H does not imply that B can predict C.",
+      "caption": "A, B and C occur in sequence. H contains all three. The two relations answer different questions.",
+      "sha256": "c28ab7526006b6dcde07ff8da4b5c3d7a25268149b345a862acb3727f826dbfc"
+    }
+  ],
+  "formulations": {
+    "hedonic-apotheosis": {
+      "label": "Two claims about the same event",
+      "equations": [
+        "E=\\{\\gamma\\in\\Gamma:\\exists t,\\ O_t=O_{\\max}\\}",
+        "\\text{Weak HAC}\\quad W(E)>\\tfrac12 W(\\Gamma)",
+        "\\text{Strong HAC}\\quad \\underset{\\gamma\\in\\Gamma}{\\arg\\max}\\,V_H(\\gamma)\\subseteq E"
+      ],
+      "note": "Γ is a specified set of complete admissible histories with a finite, positive total observer weight W(Γ). E contains the histories that reach the Maxobserverse. The strong form assumes that the total hedonic value Vₕ attains a maximum. The weak form requires an observer measure over histories."
+    },
+    "hedonic-arrow-of-time": {
+      "label": "A symmetry test",
+      "equations": [
+        "W(\\gamma)=W(\\gamma^{\\mathrm{rev}})",
+        "\\Longrightarrow\\quad W(E)=W(E^{\\mathrm{rev}})"
+      ],
+      "note": "Suppose reversal pairs each admissible history with its reverse and preserves its weight. In a finite model, summing over any set E gives the same weight as summing over its reversed set. An observer could still experience a local arrow. A preferred global orientation would need an asymmetry in the model."
+    },
+    "spatiotemporal-observerse-integration": {
+      "label": "Causal sequence and constituent inclusion",
+      "equations": [
+        "A\\prec_c B\\prec_c C",
+        "H=A\\vee B\\vee C",
+        "A\\preceq H,\\quad B\\preceq H,\\quad C\\preceq H"
+      ],
+      "note": "The first line gives causal precedence. The join in the constituent order gives the least common container H. Any larger container also includes all three observations. The join alone says nothing about what B can predict."
+    }
+  }
+}
