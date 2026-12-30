@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-30",
+  "terms": [
+    {
+      "id": "observohedron-obsergraph-duality",
+      "name": "Observohedron–Obsergraph Duality",
+      "domain": "hedohedral-geometry",
+      "definition": "The conjectured canonical correspondence between an observerse’s boundary polytope and its conscious bulk graph.",
+      "description": "Observohedron–Obsergraph Duality (OOD) proposes that the polytopal and graph representations of an observerse determine one another. In the forward direction the Leibniz Transformation identifies indiscernible subobserverses of the obsergraph. A valid resulting Leibnizian Quotient must be isomorphic to the face lattice of the corresponding observerse polytope; elementary indiscernible boundary nodes give one least element. In the reverse direction, the conjecture asks for a canonical reconstruction of the conscious bulk graph from that polytope. MERA is a candidate bulk architecture, not an assumption of the duality. The specific physically admissible polytope and graph families remain open.\n\nIn a combinatorial example with ten boundary qubits, six first-layer sites have respectively 2, 3, 3, 4, 2 and 4 boundary dependencies. Their three structural types A, B and C occur twice each. Pairwise coarse-graining creates the distinct classes AB, BC and AC and a final ternary merge yields the greatest class. Identifying the equivalent classes produces exactly the eight elements and twelve cover relations of a triangle’s face lattice. The example uses mixed-arity isometries and graph-local disentanglers; it does not establish a quantum-state or consciousness reconstruction, a minimum qubit count, or uniqueness.\n\nThe quotient generally forgets occurrences and their wiring. Recovering these canonically, and identifying which further physical or combinatorial conditions select admissible observerses, is the central research problem. OOD concerns the relation between the polytope and the graph; it does not replace the existing Observohedron or Hedohedron definitions.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "observohedron",
+        "observerse",
+        "hedohedron",
+        "leibniz-transformation",
+        "leibnizian-quotient",
+        "obsergraph-coarse-graining-axiom",
+        "cosmic-mera",
+        "polytopal-reality-conjecture",
+        "dual-distinguishability"
+      ],
+      "status": "Conjecture",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/observohedron-obsergraph-duality",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "Proposed two-way correspondence",
+        "equations": [
+          "\\mathsf L(G_{\\mathcal O})\\cong\\mathcal F(P_{\\mathcal O})",
+          "\\mathsf B(P_{\\mathcal O})\\cong G_{\\mathcal O}"
+        ],
+        "note": "G is the obsergraph, P is the observerse polytope, F denotes its face lattice, and L denotes the Leibniz quotient operation on the graph. The forward isomorphism is required for an admissible polytopal realization. The reverse bulk reconstruction B is conjectural and requires a canonical rule preserving physical distinctions."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-ood-20261230.svg",
+        "alt": "A ten-qubit dependence graph transforms into the triangle face lattice; the reverse canonical reconstruction remains conjectural.",
+        "caption": "The 10-qubit example realizes a triangle face lattice exactly. The dashed reverse arrow marks the unresolved canonical inverse.",
+        "sha256": "ca80760e11a69148d211ae6e85811f90308525e2ef325c4a81cbac5b36edbe77"
+      }
+    }
+  ],
+  "combinatorialExample": {
+    "boundaryQubits": 10,
+    "layerSizes": [
+      10,
+      6,
+      3,
+      1
+    ],
+    "isometryInputSizes": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "disentanglers": [
+      [
+        "b3.0",
+        "b5.0"
+      ],
+      [
+        "b0.0",
+        "b1.0"
+      ],
+      [
+        "b2.0",
+        "b3.1"
+      ],
+      [
+        "b4.0",
+        "b5.1"
+      ]
+    ],
+    "parents": {
+      "a0": [
+        "b0.0",
+        "b1.0"
+      ],
+      "a1": [
+        "b1.0",
+        "b1.1",
+        "b0.0"
+      ],
+      "a2": [
+        "b2.0",
+        "b2.1",
+        "b3.1"
+      ],
+      "a3": [
+        "b3.0",
+        "b3.1",
+        "b5.0",
+        "b2.0"
+      ],
+      "a4": [
+        "b4.0",
+        "b5.1"
+      ],
+      "a5": [
+        "b5.0",
+        "b5.1",
+        "b3.0",
+        "b4.0"
+      ],
+      "T": [
+        "AB",
+        "BC",
+        "AC"
+      ],
+      "AB": [
+        "a0",
+        "a1"
+      ],
+      "BC": [
+        "a2",
+        "a3"
+      ],
+      "AC": [
+        "a4",
+        "a5"
+      ]
+    },
+    "types": {
+      "a0": "A",
+      "a1": "B",
+      "a2": "B",
+      "a3": "C",
+      "a4": "A",
+      "a5": "C"
+    },
+    "faceLatticeCovers": [
+      "∅|A",
+      "∅|B",
+      "∅|C",
+      "A|AB",
+      "A|AC",
+      "B|AB",
+      "B|BC",
+      "C|AC",
+      "C|BC",
+      "AB|T",
+      "AC|T",
+      "BC|T"
+    ]
+  }
+}

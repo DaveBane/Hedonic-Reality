@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Observohedron–Obsergraph Duality",
+    "summary": "The conjectured canonical correspondence between an observerse’s boundary polytope and its conscious bulk graph.",
+    "route": "/wiki/observohedron-obsergraph-duality",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/observohedron-obsergraph-duality-20261230.json",
+    "sha256": "066e5235b1752831af90fdd5ce6dbf275e346de18939626b9065fdfc79c42fb7"
+  },
+  {
+    "category": "Terms",
     "title": "Systems Hierarchy across eight epochs",
     "summary": "Systems Theory now compares cosmosystems, external hosts, metasystems and internal ranks from Information through Tron.",
     "route": "/wiki/systems-hierarchy",
