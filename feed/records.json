@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Leibnizian Quotient restoration",
+    "summary": "Restored the original encyclopedia wording, related links and illustration, and withdrew the proposed comparison with the Qualia Quotient.",
+    "route": "/wiki/leibnizian-quotient",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/leibnizian-quotient-restoration-20261230.json",
+    "sha256": "e7d4e36a887ec79cdf1c04b255c65c414066054a1656694d4e917924339bd636"
+  },
+  {
+    "category": "Terms",
+    "title": "Qualia Quotient clarification",
+    "summary": "Removed the unapproved comparison with the Leibnizian Quotient; the Qualia Quotient definition remains unchanged.",
+    "route": "/wiki/qualia-quotient",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/leibnizian-quotient-restoration-20261230.json",
+    "sha256": "e7d4e36a887ec79cdf1c04b255c65c414066054a1656694d4e917924339bd636"
+  },
+  {
+    "category": "Terms",
     "title": "Obserspace illustration",
     "summary": "Replaced the Obserspace illustration with David Banik’s supplied cosmic overview of the Realityhedron and a single observerse.",
     "route": "/wiki/obserspace",

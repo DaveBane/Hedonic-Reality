@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-30",
+  "terms": [
+    {
+      "id": "leibnizian-quotient",
+      "name": "Leibnizian Quotient",
+      "domain": "hedohedral-geometry",
+      "definition": "The structure obtained by identifying all representations of the same observation under a specified criterion of indiscernibility.",
+      "description": "Suppose two branches refer to the same elementary observation. The quotient assigns them one observational identity while recording how each branch uses it. The number and roles of occurrences may matter to a composite observation.\n\nThe criterion must specify which comparisons are admissible. Similar appearance, equal entropy or equal rank alone cannot establish identity.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "leibniz-transformation",
+        "identity-of-indiscernibles",
+        "relational-differentiation-hypothesis",
+        "observerse"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/leibnizian-quotient",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": null,
+      "illustration": {
+        "src": "/definition-art/diagram-leibnizian-quotient.svg",
+        "alt": "Leibnizian Quotient — Equivalent forms leads to One class.",
+        "sha256": "eb02e63a01db419e5e82af7b6d8847453cba12087a2f60057b362447c46fc626"
+      }
+    },
+    {
+      "id": "qualia-quotient",
+      "name": "Qualia Quotient",
+      "domain": "hedohedral-geometry",
+      "definition": "The quotient of Obserspace by intrinsic qualia equivalence.",
+      "description": "Formally, specify a map q from each observation to its intrinsic qualia structure, considered up to a stated equivalence such as isomorphism. The quotient identifies observations with the same experiential type and yields Qualia Space. The construction is well defined once the equivalence criterion is fixed. The Qualia Quotient may identify relationally distinct observations. An observerse’s full bulk and boundary structures remain subject to Dual Distinguishability; the quotient need not preserve all such data, nor automatically inherit the constituent order. Establishing that the discarded relations make no difference to the specified experience is an open hypothesis.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "qualia-space",
+        "obserspace",
+        "leibnizian-quotient",
+        "discernism",
+        "instancing",
+        "dual-distinguishability"
+      ],
+      "status": "Proposed construction",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/qualia-quotient",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "Intrinsic qualia equivalence (proposed)",
+        "equations": [
+          "\\mathcal O_i\\sim_Q\\mathcal O_j\\iff q(\\mathcal O_i)=q(\\mathcal O_j)",
+          "\\mathcal Q\\cong O/{\\sim_Q}"
+        ],
+        "note": "The equivalence criterion must be specified. A quotient order needs its own compatibility proof."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-qualia-quotient-qualia-20261230.svg",
+        "alt": "A candidate quotient identifies observations with equivalent intrinsic qualia; their original relations remain in Obserspace.",
+        "caption": "A candidate quotient identifies observations with equivalent intrinsic qualia; their original relations remain in Obserspace.",
+        "sha256": "b6bb219ccdf4d5c4969dc665517d40c6fb344c3ab746007b93473753d3e3a95f"
+      }
+    }
+  ]
+}
