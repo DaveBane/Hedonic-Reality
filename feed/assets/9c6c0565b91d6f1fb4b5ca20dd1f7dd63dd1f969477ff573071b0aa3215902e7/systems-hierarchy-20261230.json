@@ -1,0 +1,252 @@
+{
+  "table": [
+    [
+      "Epoch",
+      "Information",
+      "Elementary particles",
+      "Composite particles",
+      "Atoms",
+      "Chemistry",
+      "Life",
+      "Civilization",
+      "Tron"
+    ],
+    [
+      "Cosmosystem",
+      "Infoverse",
+      "Particleverse",
+      "Hadroverse",
+      "Atoverse",
+      "Moleculoverse",
+      "Bioverse",
+      "Technoverse",
+      "Tronverse"
+    ],
+    [
+      "+6",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Cosmic web",
+      "Cosmic web",
+      ""
+    ],
+    [
+      "+5",
+      "",
+      "",
+      "",
+      "",
+      "Cosmic web",
+      "Supercluster",
+      "Supercluster",
+      ""
+    ],
+    [
+      "+4",
+      "",
+      "",
+      "",
+      "Cosmic web",
+      "Supercluster",
+      "Galaxy cluster",
+      "Galaxy cluster",
+      "Cosmic web"
+    ],
+    [
+      "+3",
+      "",
+      "",
+      "",
+      "Supercluster",
+      "Galaxy",
+      "Galaxy",
+      "Galaxy",
+      "Supercluster"
+    ],
+    [
+      "+2",
+      "",
+      "",
+      "",
+      "Galaxy",
+      "Stellar system",
+      "Stellar system",
+      "Stellar system",
+      "Galaxy cluster"
+    ],
+    [
+      "+1",
+      "",
+      "",
+      "",
+      "Star or atomic cloud",
+      "Planet",
+      "Planet",
+      "Planet",
+      "Galaxy"
+    ],
+    [
+      "Metasystem",
+      "Infosphere",
+      "Particlesphere",
+      "Hadrosphere",
+      "Atosphere",
+      "Moleculosphere",
+      "Biosphere",
+      "Technosphere",
+      "Tronsphere"
+    ],
+    [
+      "−1 Primasystem",
+      "",
+      "",
+      "Composite particle",
+      "Atomic population",
+      "Chemical reservoir",
+      "Biome",
+      "Technological sector",
+      "Primary computron network"
+    ],
+    [
+      "−2 Secusystem",
+      "",
+      "",
+      "",
+      "Atom or ion",
+      "Reaction network",
+      "Species population",
+      "Regional infrastructure",
+      "Regional computron network"
+    ],
+    [
+      "−3 Tertiasystem",
+      "",
+      "",
+      "",
+      "",
+      "Molecule",
+      "Organism",
+      "Institution",
+      "Local computron lattice"
+    ],
+    [
+      "−4 Quartasystem",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Cell",
+      "Workgroup",
+      "Computron"
+    ],
+    [
+      "−5 Quintasystem",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Person",
+      "Computing module"
+    ],
+    [
+      "−6 Sextasystem",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Computing device"
+    ],
+    [
+      "Infon",
+      "Bit",
+      "Particle-state unit",
+      "Composite-state unit",
+      "Atomic-state unit",
+      "Molecular-state unit",
+      "Gene",
+      "Meme",
+      "Control record"
+    ],
+    [
+      "Infome",
+      "Information structure",
+      "Particle-state profile",
+      "Composite-state profile",
+      "Atomic-state profile",
+      "Molecular-state profile",
+      "Genome",
+      "Memome",
+      "Control model"
+    ],
+    [
+      "Physical continuation",
+      "Obserbit",
+      "Elementary particle",
+      "Elementary particle",
+      "Nucleus → nucleon → elementary particle",
+      "Atom → nucleus → nucleon → elementary particle",
+      "Biomolecule → atom → nucleus → nucleon → elementary particle",
+      "Cell → biomolecule → atom → nucleus → nucleon → elementary particle",
+      "Material component → atom → nucleus → nucleon → elementary particle"
+    ]
+  ],
+  "entries": [
+    {
+      "id": "systems-hierarchy",
+      "name": "Systems Hierarchy",
+      "definition": "A classification of systems by their position within an observerse and their role in an integrated whole.",
+      "description": "Choose an epoch and locate its metasystem. A person belongs to a workgroup within a technosphere. The planet that hosts that technosphere occupies an external level. Hosting alone does not establish coordination."
+    },
+    {
+      "id": "cosmosystem",
+      "name": "Cosmosystem",
+      "definition": "The entire observerse of an observer, classified by the highest epoch of universal evolution attained anywhere within it.",
+      "description": "An observer in a biosphere can inhabit a Technoverse if a civilization exists elsewhere in that observerse. The classification depends on what the observerse includes, even when the observer has yet to identify that civilization.\n\nThe eight classes in evolutionary order are Infoverse, Particleverse, Hadroverse, Atoverse, Moleculoverse, Bioverse, Technoverse, Tronverse. Hadroverse and Hadrosphere use hadrons as the representative composite particles."
+    },
+    {
+      "id": "system",
+      "name": "System",
+      "definition": "A whole whose constituents are organized through their relations.",
+      "description": "Systems Theory describes a system through its program and process. Its place in the Systems Hierarchy depends on which whole is under consideration."
+    },
+    {
+      "id": "infosphere",
+      "name": "Infosphere",
+      "definition": "The metasystem of the Information epoch.",
+      "description": "Its corresponding cosmosystem is the Infoverse."
+    },
+    {
+      "id": "hadrosphere",
+      "name": "Hadrosphere",
+      "definition": "The metasystem of the Composite particles epoch.",
+      "description": "Its corresponding cosmosystem is the Hadroverse."
+    },
+    {
+      "id": "quartasystem",
+      "name": "Quartasystem",
+      "definition": "The level 4 steps below a metasystem in the Systems Hierarchy.",
+      "description": "The Tron example places a computron at this level."
+    },
+    {
+      "id": "quintasystem",
+      "name": "Quintasystem",
+      "definition": "The level 5 steps below a metasystem in the Systems Hierarchy.",
+      "description": "The Tron example places a computing module at this level."
+    },
+    {
+      "id": "sextasystem",
+      "name": "Sextasystem",
+      "definition": "The level 6 steps below a metasystem in the Systems Hierarchy.",
+      "description": "The Tron example places a computing device at this level."
+    }
+  ]
+}

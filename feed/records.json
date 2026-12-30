@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Systems Hierarchy across eight epochs",
+    "summary": "Systems Theory now compares cosmosystems, external hosts, metasystems and internal ranks from Information through Tron.",
+    "route": "/wiki/systems-hierarchy",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/systems-hierarchy-20261230.json",
+    "sha256": "9c6c0565b91d6f1fb4b5ca20dd1f7dd63dd1f969477ff573071b0aa3215902e7"
+  },
+  {
+    "category": "Terms",
     "title": "Leibnizian Quotient restoration",
     "summary": "Restored the original encyclopedia wording, related links and illustration, and withdrew the proposed comparison with the Qualia Quotient.",
     "route": "/wiki/leibnizian-quotient",

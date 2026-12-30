@@ -1,6 +1,6 @@
 {
   "id": "particlesphere",
   "name": "Particlesphere",
-  "definition": "The particle-level system or layer in the proposed infosystem hierarchy.",
+  "definition": "The particle-level system or layer in the proposed Systems Hierarchy.",
   "route": "/wiki/particlesphere"
 }
