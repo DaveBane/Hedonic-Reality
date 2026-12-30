@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Obserspace illustration",
+    "summary": "Replaced the Obserspace illustration with David Banik’s supplied cosmic overview of the Realityhedron and a single observerse.",
+    "route": "/wiki/obserspace",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/definition-art/obserspace-cosmic-20261230.jpg",
+    "sha256": "7cea657d8ad6e83fd140b524c6c34a34a48269ebabc6d64496823fff00687255"
+  },
+  {
+    "category": "Terms",
     "title": "Instancing",
     "summary": "The instantiation of a mathematical structure as a relationally discernible instance.",
     "route": "/wiki/instancing",
