@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-30",
+  "terms": [
+    {
+      "id": "instancing",
+      "name": "Instancing",
+      "domain": "hedohedral-geometry",
+      "definition": "The instantiation of a mathematical structure as a relationally discernible instance.",
+      "description": "An abstract structural type can occur many times in reality. Two instances may be intrinsically isomorphic but distinguishable by the relations in which they participate. An electron type, for example, is one abstract type; physically distinguishable instances require relational differences, not arbitrary labels. The same intrinsic type with identical complete relational context does not by itself establish multiple identities under Discernism. Distinct occurrences of a single observation in different descriptions must not be confused with genuinely distinct observerses.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "discernism",
+        "identity-of-indiscernibles",
+        "leibnizian-quotient",
+        "obserspace",
+        "qualia-space",
+        "hedonic-relativity"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/instancing",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "Intrinsic type and relational identity",
+        "equations": [
+          "\\tau(I_1)=\\tau(I_2)\\quad\\not\\Rightarrow\\quad I_1=I_2"
+        ],
+        "note": "The type map τ forgets contextual relations. Equal type does not imply equal instance when a discernible relation distinguishes the two."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-instancing-qualia-20261230.svg",
+        "alt": "Identical intrinsic structures can be distinguished through their relational contexts.",
+        "caption": "Identical intrinsic structures can be distinguished through their relational contexts.",
+        "sha256": "e1339ebb3a9db72d62a395236c6252c7426568482f0ff6f15d5ed6f9d369e286"
+      }
+    },
+    {
+      "id": "hedonic-relativity",
+      "name": "Hedonic Relativity",
+      "domain": "hedohedral-geometry",
+      "definition": "The relativity of an instance’s hedonic value to the observerse in which it exists.",
+      "description": "Hedonic Relativity proposes that intrinsically identical structural instances may have different hedonic values in different observerse contexts. The valuation concerns the instance within an integrated observation, not a change to the intrinsic total hedonic value of a fixed, complete observerse. The dependence on context must be specified by a mathematical rule; an additive decomposition into independent constituent values is not assumed. The conjecture is distinct from physical relativity and does not assert that equal qualia types necessarily have different intrinsic valences.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "instancing",
+        "observerse",
+        "obserspace",
+        "qualia-space",
+        "valence",
+        "hedonic-amplitudes"
+      ],
+      "status": "Conjecture",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/hedonic-relativity",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "Context-dependent hedonic valuation (conjecture)",
+        "equations": [
+          "H(I\\mid\\mathcal O_1)\\ne H(I\\mid\\mathcal O_2)\\quad\\text{may hold}"
+        ],
+        "note": "I denotes a common intrinsic structural type, instantiated in different observations. H is the proposed value of an instance relative to its containing observerse; this expression does not assume independent additive constituent contributions."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-hedonic-relativity-qualia-20261230.svg",
+        "alt": "Illustrative relative valuations of a common structural type, not measurements or claims of additivity.",
+        "caption": "Illustrative relative valuations of a common structural type, not measurements or claims of additivity.",
+        "sha256": "dfa84616017fb0912d0bad23492d03e12232722091141d59dad9211022d2629f"
+      }
+    },
+    {
+      "id": "qualia-space",
+      "name": "Qualia Space",
+      "domain": "hedohedral-geometry",
+      "definition": "The instanceless space of intrinsically distinct qualia.",
+      "description": "Obserspace contains all relationally individuated observerses. Qualia Space instead contains experiential types considered up to equivalence of their intrinsic qualia structures, without multiplying types by their number of instances. The proposed Qualia Quotient sends each observation to its experiential type. It may identify observations distinguished in their complete relational structures, provided the differences are irrelevant to the specified qualia structure. Whether such a nontrivial quotient preserves experience, and whether Qualia Space exhausts the instanceless mathematical structure of reality or is only its experiential sector, remain research questions. This does not identify abstract mathematical types with physical occurrences.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "qualia-quotient",
+        "obserspace",
+        "observerse",
+        "instancing",
+        "discernism",
+        "consciousness",
+        "leibnizian-quotient"
+      ],
+      "status": "Proposed definition",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/qualia-space",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "Experiential types (candidate construction)",
+        "equations": [
+          "\\mathcal Q=O/{\\sim_Q}",
+          "q:O\\longrightarrow\\mathcal Q"
+        ],
+        "note": "O is the set of observerses in Obserspace. The quotient forgets multiplicity of intrinsic experiential types, not the relational individuation of the original observations."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-qualia-space-qualia-20261230.svg",
+        "alt": "In this schematic, four observations map to two intrinsic qualia types.",
+        "caption": "In this schematic, four observations map to two intrinsic qualia types.",
+        "sha256": "5822526343d4e288cfa5e05e55968da73f06c2b48dd63ad337bf48f8c179de5e"
+      }
+    },
+    {
+      "id": "qualia-quotient",
+      "name": "Qualia Quotient",
+      "domain": "hedohedral-geometry",
+      "definition": "The quotient of Obserspace by intrinsic qualia equivalence.",
+      "description": "Formally, specify a map q from each observation to its intrinsic qualia structure, considered up to a stated equivalence such as isomorphism. The quotient identifies observations with the same experiential type and yields Qualia Space. The construction is well defined once the equivalence criterion is fixed. Unlike the Leibnizian Quotient, which identifies descriptions of the same observation under complete indiscernibility, the Qualia Quotient may identify relationally distinct observations. If complete indiscernibility implies equal intrinsic qualia, the qualia equivalence is at least as coarse. An observerse’s full bulk and boundary structures remain subject to Dual Distinguishability; the quotient need not preserve all such data, nor automatically inherit the constituent order. Establishing that the discarded relations make no difference to the specified experience is an open hypothesis.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "qualia-space",
+        "obserspace",
+        "leibnizian-quotient",
+        "discernism",
+        "instancing",
+        "dual-distinguishability"
+      ],
+      "status": "Proposed construction",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/qualia-quotient",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "Intrinsic qualia equivalence (proposed)",
+        "equations": [
+          "\\mathcal O_i\\sim_Q\\mathcal O_j\\iff q(\\mathcal O_i)=q(\\mathcal O_j)",
+          "\\mathcal Q\\cong O/{\\sim_Q}",
+          "\\sim_L\\,\\subseteq\\,\\sim_Q\\quad\\text{(if full indiscernibility implies qualia equivalence)}"
+        ],
+        "note": "Use the same domain of observation representations or instances when comparing the equivalences. The complete indiscernibility relation ∼L is no coarser than ∼Q under the stated condition. A quotient order needs its own compatibility proof."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-qualia-quotient-qualia-20261230.svg",
+        "alt": "A candidate quotient identifies observations with equivalent intrinsic qualia; their original relations remain in Obserspace.",
+        "caption": "A candidate quotient identifies observations with equivalent intrinsic qualia; their original relations remain in Obserspace.",
+        "sha256": "b6bb219ccdf4d5c4969dc665517d40c6fb344c3ab746007b93473753d3e3a95f"
+      }
+    },
+    {
+      "id": "obserspace",
+      "name": "Obserspace",
+      "domain": "hedohedral-geometry",
+      "definition": "The space of all observerses, equipped with its canonical constituent inclusion order and observerse volume.",
+      "description": "Each observerse is an element of the global obserset O. Constituent inclusion specifies which observerses are constituents of others. The function Vc assigns observerse volume to each observerse. Whether comparisons by volume, assembly, abstraction and hedonic amplitude agree with inclusion is a research question.\n\nThe Obserposet–Agent Hierarchy Correspondence identifies this canonical constituent inclusion order with the global agent hierarchy in the dynamical description.\n\nThe Reality Unity Principle formulates connectivity by valid elementary transformations. Observerse Distance measures separation within shared emergent spacetimes and across different worlds in Obserspace.\n\nThe Polytopal Reality Conjecture proposes a global realization of this inclusion order as the face lattice of the Realityhedron. The volume assigned to each observerse remains an additional part of Obserspace.\n\nCould the Maxobserverse’s bulk graph recover all of Obserspace? The proposed quotient must recover every observerse and the canonical order. Recovering conscious volumes would additionally require their values or a rule deriving them.\n\nPQSH asks whether this single global order can encode quantum spacetime. Relative to a chosen observation, its lower interval describes constituents, its upper interval describes encompassing observations, and the rest are incomparable.\n\nThe proposed Qualia Quotient distinguishes the relationally individuated observations of Obserspace from the intrinsic experiential types of Qualia Space. Two distinct observations may share a qualia type if their distinguishing relations make no difference to that type. This is a further hypothesis, not an identification of the full observerses. The canonical constituent order and volume of Obserspace are retained.\n\nCausal Order compares observations by causal precedence. Entropic Order compares a specified entropy. Two observations at different times can have equal entropy. The Conscious Volume Monotonicity Conjecture asks whether a whole always has at least as much conscious volume as each of its constituents.\n\nTwo observerses of equal rank can have different horizon entropies. A common time assignment across histories requires a consistency test.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "leibnizian-polytopization-conjecture",
+        "symmetry-group-of-reality",
+        "polytopal-reality-conjecture",
+        "realityhedron",
+        "observerse-stratification",
+        "obserset",
+        "obserposet",
+        "maxobserverse",
+        "observerse-unification-hypothesis",
+        "observerse",
+        "obserbit",
+        "assembly-obserposet",
+        "observerse-assembly-conjecture",
+        "universal-observerse-conjecture",
+        "cosmic-mera",
+        "minimum-hedonic-horizon-conjecture",
+        "agent-hierarchy",
+        "obserposet-agent-hierarchy-correspondence",
+        "reality-unity-principle",
+        "observerse-distance",
+        "observerse-spacetime-emergence-hypothesis",
+        "instancing",
+        "qualia-space",
+        "qualia-quotient",
+        "hedonic-relativity",
+        "hedonic-arrow-of-time",
+        "spatiotemporal-observerse-integration",
+        "observerse-depth",
+        "horizon-entropy",
+        "superobserposet",
+        "polytopal-quantum-spacetime-hypothesis",
+        "observerse-path-integral"
+      ],
+      "status": "Proposed unified structure",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/obserspace",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "The global constituent order and conscious volume",
+        "equations": [
+          "\\boxed{\\mathfrak O=(O,\\preceq,V_c)},\\qquad V_c:O\\to\\mathbb R_{\\geq0}"
+        ],
+        "note": "O contains all observerses. The canonical order is constituent inclusion. Comparing values of Vc alone does not determine constituency."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-obserspace-qualia-20261230.svg",
+        "alt": "The canonical constituency relations belong to Obserspace; a separate qualia quotient may forget contextual distinctions.",
+        "caption": "The canonical constituency relations belong to Obserspace; a separate qualia quotient may forget contextual distinctions.",
+        "sha256": "97fcbdfff7b53a6a51d4f80789825882c112eb6f6c14a4f3b720b77eeb173b90"
+      }
+    },
+    {
+      "id": "leibnizian-quotient",
+      "name": "Leibnizian Quotient",
+      "domain": "hedohedral-geometry",
+      "definition": "The structure obtained by identifying all representations of the same observation under a specified criterion of indiscernibility.",
+      "description": "Suppose two branches refer to the same elementary observation. The quotient assigns them one observational identity while recording how each branch uses it. The number and roles of occurrences may matter to a composite observation.\n\nThe criterion must specify which comparisons are admissible. Similar appearance, equal entropy or equal rank alone cannot establish identity.\n\nThe Qualia Quotient differs in its criterion: it identifies intrinsic experiential types, potentially across genuinely distinct relational instances. The Leibnizian Quotient identifies repeated representations of one observation under the specified criterion of full discernibility and preserves distinguishing relational roles. If complete indiscernibility implies intrinsic qualia equivalence, the Qualia Quotient is at least as coarse.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "leibniz-transformation",
+        "identity-of-indiscernibles",
+        "relational-differentiation-hypothesis",
+        "observerse",
+        "qualia-quotient",
+        "qualia-space",
+        "instancing"
+      ],
+      "status": "Definition",
+      "inventionDate": null,
+      "inventionDateStatus": "Not documented",
+      "route": "/wiki/leibnizian-quotient",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": null,
+      "illustration": {
+        "src": "/definition-art/plate-leibnizian-quotient-qualia-20261230.svg",
+        "alt": "First identify repeated representations of one observation; a further proposed qualia quotient may identify distinct observations of the same experiential type.",
+        "caption": "First identify repeated representations of one observation; a further proposed qualia quotient may identify distinct observations of the same experiential type.",
+        "sha256": "b3f9556389f1a40117504f2a745c0b347be40c71c8ecfe72ca68dc76a946f236"
+      }
+    },
+    {
+      "id": "discernism",
+      "name": "Discernism",
+      "domain": "hedohedral-geometry",
+      "definition": "Every observation is relatively discernible, and observations are related through discernments.",
+      "description": "The Axiom of Discernibility expresses the principle as “Reality is the structure of observable discernments.” Discernism is one of the six principles of the Axiom of Reality.\n\nA discernment is an observable distinction between alternatives in a given observational context. The pattern of which alternatives can be distinguished, and which distinctions can be made together, gives discernments structure.\n\nAny two distinct observerses must be observably discernible. For each distinct pair, some observational context distinguishes them. This is the observerse identity criterion associated with the Axiom of Discernibility.\n\nThe proposed derivation from discernments runs from discernments to weak orders, submodularity, generalized permutohedra, Permutohedonism, and physics. Deriving a weak order on alternatives from the structure of discernments is an open step. The program asks whether each step is uniquely forced.\n\nIntegration can introduce a discernible relation even when the isolated constituents are indiscernible. A proposed example must specify which observable comparison detects that relation.\n\nIn a quantum description, discernibility may appear as different measurement-outcome probabilities. It does not require certain identification of every pair of states in a single measurement.\n\nInstancing distinguishes intrinsic structural type from relational identity. Two intrinsically isomorphic structures can be distinct instances when a relation makes them discernible. Arbitrary labels are insufficient. The Qualia Quotient may identify intrinsic experiential types while retaining distinct complete observerses in Obserspace; this does not relax the criterion of discernibility for observerse identity.",
+      "status": "Foundational philosophical proposal",
+      "related": [
+        "dual-distinguishability",
+        "relational-differentiation-hypothesis",
+        "leibniz-transformation",
+        "permutohedonism",
+        "dependencism",
+        "correlationism",
+        "observational-invariance",
+        "observerse",
+        "axiomatic-monism",
+        "identity-of-indiscernibles",
+        "axiom-of-single-flip-discernibility",
+        "hierarchical-discernibility",
+        "xor-ontology",
+        "axiom-of-reality",
+        "boundism",
+        "idealism",
+        "instancing",
+        "qualia-space",
+        "qualia-quotient",
+        "leibnizian-quotient",
+        "symmetry"
+      ],
+      "route": "/wiki/discernism",
+      "equation": null,
+      "sources": [],
+      "inventionDate": null,
+      "image": null,
+      "formulation": {
+        "label": "Discernments in an observational context",
+        "equations": [
+          "a\\sim_c b\\iff M_c(a)=M_c(b),\\qquad a\\mathrel{D_c} b\\iff M_c(a)\\ne M_c(b)",
+          "\\sim_d\\ \\subseteq\\ \\sim_c\\quad\\Longleftrightarrow\\quad \\text{the partition for }d\\text{ refines that for }c",
+          "O\\ne O'\\ \\Longrightarrow\\ \\exists c:\\ O\\mathrel{D_c} O'\\quad (O,O'\\in\\mathfrak O)"
+        ],
+        "note": "In a deterministic model, M_c is the observation map for context c. Equal outcomes give an equivalence relation and its classes form a partition. Refinement compares contextual partitions. Deriving a weak order of the alternatives and establishing the subsequent steps toward Permutohedonism remain open. The last statement requires a distinguishing observational context for each distinct pair of observerses. In a quantum model, M_c can instead specify a full measurement-outcome distribution; different distributions express discernibility without requiring perfect identification from one measurement."
+      },
+      "illustration": {
+        "src": "/definition-art/plate-discernism-qualia-20261230.svg",
+        "alt": "A difference in observable dependence can distinguish instances of the same intrinsic type.",
+        "caption": "A difference in observable dependence can distinguish instances of the same intrinsic type.",
+        "sha256": "086ad426b11c03d3c0397b8a43092d9ff1e83d9df7ffedb86ac65510728b1da9"
+      }
+    }
+  ]
+}

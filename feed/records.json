@@ -1,6 +1,76 @@
 [
   {
     "category": "Terms",
+    "title": "Instancing",
+    "summary": "The instantiation of a mathematical structure as a relationally discernible instance.",
+    "route": "/wiki/instancing",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/qualia-space-instancing-20261230.json",
+    "sha256": "5fa46bc7ad922d1f68ef6e5216386483ccd4e6e5761374283fa90e69208a2610"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonic Relativity",
+    "summary": "The relativity of an instance’s hedonic value to the observerse in which it exists.",
+    "route": "/wiki/hedonic-relativity",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/qualia-space-instancing-20261230.json",
+    "sha256": "5fa46bc7ad922d1f68ef6e5216386483ccd4e6e5761374283fa90e69208a2610"
+  },
+  {
+    "category": "Terms",
+    "title": "Qualia Space",
+    "summary": "The instanceless space of intrinsically distinct qualia.",
+    "route": "/wiki/qualia-space",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/qualia-space-instancing-20261230.json",
+    "sha256": "5fa46bc7ad922d1f68ef6e5216386483ccd4e6e5761374283fa90e69208a2610"
+  },
+  {
+    "category": "Terms",
+    "title": "Qualia Quotient",
+    "summary": "The quotient of Obserspace by intrinsic qualia equivalence.",
+    "route": "/wiki/qualia-quotient",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/qualia-space-instancing-20261230.json",
+    "sha256": "5fa46bc7ad922d1f68ef6e5216386483ccd4e6e5761374283fa90e69208a2610"
+  },
+  {
+    "category": "Terms",
+    "title": "Obserspace",
+    "summary": "The space of all observerses, equipped with its canonical constituent inclusion order and observerse volume.",
+    "route": "/wiki/obserspace",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/qualia-space-instancing-20261230.json",
+    "sha256": "5fa46bc7ad922d1f68ef6e5216386483ccd4e6e5761374283fa90e69208a2610"
+  },
+  {
+    "category": "Terms",
+    "title": "Leibnizian Quotient",
+    "summary": "The structure obtained by identifying all representations of the same observation under a specified criterion of indiscernibility.",
+    "route": "/wiki/leibnizian-quotient",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/qualia-space-instancing-20261230.json",
+    "sha256": "5fa46bc7ad922d1f68ef6e5216386483ccd4e6e5761374283fa90e69208a2610"
+  },
+  {
+    "category": "Terms",
+    "title": "Discernism",
+    "summary": "Every observation is relatively discernible, and observations are related through discernments.",
+    "route": "/wiki/discernism",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/qualia-space-instancing-20261230.json",
+    "sha256": "5fa46bc7ad922d1f68ef6e5216386483ccd4e6e5761374283fa90e69208a2610"
+  },
+  {
+    "category": "Terms",
     "title": "Infon",
     "summary": "A physical instantiation of a program component.",
     "route": "/wiki/infon",
