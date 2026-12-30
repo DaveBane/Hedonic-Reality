@@ -1,6 +1,6 @@
 {
   "id": "program-theory",
   "name": "Program Theory",
-  "definition": "The study of the encoded algorithms that describe and govern systems.",
+  "definition": "The study of programs and their physical instantiations, infomes.",
   "route": "/wiki/program-theory"
 }

@@ -1,6 +1,96 @@
 [
   {
     "category": "Terms",
+    "title": "Infon",
+    "summary": "A physical instantiation of a program component.",
+    "route": "/wiki/infon",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "Infome",
+    "summary": "A physical instantiation of a program, composed of infons.",
+    "route": "/wiki/infome",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "Compuform",
+    "summary": "A physical instantiation of a process.",
+    "route": "/wiki/compuform",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "Program–Process Duality",
+    "summary": "The proposed duality between programs and processes, physically instantiated as infomes and compuforms.",
+    "route": "/wiki/program-process-duality",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "Program Theory",
+    "summary": "The study of programs and their physical instantiations, infomes.",
+    "route": "/wiki/program-theory",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "Process Theory",
+    "summary": "The study of processes and their physical instantiations, compuforms.",
+    "route": "/wiki/process-theory",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "System Theory",
+    "summary": "The study of systems, their organization, hierarchy and evolution, including the programs that describe them and the processes that realize them.",
+    "route": "/wiki/system-theory",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "Program",
+    "summary": "An algorithm that describes a system’s organization and dynamics.",
+    "route": "/wiki/program-process-duality#program",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
+    "title": "Process",
+    "summary": "The execution of a program considered abstractly.",
+    "route": "/wiki/program-process-duality#process",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/program-process-physical-20261230.json",
+    "sha256": "b024d502caa2033b54f89ca4b59e9fc2e9080943ea262f0e2b7b75e4a6c0b12c"
+  },
+  {
+    "category": "Terms",
     "title": "Program Theory",
     "summary": "The study of the encoded algorithms that describe and govern systems.",
     "route": "/wiki/program-theory",

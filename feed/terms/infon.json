@@ -1,6 +1,6 @@
 {
   "id": "infon",
   "name": "Infon",
-  "definition": "A structure that encodes information, such as a gene or a meme.",
+  "definition": "A physical instantiation of a program component.",
   "route": "/wiki/infon"
 }

@@ -1,6 +1,6 @@
 {
   "id": "infome",
   "name": "Infome",
-  "definition": "The organized collection of infons constituting the program of a system.",
+  "definition": "A physical instantiation of a program, composed of infons.",
   "route": "/wiki/infome"
 }
