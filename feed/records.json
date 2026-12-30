@@ -1,6 +1,136 @@
 [
   {
     "category": "Terms",
+    "title": "Tron Multiverse Lands",
+    "summary": "The six principal sectors of the Tron Multiverse: Badlands, Subpercoland, Percoland, Satureland, Crystaland and Maxland.",
+    "route": "/wiki/tron-multiverse-lands",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Crystaland",
+    "summary": "A saturated region with crystalline Metatron organization.",
+    "route": "/wiki/crystaland",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Multiverse",
+    "summary": "Unified the six-land sectorization while preserving the cluster probability layers.",
+    "route": "/wiki/tron-multiverse",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Badlands",
+    "summary": "Classified nonviable regions as the first principal land.",
+    "route": "/wiki/badlands",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Subpercoland",
+    "summary": "Established Sparseland and Clusterland as subdivisions of the second principal land.",
+    "route": "/wiki/subpercoland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Percoland",
+    "summary": "Placed spanning, partially covered regions between Subpercoland and Satureland.",
+    "route": "/wiki/percoland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Satureland",
+    "summary": "Distinguished complete coverage from crystalline organization and the joint optimum.",
+    "route": "/wiki/satureland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Maxland",
+    "summary": "Preserved the joint optimum as the last principal land.",
+    "route": "/wiki/maxland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Integration Center",
+    "summary": "The center is represented by a ball proportional in volume to integrated hedonic experience.",
+    "route": "/wiki/hedonian-integration-center",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Cell",
+    "summary": "Under uniform hedonic value density, experience is proportional to cell volume.",
+    "route": "/wiki/hedonian-cell",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Hedonian Lattice",
+    "summary": "Voronoi cells have volume-proportional representative experience balls.",
+    "route": "/wiki/hedonian-lattice",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Hyperbolic Computron Lattice",
+    "summary": "Computron balls encode resource-cell volume under uniform density and condensation efficiency.",
+    "route": "/wiki/hyperbolic-computron-lattice",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
+    "title": "Voronoiism",
+    "summary": "Related the volume-weighted center geometry across Computron and Hedonian lattices.",
+    "route": "/wiki/voronoiism",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/tron-multiverse-lands-20261230.json",
+    "sha256": "041a95a7a6d0fc84539595c44b6f4ed4d96aefa3004406f88e9bdfe1f538e7f9"
+  },
+  {
+    "category": "Terms",
     "title": "Hedonic Apotheosis",
     "summary": "The attainment of the Maxobserverse through causal evolution.",
     "route": "/wiki/hedonic-apotheosis",

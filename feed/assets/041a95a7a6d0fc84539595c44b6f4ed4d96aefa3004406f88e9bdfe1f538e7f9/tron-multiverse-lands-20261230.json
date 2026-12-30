@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-30",
+  "terms": [
+    {
+      "id": "tron-multiverse-lands",
+      "name": "Tron Multiverse Lands",
+      "route": "/wiki/tron-multiverse-lands",
+      "domain": "tron-theory",
+      "definition": "The six principal sectors of the Tron Multiverse: Badlands, Subpercoland, Percoland, Satureland, Crystaland and Maxland.",
+      "description": "The sectors distinguish conditions that prevent Tron formation, allow only bounded clusters, allow spanning clusters, achieve territorial saturation, develop crystalline Metatron organization, or attain the joint optimum of Tron density and typical affectable-universe size. Sparseland and Clusterland remain subdivisions of Subpercoland; Minimal Tron Boundary and Maxpoint remain boundary and point concepts respectively.\n\nFor a mutually exclusive sector map, assign the highest applicable sector, with Maxland taking precedence over Crystaland, and Crystaland over Satureland. Saturation alone does not prove crystalline order. The precise crystallinity criterion and whether the joint optimum coincides with it are open research questions. A finite explorer can show the formation, connectivity and coverage stages without yet modeling crystallization or proving the optimum. This is a classification, not a theorem that every region passes through all six stages.",
+      "status": "Proposed Tron Multiverse sectorization",
+      "related": [
+        "tron-multiverse",
+        "tronverse-parameter-space",
+        "badlands",
+        "subpercoland",
+        "percoland",
+        "satureland",
+        "crystaland",
+        "maxland"
+      ],
+      "sources": [],
+      "inventionDate": "2026-12-30",
+      "illustration": {
+        "src": "/definition-art/plate-tron-multiverse-lands-20261230.svg",
+        "alt": "Six panels depict absent births, bounded clusters, spanning clusters, saturation, crystalline order and a joint optimum.",
+        "caption": "The six lands classify viability, connectivity, coverage, order and optimality. The panels are conceptual, not a measured phase diagram.",
+        "sha256": "31fa88bd93bc90094805214e074bff8a9131960def615c6f44080c3c33da7e3b"
+      }
+    },
+    {
+      "id": "crystaland",
+      "name": "Crystaland",
+      "route": "/wiki/crystaland",
+      "domain": "tron-theory",
+      "definition": "A saturated region of the Tron Multiverse in which Trons organize into a crystalline Metatron lattice.",
+      "description": "Crystaland distinguishes spatially ordered cooperative Metatron organization from territorial saturation alone. In a homogeneous idealization, the body-centered cubic Metatron Lattice is a candidate for the ordered arrangement; a specific lattice type is not part of the definition. The appropriate order parameter, conditions for crystalline organization, and optimality remain to be determined. In the six-land classification, Maxland takes precedence if the joint optimum also holds.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tron-multiverse-lands",
+        "tron-multiverse",
+        "satureland",
+        "metatron-lattice",
+        "voronoiism",
+        "maxland"
+      ],
+      "sources": [],
+      "inventionDate": "2026-12-30",
+      "illustration": {
+        "src": "/definition-art/plate-crystaland-20261230.svg",
+        "alt": "Two saturated fields, with irregular centers at left and an ordered lattice at right.",
+        "caption": "A planar schematic comparing ordinary saturation with crystalline Metatron order. No particular lattice type or threshold is assumed.",
+        "sha256": "a4b83eef8a0cad83c69f55ea7a0715be854ca49a18ca7592236fd5246140ef43"
+      }
+    },
+    {
+      "id": "tron-multiverse",
+      "name": "Tron Multiverse",
+      "definition": "The totality of regions of spacetime across which physical parameters vary, giving rise to different conditions for the emergence, expansion, organization and hedonic potential of Trons. The highest-scale model of Tron Theory.",
+      "description": "The model describes one spacetime. Local conditions affect where Trons can arise, how far they can expand and whether their territories connect. Each region maps to a point in Tronverse Parameter Space. The Tron Cluster Probability Field ranks the cluster sizes a randomly chosen Tron is most likely to belong to under those conditions. Regions with the same dominant size form layers on the multiverse map.\n\nThe six principal Tron Multiverse Lands are Badlands, Subpercoland, Percoland, Satureland, Crystaland and Maxland. Sparseland and Clusterland are subdivisions of Subpercoland. Crystaland adds crystalline Metatron organization to saturation; Maxland retains the joint-optimum criterion.",
+      "status": "Proposed cosmological model",
+      "route": "/wiki/tron-multiverse",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "tronverse-parameter-space",
+        "tron-cluster-probability-field",
+        "tron-fractal",
+        "tron-multiverse-lands",
+        "crystaland",
+        "metatron-lattice",
+        "computron-lattice",
+        "hedonian-lattice",
+        "tron-foam"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-tron-multiverse-20261230.svg",
+        "alt": "Six panels depict absent births, bounded clusters, spanning clusters, saturation, crystalline order and a joint optimum.",
+        "caption": "The six lands classify viability, connectivity, coverage, order and optimality. The panels are conceptual, not a measured phase diagram.",
+        "sha256": "730ccbd480f5ff65bd6682d7644535dc2901ce9ed3ee5abff53d8367ed29458a"
+      }
+    },
+    {
+      "id": "badlands",
+      "name": "Badlands",
+      "route": "/wiki/badlands",
+      "domain": "tron-theory",
+      "definition": "A region of physical-constant space in which no Trons can form.",
+      "description": "A homogeneous Badlands universe has no native Trons. In a landscape with varying constants, a Tron born elsewhere could reach a locally nonviable patch. Even a viable patch may have no births during a short observation.\n\nThe Empty Limit Surface separates Badlands from Sparseland in Tronverse Parameter Space. Approaching zero occupied volume fraction gives the Empty Tronverse Limit. For example, progressively rarer births and slower fronts in ever faster expanding space can drive the fraction toward zero. A vanishing fraction alone does not show that births are impossible. Badlands is the first of the six Tron Multiverse Lands; the viable nonsaturating nonpercolating sector is Subpercoland, including Sparseland.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tronverse-parameter-space",
+        "minimal-tron-boundary",
+        "sparseland",
+        "tron",
+        "minimal-tron-density",
+        "tron-multiverse-lands",
+        "subpercoland"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "aliases": [
+        "Badland"
+      ],
+      "illustration": {
+        "src": "/definition-art/badlands.svg",
+        "alt": "A coordinate field with many locations but no occupied sites.",
+        "sha256": "d5f8e294e6f9d956bb83a536f2bfbb3bf224965a1240c713c94c91854432749d"
+      }
+    },
+    {
+      "id": "subpercoland",
+      "name": "Subpercoland",
+      "route": "/wiki/subpercoland",
+      "domain": "tron-theory",
+      "definition": "The collective region of Sparseland and Clusterland in which Trons exist without forming a spatially unbounded connected cluster.",
+      "description": "In Sparseland at least half of the Trons are isolated. In Clusterland more than half belong to groups of two or more. Even a population made up entirely of pairs can remain in Subpercoland if the pairs stay separate.\n\nThe Tron Percolation Surface marks the transition to Percoland. In a Fractal Tronverse, Subpercoland corresponds to the subcritical regime. It is the second principal sector of the Tron Multiverse Lands, between Badlands and Percoland.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "sparseland",
+        "clusterland",
+        "percoland",
+        "tron-percolation-surface",
+        "tron-fractal",
+        "tron-cluster-probability-field",
+        "tron-multiverse-lands",
+        "badlands"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/plate-subpercoland.svg",
+        "alt": "The left sample has four isolated Trons and one pair. The right has five separate pairs. Neither spans the sample.",
+        "caption": "The left sample has four isolated Trons and one pair. The right has five separate pairs. Neither spans the sample.",
+        "sha256": "f4dd951bfa81501e6a127bfcd9b812e36802753d852d0f19a4eb811eccd33598"
+      }
+    },
+    {
+      "id": "percoland",
+      "name": "Percoland",
+      "route": "/wiki/percoland",
+      "domain": "tron-theory",
+      "definition": "The region between the Tron Percolation Surface and the Tron Saturation Surface where Tron territory percolates while some space remains unoccupied.",
+      "description": "On a finite map a connected path of reached cells links two opposite edges. The path can cross narrow connections while most of the surrounding space is still empty.\n\nIn an infinite Tronverse, a connected component extends arbitrarily far. In a Bicontinuous Tron Fractal, an unbounded path through unoccupied space also exists. Connections between territories alone do not establish cooperation between Trons. In the six-land classification Percoland follows Subpercoland and precedes Satureland; crystalline order is a further condition.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tron-percolation-surface",
+        "tron-saturation-surface",
+        "tron-fractal",
+        "clusterland",
+        "satureland",
+        "tron-supercriticality",
+        "subpercoland",
+        "tron-multiverse-lands"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/percoland.svg",
+        "alt": "A chain of overlapping domains reaches from the left edge of the reference region to the right edge.",
+        "sha256": "842e57e0d1cd39770e9a30dead514f747782932aaefe5d71cfedb9cef625c3b8"
+      }
+    },
+    {
+      "id": "satureland",
+      "name": "Satureland",
+      "route": "/wiki/satureland",
+      "domain": "tron-theory",
+      "definition": "A region where the union of Tron domains saturates the reference space.",
+      "description": "Every location in the reference space must be reached by at least one Tron. If even one location is unreached, the space is not saturated. Overlap does not compensate for an unreached location.\n\nThe Tron Saturation Surface separates Percoland from Satureland. In an asymptotic phase map, saturation by volume means the occupied fraction tends to one. Complete coverage as defined here also excludes any remaining set of zero volume. In the six-land sector map, Satureland denotes saturation without the further conditions classifying a region as Crystaland or Maxland.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tron-saturation-surface",
+        "tronverse-saturation",
+        "percoland",
+        "tron-scale-inflection-density",
+        "maxland",
+        "tron-habitability",
+        "crystaland",
+        "tron-multiverse-lands"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/satureland.svg",
+        "alt": "Interlocking domains cover a bounded reference area without gaps.",
+        "sha256": "9fffb822953902a0a9d213bbd1dfa9453802f481369d5651acbc91fe651e79f2"
+      }
+    },
+    {
+      "id": "maxland",
+      "name": "Maxland",
+      "route": "/wiki/maxland",
+      "domain": "tron-theory",
+      "definition": "An extended region of physical-constant space where both Tron density and typical affectable-universe size attain their greatest values.",
+      "description": "Compare like regions at the same epoch, with the same sampling procedure. Full territorial coverage can occur at several settings even if their densities and typical reaches differ. Whether a whole region shares the two maxima remains open. Maxland is the final sector of the Tron Multiverse Lands. Whether this optimum also necessarily exhibits the crystalline organization of Crystaland remains open.",
+      "status": "Hypothesized joint optimum",
+      "related": [
+        "maxpoint",
+        "satureland",
+        "maxtron",
+        "tron-scale-density-hypothesis",
+        "maximal-tron-density",
+        "crystaland",
+        "tron-multiverse-lands"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/maxland.svg",
+        "alt": "Two contours share an extended filled plateau in parameter space.",
+        "sha256": "30684d021c17c5614b68bf3f40fbdf9ed05d9cfdc9a39c3151f498b1795c586b"
+      }
+    },
+    {
+      "id": "hedonian-integration-center",
+      "name": "Hedonian Integration Center",
+      "definition": "The point or region of a Hedonian Brain at which conscious integration is maximal.",
+      "description": "The proposed model uses this center to assign nearby computational resources to a mind. It requires a measure of integration and a rule for resolving tied maxima. A unique localized maximum is conjectural.\n\nIn the volume-weighted Hedonian Lattice model, represent the integration center by a ball whose volume is proportional to the Hedonian's hedonic experience. If equal-volume resources yield equal experience, the ball volume is proportional to its Hedonian Cell volume. The ball depicts integrated experience, not a claim that consciousness is physically confined to a small sphere.",
+      "status": "Hypothetical feature",
+      "route": "/wiki/hedonian-integration-center",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "hedonian-cell",
+        "hedonian-brain",
+        "hedonian-lattice",
+        "voronoiism"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-hedonian-integration-center-20261230.svg",
+        "alt": "Two Voronoi cells in a bounded equal-depth slice have volumes V and 2V; their representative experience balls have volumes E and 2E.",
+        "caption": "The center locates maximal integration; the ball represents integrated hedonic experience, not a physically localized conscious volume.",
+        "sha256": "5b37cc725e7b98d77a54cf62b8bcb097670d6c6423762fbffabd8cd0f7d42859"
+      }
+    },
+    {
+      "id": "hedonian-cell",
+      "name": "Hedonian Cell",
+      "definition": "A unit of hedonium or computronium that contains a Hedonian.",
+      "description": "Hedotron is an alternative name.\n\nUnder the Hedonian Voronoi Hypothesis, the cell consists of the computronium assigned to one Hedonian Integration Center by minimum communication cost. In the volume-proportional model, the Hedonian’s hedonic experience is proportional to the cell volume when value density is uniform. The center ball represents that experience, so its volume scales with the cell volume and its Euclidean radius scales with the cube root. A nonuniform value density instead requires integrating local value over the cell.",
+      "route": "/wiki/hedonian-cell",
+      "domain": "tron-theory",
+      "status": "Research terminology",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "hedonian",
+        "hedonia",
+        "hedonic-value",
+        "hedonian-lattice",
+        "hedonian-integration-center"
+      ],
+      "aliases": [
+        "Hedotron"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-hedonian-cell-20261230.svg",
+        "alt": "Two Voronoi cells in a bounded equal-depth slice have volumes V and 2V; their representative experience balls have volumes E and 2E.",
+        "caption": "In the uniform-density model, a cell with twice the resource volume supports twice the hedonic experience; the center ball has twice the volume.",
+        "sha256": "ea0547e78265997d17792d0bda311a7b052169783712979d664a6596c9c8bdaa"
+      }
+    },
+    {
+      "id": "hedonian-lattice",
+      "name": "Hedonian Lattice",
+      "definition": "An ordered spatial arrangement of Hedonians within or across computrons, proposed to form a Voronoi tessellation generated by Hedonian Integration Centers, with each Voronoi cell constituting an individual Hedonian Cell.",
+      "description": "The Hedonian Voronoi Hypothesis proposes that assigning each unit of computronium to the integration center it can serve at least cost maximizes hedonic value. Equal demands may favor regular cells. Different resource requirements may favor weighted cells.\n\nRepresent each integration center by a ball proportional in volume to the experience of the Hedonian supported by its cell. With uniform hedonic value density, ball volume is proportional to cell volume and its Euclidean radius scales as the cube root of cell volume. This is the Hedonian-scale analogue of the volume-proportional Computron balls of the Hyperbolic Computron Lattice.",
+      "status": "Hypothesis",
+      "route": "/wiki/hedonian-lattice",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "hedonian-cell",
+        "hedonian-brain",
+        "hedonian-integration-center",
+        "voronoiism"
+      ],
+      "aliases": [
+        "Hedonian Voronoi Lattice"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-hedonian-lattice-20261230.svg",
+        "alt": "Two Voronoi cells in a bounded equal-depth slice have volumes V and 2V; their representative experience balls have volumes E and 2E.",
+        "caption": "A bounded two-site Voronoi example with increasing cell and representative ball volume. Equal depth makes the resource volumes proportional to the depicted areas.",
+        "sha256": "368c835758ad64b58226c26a1674a87e42a2cac77c05b147bf23d36ea0c4bc4c"
+      }
+    },
+    {
+      "id": "hyperbolic-computron-lattice",
+      "name": "Hyperbolic Computron Lattice",
+      "route": "/wiki/hyperbolic-computron-lattice",
+      "domain": "tron-theory",
+      "definition": "A computron network whose sites or communication links are organized according to a geometry of negative curvature.",
+      "description": "The linked explorer places computrons on a finite patch of a regular hyperbolic honeycomb. The displayed metric gives its distance convention in unit-ball coordinates x. In the textbook’s network interpretation, hyperbolicity can instead describe effective communication paths. Physical signal delays still depend on the spacetime embedding.\n\nConsider two neighboring sites in a lattice constructed for maximal condensation. If their matter could be gathered at a single site, the optimal construction would already have done so. The two computrons remain separate because their combined matter exceeds what can be brought together. This isolation follows from the collection constraints and still allows the computrons to exchange signals.\n\nIn the volume-proportional Voronoi model, each lattice site is a Computron ball whose volume is proportional to the physical resource volume of its associated cell when density and condensation efficiency are uniform. In a Euclidean physical ball representation, radius is proportional to the cube root of assigned cell volume; the hyperbolic drawing metric may compress the apparent size separately. The Hedonian Lattice repeats the same geometric motif at the scale of experience.\n\nFor an isolated Tron, the proposed optimum partitions resources by hyperbolic distance to the computron sites. Uniqueness under the hedonic objective remains open.\n\nThe Central Computron lies at the Tron’s center. For Solotrons that have reached maximal scale, Tron Theory proposes that physical Computron size decreases outward and that expansion ends at a common Mincomputron size. This would give equal sizes at their boundaries. In a lattice with discrete layers, stopping when the next layer would be too small can instead leave the final layer above the minimum. Exact equality requires the boundary to attain the common size.",
+      "status": "Proposed computational architecture with an illustrative simulation",
+      "related": [
+        "computron",
+        "metatron",
+        "metatron-lattice",
+        "computron-spin-lattice",
+        "computron-lattice",
+        "voronoiism",
+        "computron-network-model",
+        "tron-front",
+        "tron-orientation",
+        "troncone-computron-function",
+        "hedonian-lattice"
+      ],
+      "sources": [
+        {
+          "sourceId": "tron-theory-textbook",
+          "location": "PDF pp. 41–42, §14.2"
+        }
+      ],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/plate-hyperbolic-computron-lattice-20261230.svg",
+        "alt": "A Poincaré disk of sites and cells beside a separate physical-ball legend showing resource volumes V, 2V and 4V.",
+        "caption": "Hyperbolic projection compresses equal hyperbolic cells near the rim; separately, Computron ball volume can encode assigned physical resource volume under uniform density.",
+        "sha256": "742e892713d05495974293d038ec8690c4ac9f3cafdf37938b18c713adfaa31a"
+      }
+    },
+    {
+      "id": "voronoiism",
+      "name": "Voronoiism",
+      "definition": "The conjecture that maximizing value universally generates Voronoi geometry.",
+      "description": "In Tron Theory, the Metatron Lattice partitions territory among Trons. Within a Tron, the Computron Lattice allocates resources among computrons. Within a computron, the Hedonian Lattice can partition computronium among Hedonians. At each scale, a resource belongs to the center that can serve it at the lowest cost. Ties mark boundaries.\n\nWhen each cell is subdivided by the same allocation rule, the result is a hierarchical Voronoi tessellation. The centers, distances and costs can differ at each level. Recurrence of the rule alone does not establish fractal self-similarity.\n\nThe centers can be represented by balls whose volumes scale with the resources or hedonic experience of their cells. At Computron scale the ball volume is proportional to its assigned cell volume under a uniform condensation model. At Hedonian scale the ball at the Hedonian Integration Center represents the experience supported by the cell; under uniform hedonic value density the experience is proportional to the cell volume. In three-dimensional Euclidean ball representations, the radius scales as the cube root of the represented volume. The balls need not change the nearest-center rule; their size is an additional visual or physical model quantity, not automatically a power-diagram weight.\n\nTo test the conjecture, specify the centers and the cost of transport or communication independently of the observed partition. Then compare the predicted cells with the allocation that maximizes Total Hedonic Value.",
+      "status": "Conjecture",
+      "route": "/wiki/voronoiism",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "metatron-lattice",
+        "computron-lattice",
+        "hedonian-lattice",
+        "tron-foam"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-voronoiism-20261230.svg",
+        "alt": "Two levels of Voronoi cells both use center balls with volumes proportional to their cell quantities.",
+        "caption": "The Computron and Hedonian lattices share a geometric representation of uniform-density cell allocations; the rule does not establish exact fractal self-similarity.",
+        "sha256": "bb89a2202921879acba1b44de10adfe07040179cb6e7995b4b2ce935ed95900c"
+      }
+    }
+  ]
+}
