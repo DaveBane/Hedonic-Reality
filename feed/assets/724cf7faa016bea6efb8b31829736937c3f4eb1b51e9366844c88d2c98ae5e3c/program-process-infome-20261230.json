@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-30",
+  "terms": [
+    {
+      "id": "program-theory",
+      "name": "Program Theory",
+      "definition": "The study of the encoded algorithms that describe and govern systems.",
+      "description": "Within System Theory, an infome is the collection of infons constituting a system’s program. Programs can be embodied in a distributed physical architecture or in a separate information-bearing structure. A program describes what may be executed; Process Theory studies its realization. The possibility that every physical system has such an encoded program is a conjecture, not an established fact.",
+      "status": "Hedonic Reality research framework",
+      "route": "/wiki/program-theory",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "system-theory",
+        "process-theory",
+        "program-process-duality",
+        "infome",
+        "infon",
+        "computational-taxonomics",
+        "metasystem",
+        "hedonic-universal-evolution",
+        "tronpotence"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-program-theory-ppd-20261230.svg",
+        "alt": "A program describes how a system may execute; specific inputs and conditions determine the realized process.",
+        "caption": "A program describes how a system may execute; specific inputs and conditions determine the realized process.",
+        "sha256": "65acb6d5ae841ed475ca1cbacf84ed67a09deb935ce8d8df5287811cc9fbc9e9"
+      }
+    },
+    {
+      "id": "process-theory",
+      "name": "Process Theory",
+      "definition": "The study of the realized executions of system programs.",
+      "description": "A process is a physical realization of a program. Its trajectory can depend on initial conditions, resources and stochastic transitions. Program–Process Duality relates these descriptions; the two aspects need not occupy distinct physical substrates. This is the application of the standard program/process distinction to system evolution.",
+      "status": "Hedonic Reality research framework",
+      "route": "/wiki/process-theory",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "system-theory",
+        "program-theory",
+        "program-process-duality",
+        "computational-taxonomics",
+        "hedonic-universal-evolution",
+        "metasystem",
+        "tronpotence"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-process-theory-ppd-20261230.svg",
+        "alt": "A program is realized by a process that evolves through successive states under its rules and inputs.",
+        "caption": "A program is realized by a process that evolves through successive states under its rules and inputs.",
+        "sha256": "9e8c050baf2c771e49d0b94530f924ad3dc199a61280fbea4e3a83b01df93e12"
+      }
+    },
+    {
+      "id": "program-process-duality",
+      "name": "Program–Process Duality",
+      "definition": "The proposed duality between encoded programs and the processes that realize them.",
+      "description": "System = Program + Process expresses two aspects of a single system. Translation may be stochastic: P(process | program) specifies possible executions, and P(program | process) specifies candidate programs given an execution in a specified model. The conjecture is that each direction has a unique most probable counterpart, its canonical dual. A deterministic idealized Tron may approach deterministic program-to-process translation. Unique conditional modes do not imply mutually inverse maps; that stronger property would need to be shown. The universal physical instantiation of an infome and its execution remains a hypothesis.",
+      "status": "Hypothesis",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/program-process-duality",
+      "domain": "hedodynamics",
+      "sources": [],
+      "related": [
+        "system-theory",
+        "program-theory",
+        "process-theory",
+        "infome",
+        "universal-infome",
+        "metasystem",
+        "hedonic-universal-evolution",
+        "tronpotence"
+      ],
+      "aliases": [
+        "PPD"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-program-process-duality-ppd-20261230.svg",
+        "alt": "A joint model gives a conditional translation in each direction. The conjecture is a unique most probable counterpart in each direction, not necessarily a bijection.",
+        "caption": "A joint model gives a conditional translation in each direction. The conjecture is a unique most probable counterpart in each direction, not necessarily a bijection.",
+        "sha256": "e2f1a3e6d08d18279d8d372aeb42fe5fb86ef1e875f9467602f31914ef7fbd1f"
+      }
+    },
+    {
+      "id": "universal-infome",
+      "name": "Universal Infome",
+      "definition": "The conjectured maximally compressed generative description of all infomes in reality.",
+      "description": "The Language of Reality supplies a candidate universal mathematical language for expressing it; the Algorithm of Reality supplies the proposed dynamical rule. A formal model must specify the description language, reconstruction criterion, and whether program descriptions may share structure. Minimal description length does not alone imply a unique minimum or efficient construction. The proposal is independent of any particular geometry of reality.",
+      "status": "Hypothesis",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/universal-infome",
+      "domain": "hedodynamics",
+      "sources": [],
+      "related": [
+        "infome",
+        "language-of-reality",
+        "algorithm-of-reality",
+        "program-theory",
+        "metasystem",
+        "hedonic-universal-evolution",
+        "tronpotence"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-universal-infome-ppd-20261230.svg",
+        "alt": "A single shared generative description would reconstruct all individual infomes in a specified language.",
+        "caption": "A single shared generative description would reconstruct all individual infomes in a specified language.",
+        "sha256": "a2cd76804b84c2dd6fa8434fadf8e6ce9626c37d4bc4df0ab556ecbe168dcd58"
+      }
+    },
+    {
+      "id": "compuform",
+      "name": "Compuform",
+      "definition": "To convert matter into computronium.",
+      "description": "Established transhumanist terminology, attributed to Charlie Stross in the historical glossary tradition and recorded in Orion’s Arm. In Tron Theory, compuforming is the conversion of assimilated matter into computational substrate. It is distinct from the physical execution of an algorithm and from conversion into other kinds of tronium. The application here was discussed on December 30, 2026.",
+      "status": "Established terminology from another source",
+      "route": "/wiki/compuform",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "computronium",
+        "tron",
+        "tronium",
+        "computron-formation",
+        "xtron",
+        "tron-metabolism",
+        "computron",
+        "hedonia"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-compuform-ppd-20261230.svg",
+        "alt": "Compuforming converts matter into computronium; the diagram is conceptual and specifies no physical conversion method.",
+        "caption": "Compuforming converts matter into computronium; the diagram is conceptual and specifies no physical conversion method.",
+        "sha256": "788c6813a1e12e11f9d8dcb18c46a387f74a280342364814b197d24079e365bd"
+      }
+    },
+    {
+      "id": "system-theory",
+      "name": "System Theory",
+      "definition": "The study of systems, their organization, hierarchy and evolution, including the programs that describe them and the processes that realize them.",
+      "description": "In Hedonic Reality, System Theory is an abstraction within Hedonic Universal Evolution. Program Theory and Process Theory describe its complementary aspects, connected by Program–Process Duality. System = Program + Process denotes these two aspects of a single system, not disjoint physical parts. The infome is the organized collection of its infons. The ranks of the system hierarchy have corresponding infome ranks: Cosmosystem → Cosmoinfome; Metasystem → Metainfome; Primasystem → Primainfome; Secosystem (Secusystem) → Secuinfome; Terasystem (Tertiasystem) → Tertiainfome; Quartasystem → Quartainfome; Quintasystem → Quintainfome; Sextasystem → Sextainfome. The Cosmosystem is the entire observer-relative domain; the Metasystem is its highest integrated organizational system at the relevant evolutionary level. The lower ranks are relative to that metasystem. Organizational levels and external cosmic embedding need not be symmetric. The terminology is a proposed application of general system theory.",
+      "status": "Hedonic Reality research framework",
+      "route": "/wiki/system-theory",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "program-theory",
+        "process-theory",
+        "program-process-duality",
+        "infome",
+        "computational-taxonomics",
+        "hedonic-universal-evolution",
+        "metasystem",
+        "tronpotence"
+      ],
+      "aliases": [
+        "Infosystem Theory Hierarchy"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-system-theory-ppd-20261230.svg",
+        "alt": "Every proposed system rank has a corresponding infome rank. These are organization levels, not necessarily symmetric embedding levels.",
+        "caption": "Every proposed system rank has a corresponding infome rank. These are organization levels, not necessarily symmetric embedding levels.",
+        "sha256": "c0073d0bcbcade548ae482f92c62b5370db8941048798105cf455e9689047cf8"
+      }
+    },
+    {
+      "id": "infon",
+      "name": "Infon",
+      "definition": "A structure that encodes information, such as a gene or a meme.",
+      "description": "Infons are the information-encoding constituents of an infome. An infon is not a unit of measurement: one gene may encode many bits while constituting one infon. Different evolutionary levels use different kinds of infons. Altons are things or events that alter them.",
+      "route": "/wiki/infon",
+      "domain": "hedodynamics",
+      "status": "Research terminology",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "alton",
+        "infogenesis",
+        "infotermination",
+        "infome",
+        "metasystem",
+        "hedonic-universal-evolution",
+        "tronpotence"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-infon-ppd-20261230.svg",
+        "alt": "One infon can encode many bits. An infon is a structure, not a unit of information quantity.",
+        "caption": "One infon can encode many bits. An infon is a structure, not a unit of information quantity.",
+        "sha256": "70da18640c387d57c41d7f5b56d1c7ef3ef3414bd31dd5d329ad116d295fd15f"
+      }
+    },
+    {
+      "id": "infome",
+      "name": "Infome",
+      "definition": "The organized collection of infons constituting the program of a system.",
+      "description": "An infome encodes a generative description of a system’s organization. A genome describes the development of an organism; a memeplex describes aspects of an organization’s structure and behavior. These descriptions rely on interpretation, resources, and environmental conditions; execution may be stochastic. An infome may approximate the most compressed description of its system. The proposed system–infome taxonomy is recursive at each organizational rank. A minimal mathematical description exists for a finite encodable object once a language is specified, but physical instantiation, substantial compression and uniqueness are additional research questions.",
+      "status": "Definition within Hedonic Reality",
+      "route": "/wiki/infome",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "infon",
+        "system-theory",
+        "program-theory",
+        "program-process-duality",
+        "universal-infome",
+        "metasystem",
+        "hedonic-universal-evolution",
+        "tronpotence"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-infome-ppd-20261230.svg",
+        "alt": "An infome collects information-bearing structures into an organized generative description.",
+        "caption": "An infome collects information-bearing structures into an organized generative description.",
+        "sha256": "c37485d43ca238da2e09206a866df15d2e8530e962a537915101a7a81fa7eee7"
+      }
+    },
+    {
+      "id": "computational-taxonomics",
+      "name": "Computational Taxonomics",
+      "definition": "The classification of agents by computational capability using the Chomsky hierarchy.",
+      "description": "Specify the controller, memory, and family of inputs before assigning an agent to a class. The classification describes the computational model or scalable family used to represent the agent.\n\nThe proposed mapping is Bit and Particle to Finient, Molecule to Stackient, Life to Lineant, and Civilization to Sapient. The Bit level is represented by an elementary finite-state agent in this model. The Particle level allows finite-state agents with constituent agents. Each proposed transition must be supported by a model showing how the required memory and control arise at that level.\n\nSystem Theory additionally separates the classification of the encoded program from that of the realized process. Program and Process Theory may distinguish expressivity, computational capability and algorithmic efficiency; these are related but not identical. The existing stage mapping remains a hypothesis.",
+      "status": "Proposed application and evolutionary mapping",
+      "route": "/wiki/computational-taxonomics",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "chomsky-hierarchy",
+        "agent-hierarchy",
+        "hedonic-universal-evolution",
+        "obserbit",
+        "metasystem",
+        "tronpotence",
+        "finient",
+        "stackient",
+        "lineant",
+        "sapient",
+        "transapient",
+        "computability-efficiency-ascent-hypothesis",
+        "hedonic-algorithmic-efficiency-class",
+        "system-theory",
+        "program-theory",
+        "process-theory",
+        "program-process-duality"
+      ],
+      "aliases": [
+        "Computational Hierarchy"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-computational-taxonomics.svg",
+        "alt": "Language classes paired with their standard recognizing machines.",
+        "caption": "Each row links a class of languages with a machine model that recognizes it. The last row denotes recursively enumerable languages.",
+        "sha256": "9521e3c807625d1d42ddb86446fd34c2d01d43f608dffc64fd0e5d71b83a4498"
+      }
+    },
+    {
+      "id": "hedonic-universal-evolution",
+      "name": "Hedonic Universal Evolution",
+      "domain": "hedodynamics",
+      "definition": "In David Banik’s current proposal, universal evolution is the evolution of the observerse itself through hedonic amplitudes, with combinatorial coarsening of its foundational quantum matroid producing a developing bulk hierarchy.",
+      "description": "The MERA-like coarse-graining network organizes the observerse’s bulk. The proposed evolutionary direction is toward a deeper bulk and more pleasant experience. This process can also be described as combinatorial observerse evolution. Program evolution, hedonic gradient ascent and the HAE envelope are intended effective descriptions; Tron Theory describes the proposed limiting regime. Their derivations remain research tasks, and the hedonic interpretation requires experience. The manuscript references below document earlier formulations; the current model is David Banik’s November 7, 2026 clarification. In the distinct system-theoretic abstraction, evolution occurs through changes in infomes and the processes that realize them. Program Theory, Process Theory, Program–Process Duality and Computational Taxonomics describe this effective hierarchy; their universal applicability is a research question.\n\nThe Computability–Efficiency Ascent Hypothesis asks whether gains in computational generality typically precede gains in algorithmic efficiency. Its hedonic interpretation asks whether capacity and efficiency follow the same sequence.",
+      "equation": null,
+      "sources": [
+        {
+          "sourceId": "quantum-hedodynamics",
+          "location": "Section 6"
+        },
+        {
+          "sourceId": "hedonic-reality-textbook",
+          "location": "PDF pp. 56–57"
+        }
+      ],
+      "related": [
+        "hedodynamics",
+        "hedonic-envelope",
+        "tron-theory",
+        "metaspace",
+        "tron-attractor",
+        "cosmic-mera",
+        "game-theory-of-reality",
+        "cosmic-chirality-cascade",
+        "computability-efficiency-ascent-hypothesis",
+        "hedonic-computationalism",
+        "hedonic-universal-evolution-distribution",
+        "tron-convergence",
+        "computational-taxonomics",
+        "system-theory",
+        "program-theory",
+        "process-theory",
+        "program-process-duality",
+        "infome"
+      ],
+      "status": "Proposed foundational dynamics and effective descriptions",
+      "inventionDate": null,
+      "inventionDateStatus": "Not established by the inspected manuscripts",
+      "route": "/wiki/hedonic-universal-evolution",
+      "image": null,
+      "imageHint": "Cosmic system diagram",
+      "illustration": {
+        "src": "/definition-art/hedonic-universal-evolution.svg",
+        "alt": "Rising paths step from lower output curves to higher efficiency classes.",
+        "sha256": "602eecbc0297ca18425ced2d87870bccc9482075d5e24b6f4dbf4d3e0b987750"
+      }
+    },
+    {
+      "id": "language-of-reality",
+      "name": "The Language of Reality",
+      "definition": "The proposed canonical language for expressing mathematical structures, computations, and propositions.",
+      "description": "A language specifies what can be expressed; the Universal Formal System also specifies axioms and rules of inference. Describing a mathematical structure need not mean computing every fact about it.\n\nThe Universal Infome would be expressed in the Language of Reality. Its proposed maximal compression depends on specifying a canonical encoding language and what constitutes equivalent generative descriptions.",
+      "status": "Proposed definition within Hedonic Reality",
+      "route": "/wiki/language-of-reality",
+      "domain": "hedonic-reality",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "universal-formal-system",
+        "language-of-reality-hypothesis",
+        "language-of-reality-convergence-hypothesis",
+        "hedonic-reality",
+        "hedonic-realism",
+        "tronism",
+        "universal-infome",
+        "algorithm-of-reality"
+      ],
+      "illustration": {
+        "src": "/definition-art/diagram-language-of-reality.svg",
+        "alt": "The Language of Reality — Mathematical forms linked with Canonical language.",
+        "sha256": "59c0b5e280c5a361b3ddb920883a6efb913988a7d1c85ddd78a9b7e77926029d"
+      }
+    },
+    {
+      "id": "algorithm-of-reality",
+      "name": "The Algorithm of Reality",
+      "definition": "The hypothesized single algorithm that generates the possible states of reality, governs their transitions, and gives rise to the Universal Hedonic Algorithm at each hedonic level.",
+      "description": "Its proposed canonical expression is in the Language of Reality. In the timeless observerse picture, the algorithm specifies the structure and its transitions without an external clock.\n\nThe Universal Infome is the conjectured maximally compressed generative description of all system infomes. It describes the program, whereas the Algorithm of Reality specifies the underlying computational rule. Their relationship and the feasibility of a single optimal description remain to be established.",
+      "status": "Hypothesis",
+      "route": "/wiki/algorithm-of-reality",
+      "domain": "hedodynamics",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "language-of-reality",
+        "universal-formal-system",
+        "universal-hedonic-algorithm",
+        "hedonic-algorithmic-universality-conjecture",
+        "hedonic-reality",
+        "observerse",
+        "cosmic-hedonic-field-theory",
+        "tron-theory",
+        "universal-infome"
+      ],
+      "illustration": {
+        "src": "/definition-art/algorithm-of-reality.svg",
+        "alt": "One hypothesized rule specifies a timeless network of state transitions and gives rise to the family of algorithms for hedonic levels.",
+        "sha256": "30a24f37a75cefc6ff7561b4cb31d25d8797882078ab48421cc8c0bb80b78cba"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "cosmoinfome",
+      "title": "Cosmoinfome",
+      "text": "The infome of the Cosmosystem.",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#cosmoinfome",
+      "illustration": {
+        "src": "/definition-art/plate-cosmoinfome-ppd-20261230.svg",
+        "alt": "The Cosmoinfome encodes the organization of the Cosmosystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Cosmoinfome encodes the organization of the Cosmosystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "2bc6f1b1399ab4668c932cd810de5b7bb4b0596fbc77b23c7dc5b964a5ec650e"
+      }
+    },
+    {
+      "id": "metainfome",
+      "title": "Metainfome",
+      "text": "The infome of the Metasystem.",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#metainfome",
+      "illustration": {
+        "src": "/definition-art/plate-metainfome-ppd-20261230.svg",
+        "alt": "The Metainfome encodes the organization of the Metasystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Metainfome encodes the organization of the Metasystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "669c3e4ae43e3dbd853acb6e2aba46e2fe310d58ee5b63c149a16ceaeff986f1"
+      }
+    },
+    {
+      "id": "primainfome",
+      "title": "Primainfome",
+      "text": "The infome of the Primasystem.",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#primainfome",
+      "illustration": {
+        "src": "/definition-art/plate-primainfome-ppd-20261230.svg",
+        "alt": "The Primainfome encodes the organization of the Primasystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Primainfome encodes the organization of the Primasystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "ef1dd94b31fb85d53028cf237184715947fb6215cf0421e700eaf7c0c835c44a"
+      }
+    },
+    {
+      "id": "secuinfome",
+      "title": "Secuinfome",
+      "text": "The infome of the Secosystem (Secusystem).",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#secuinfome",
+      "illustration": {
+        "src": "/definition-art/plate-secuinfome-ppd-20261230.svg",
+        "alt": "The Secuinfome encodes the organization of the Secosystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Secuinfome encodes the organization of the Secosystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "f52daa53cde71ca9a7f6d81f9eaa88cd9ebff48ac5c0f087f4c30fa5ad227a72"
+      }
+    },
+    {
+      "id": "tertiainfome",
+      "title": "Tertiainfome",
+      "text": "The infome of the Terasystem (Tertiasystem).",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#tertiainfome",
+      "illustration": {
+        "src": "/definition-art/plate-tertiainfome-ppd-20261230.svg",
+        "alt": "The Tertiainfome encodes the organization of the Terasystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Tertiainfome encodes the organization of the Terasystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "e82e5717599e000b665e872b01d03c8467b1d4d04874b1d1922ef8c7d5a09074"
+      }
+    },
+    {
+      "id": "quartainfome",
+      "title": "Quartainfome",
+      "text": "The infome of the Quartasystem.",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#quartainfome",
+      "illustration": {
+        "src": "/definition-art/plate-quartainfome-ppd-20261230.svg",
+        "alt": "The Quartainfome encodes the organization of the Quartasystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Quartainfome encodes the organization of the Quartasystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "251b679f66967b294802b6ae40351f46204e61c9c031b4848cf607921e06db62"
+      }
+    },
+    {
+      "id": "quintainfome",
+      "title": "Quintainfome",
+      "text": "The infome of the Quintasystem.",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#quintainfome",
+      "illustration": {
+        "src": "/definition-art/plate-quintainfome-ppd-20261230.svg",
+        "alt": "The Quintainfome encodes the organization of the Quintasystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Quintainfome encodes the organization of the Quintasystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "de120b01b682f492ef6a3346447f3dd8a9a46a23b45a688a30e81bb7a6fcc00d"
+      }
+    },
+    {
+      "id": "sextainfome",
+      "title": "Sextainfome",
+      "text": "The infome of the Sextasystem.",
+      "equations": [],
+      "note": "Rank names in the proposed paired taxonomy. The infome describes the organization of the corresponding system.",
+      "parent": "infome",
+      "route": "/wiki/infome#sextainfome",
+      "illustration": {
+        "src": "/definition-art/plate-sextainfome-ppd-20261230.svg",
+        "alt": "The Sextainfome encodes the organization of the Sextasystem. Highlighted in the paired rank taxonomy.",
+        "caption": "The Sextainfome encodes the organization of the Sextasystem. Highlighted in the paired rank taxonomy.",
+        "sha256": "258c37ca1b8cbc4e899e6601e23ece96ad233c047392273e2cc5d96b930f97d2"
+      }
+    },
+    {
+      "id": "program",
+      "title": "Program",
+      "text": "An encoded algorithm that describes a system’s organization and dynamics.",
+      "equations": [],
+      "note": "The program can be embodied directly in the system’s physical structure.",
+      "parent": "program-process-duality",
+      "route": "/wiki/program-process-duality#program",
+      "illustration": {
+        "src": "/definition-art/plate-program-ppd-20261230.svg",
+        "alt": "The program is an encoded generative description; its execution is a distinct mathematical aspect.",
+        "caption": "The program is an encoded generative description; its execution is a distinct mathematical aspect.",
+        "sha256": "812aa743431dc2f27dcd47d596aab00216f7171c0bc0a8dfccc3e7064a3ece50"
+      }
+    },
+    {
+      "id": "process",
+      "title": "Process",
+      "text": "The realized execution of a program.",
+      "equations": [],
+      "note": "Inputs, initial conditions and stochastic transitions can affect execution.",
+      "parent": "program-process-duality",
+      "route": "/wiki/program-process-duality#process",
+      "illustration": {
+        "src": "/definition-art/plate-process-ppd-20261230.svg",
+        "alt": "The process is the realized trajectory of an algorithm through states, possibly with stochastic transitions.",
+        "caption": "The process is the realized trajectory of an algorithm through states, possibly with stochastic transitions.",
+        "sha256": "62a274f5d75b27bebf4e21b57c37bb89148a169ae82157b4b97feb7611c04205"
+      }
+    }
+  ]
+}

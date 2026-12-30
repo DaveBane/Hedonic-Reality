@@ -1,6 +1,6 @@
 {
   "id": "infome",
   "name": "Infome",
-  "definition": "The organized information content of a system.",
+  "definition": "The organized collection of infons constituting the program of a system.",
   "route": "/wiki/infome"
 }
