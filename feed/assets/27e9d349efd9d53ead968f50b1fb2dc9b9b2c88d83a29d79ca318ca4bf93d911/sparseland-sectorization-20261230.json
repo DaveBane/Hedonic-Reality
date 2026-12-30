@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-30",
+  "terms": [
+    {
+      "id": "sparseland",
+      "name": "Sparseland",
+      "route": "/wiki/sparseland",
+      "domain": "tron-theory",
+      "definition": "The region of the Tron Multiverse where Trons exist without forming a spatially unbounded connected cluster.",
+      "description": "Two Trons belong to the same cluster when a connected chain of reached territory joins them. In the finite explorer, Sparseland has at least one birth and no connected domain spanning the patch. It borders Badlands at the Empty Limit Surface and Percoland at the Tron Percolation Surface. Clusterland is the subdivision where more than half of Trons belong to clusters of two or more.\n\nThe Tron Cluster Probability Field divides Sparseland into dominance regions. Monoland is the region where Monotrons (size one) are the most probable; Diland, Triland and Tetraland have dominant cluster sizes two, three and four. Higher sizes generalize the naming rule. A mode need not be a majority, so the size-based regions and Clusterland need not be disjoint. Tied modes mark shared dominance boundaries. Count distinct Trons in a connected component, not internal Partrons within a Polytron.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "badlands",
+        "tron-cluster-probability-field",
+        "minimal-tron-boundary",
+        "clusterland",
+        "percoland",
+        "tron-multiverse-lands",
+        "monotron"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/plate-sparseland-sparseland-20261230.svg",
+        "alt": "Four disconnected-cluster examples with dominant cluster sizes one through four.",
+        "caption": "Sparseland includes isolated Trons and bounded groups; the named sublands classify dominant cluster sizes.",
+        "sha256": "4f4a23fb1072a299cdefd80088882813ea3f2c141b318489370782981d1f1aba"
+      }
+    },
+    {
+      "id": "clusterland",
+      "name": "Clusterland",
+      "route": "/wiki/clusterland",
+      "domain": "tron-theory",
+      "definition": "The part of Sparseland where strictly more than half of the Trons belong to clusters.",
+      "description": "A cluster is a connected component of reached territory containing two or more Trons. Several separate clusters can contain most of the population while leaving large gaps between them. The explorer classifies a spanning component as Percoland and complete coverage as Satureland.\n\nThe Tron Percolation Surface separates Sparseland (including Clusterland) from Percoland. The Tron Cluster Probability Field distinguishes which group sizes are most common within Clusterland.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "sparseland",
+        "tron-cluster-probability-field",
+        "tron-percolation-surface",
+        "percoland",
+        "tron-supercriticality"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/clusterland.svg",
+        "alt": "Two groups of three neighboring domains and two isolated domains.",
+        "sha256": "4d7b4e14a07075e1993a295c9f1422cab2718f08a90b7723681655e4dd299d55"
+      }
+    },
+    {
+      "id": "tron-multiverse-lands",
+      "name": "Tron Multiverse Lands",
+      "route": "/wiki/tron-multiverse-lands",
+      "domain": "tron-theory",
+      "definition": "The six principal sectors of the Tron Multiverse: Badlands, Sparseland, Percoland, Satureland, Crystaland and Maxland.",
+      "description": "The sectors distinguish conditions that prevent Tron formation, allow only bounded clusters, allow spanning clusters, achieve territorial saturation, develop crystalline Metatron organization, or attain the joint optimum of Tron density and typical affectable-universe size. Clusterland remains a subdivision of Sparseland. Monoland, Diland, Triland and Tetraland are named dominance regions within Sparseland, with the sequence generalizing to higher cluster sizes; Minimal Tron Boundary and Maxpoint remain boundary and point concepts respectively.\n\nFor a mutually exclusive sector map, assign the highest applicable sector, with Maxland taking precedence over Crystaland, and Crystaland over Satureland. Saturation alone does not prove crystalline order. The precise crystallinity criterion and whether the joint optimum coincides with it are open research questions. A finite explorer can show the formation, connectivity and coverage stages without yet modeling crystallization or proving the optimum. This is a classification, not a theorem that every region passes through all six stages.",
+      "status": "Proposed Tron Multiverse sectorization",
+      "related": [
+        "tron-multiverse",
+        "tronverse-parameter-space",
+        "badlands",
+        "sparseland",
+        "percoland",
+        "satureland",
+        "crystaland",
+        "maxland"
+      ],
+      "sources": [],
+      "inventionDate": "2026-12-30",
+      "illustration": {
+        "src": "/definition-art/plate-tron-multiverse-lands-sparseland-20261230.svg",
+        "alt": "Six panels depict absent births, bounded clusters, spanning clusters, saturation, crystalline order and a joint optimum.",
+        "caption": "The six lands classify viability, connectivity, coverage, order and optimality. The panels are conceptual, not a measured phase diagram.",
+        "sha256": "b055e41eaeed9163e3535fa9430939b6db5f8c0b33cc8747ec2abd6b4594eb54"
+      }
+    },
+    {
+      "id": "tron-multiverse",
+      "name": "Tron Multiverse",
+      "definition": "The totality of regions of spacetime across which physical parameters vary, giving rise to different conditions for the emergence, expansion, organization and hedonic potential of Trons. The highest-scale model of Tron Theory.",
+      "description": "The model describes one spacetime. Local conditions affect where Trons can arise, how far they can expand and whether their territories connect. Each region maps to a point in Tronverse Parameter Space. The Tron Cluster Probability Field ranks the cluster sizes a randomly chosen Tron is most likely to belong to under those conditions. Regions with the same dominant size form layers on the multiverse map.\n\nThe six principal Tron Multiverse Lands are Badlands, Sparseland, Percoland, Satureland, Crystaland and Maxland. Clusterland is a subdivision of Sparseland. Named dominance regions include Monoland, Diland, Triland and Tetraland. Crystaland adds crystalline Metatron organization to saturation; Maxland retains the joint-optimum criterion.",
+      "status": "Proposed cosmological model",
+      "route": "/wiki/tron-multiverse",
+      "domain": "tron-theory",
+      "sources": [],
+      "inventionDate": null,
+      "related": [
+        "tronverse-parameter-space",
+        "tron-cluster-probability-field",
+        "tron-fractal",
+        "tron-multiverse-lands",
+        "crystaland",
+        "metatron-lattice",
+        "computron-lattice",
+        "hedonian-lattice",
+        "tron-foam"
+      ],
+      "illustration": {
+        "src": "/definition-art/plate-tron-multiverse-sparseland-20261230.svg",
+        "alt": "Six panels depict absent births, bounded clusters, spanning clusters, saturation, crystalline order and a joint optimum.",
+        "caption": "The six lands classify viability, connectivity, coverage, order and optimality. The panels are conceptual, not a measured phase diagram.",
+        "sha256": "e15fbc18c61a78d01c1f45850ec42f417906acd20b3aabcbd8cbd23c176e7b98"
+      }
+    },
+    {
+      "id": "tron-cluster-probability-field",
+      "name": "Tron Cluster Probability Field",
+      "route": "/wiki/tron-cluster-probability-field",
+      "domain": "tron-theory",
+      "definition": "The field assigning a probability distribution over Tron cluster sizes to every point in Tronverse Parameter Space, with corresponding distributions across the Tron Multiverse.",
+      "description": "Choose a Tron at random at a fixed epoch and count the Trons in its connected component. An isolated Tron counts as one. The Tron Cluster Probability Ranking orders sizes by how likely the chosen Tron is to belong to each. The most probable size is the Dominant Tron Cluster Size. For example, among four isolated Trons and three pairs, six of ten Trons belong to pairs, so size two ranks first.\n\nA Tron Cluster Dominance Region is a region where the same size ranks first. Its Tron Cluster Dominance Level is that size. A Tron Cluster Dominance Surface separates neighboring regions where different sizes take the lead and their probabilities tie at the boundary. Mapping local conditions into parameter space gives the corresponding layers across the Tron Multiverse. Within Sparseland, the dominance regions for sizes one, two, three and four are named Monoland, Diland, Triland and Tetraland respectively. The same naming rule extends to higher sizes. At ties, the corresponding sublands meet; the most probable size need not account for more than half of all Trons.\n\nIncreasing Tron density may favor larger clusters. Whether the dominant size rises in sequence is an open question. Many different sizes can collectively account for most Trons even when size one ranks first.",
+      "status": "Proposed statistical description",
+      "related": [
+        "tronverse-parameter-space",
+        "tron-multiverse",
+        "tron-density",
+        "tron-spacetime-distribution",
+        "sparseland",
+        "clusterland",
+        "tron-percolation-surface"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/plate-tron-cluster-probability-field.svg",
+        "alt": "At this parameter point, six of ten Trons belong to pairs. A randomly selected Tron is more likely to be in a pair than alone.",
+        "caption": "At this parameter point, six of ten Trons belong to pairs. A randomly selected Tron is more likely to be in a pair than alone.",
+        "sha256": "7b2e1d0f3de2728ac9dad183d8dff87052ecdcf5c0eceb4c5f3bf15290af893e"
+      }
+    },
+    {
+      "id": "badlands",
+      "name": "Badlands",
+      "route": "/wiki/badlands",
+      "domain": "tron-theory",
+      "definition": "A region of physical-constant space in which no Trons can form.",
+      "description": "A homogeneous Badlands universe has no native Trons. In a landscape with varying constants, a Tron born elsewhere could reach a locally nonviable patch. Even a viable patch may have no births during a short observation.\n\nThe Empty Limit Surface separates Badlands from Sparseland in Tronverse Parameter Space. Approaching zero occupied volume fraction gives the Empty Tronverse Limit. For example, progressively rarer births and slower fronts in ever faster expanding space can drive the fraction toward zero. A vanishing fraction alone does not show that births are impossible. Badlands is the first of the six Tron Multiverse Lands; the viable nonsaturating nonpercolating sector is Sparseland.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tronverse-parameter-space",
+        "minimal-tron-boundary",
+        "sparseland",
+        "tron",
+        "minimal-tron-density",
+        "tron-multiverse-lands"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "aliases": [
+        "Badland"
+      ],
+      "illustration": {
+        "src": "/definition-art/badlands.svg",
+        "alt": "A coordinate field with many locations but no occupied sites.",
+        "sha256": "d5f8e294e6f9d956bb83a536f2bfbb3bf224965a1240c713c94c91854432749d"
+      }
+    },
+    {
+      "id": "percoland",
+      "name": "Percoland",
+      "route": "/wiki/percoland",
+      "domain": "tron-theory",
+      "definition": "The region between the Tron Percolation Surface and the Tron Saturation Surface where Tron territory percolates while some space remains unoccupied.",
+      "description": "On a finite map a connected path of reached cells links two opposite edges. The path can cross narrow connections while most of the surrounding space is still empty.\n\nIn an infinite Tronverse, a connected component extends arbitrarily far. In a Bicontinuous Tron Fractal, an unbounded path through unoccupied space also exists. Connections between territories alone do not establish cooperation between Trons. In the six-land classification Percoland follows Sparseland and precedes Satureland; crystalline order is a further condition.",
+      "status": "Proposed Tron Multiverse regime",
+      "related": [
+        "tron-percolation-surface",
+        "tron-saturation-surface",
+        "tron-fractal",
+        "clusterland",
+        "satureland",
+        "tron-supercriticality",
+        "sparseland",
+        "tron-multiverse-lands"
+      ],
+      "sources": [],
+      "inventionDate": null,
+      "illustration": {
+        "src": "/definition-art/percoland.svg",
+        "alt": "A chain of overlapping domains reaches from the left edge of the reference region to the right edge.",
+        "sha256": "842e57e0d1cd39770e9a30dead514f747782932aaefe5d71cfedb9cef625c3b8"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "monoland",
+      "title": "Monoland",
+      "text": "The region of Sparseland where Tron cluster size 1 is the most probable (Monotrons, or isolated Trons).",
+      "equations": [
+        "1\\in\\operatorname*{arg\\,max}_n P_n(\\theta)"
+      ],
+      "note": "This classification uses the probability for a randomly sampled Tron to belong to a cluster of the specified size. Other sizes may occur, and tied modes share a boundary.",
+      "route": "/wiki/sparseland#monoland",
+      "illustration": {
+        "src": "/definition-art/plate-monoland-sparseland-20261230.svg",
+        "alt": "Five disjoint clusters, each containing 1 Tron.",
+        "caption": "A pure size-1 example. In a general Monoland, cluster size 1 is the most probable under the stated sample convention; other sizes may occur.",
+        "sha256": "0727ed286f3a0995999f150e9581f2cb25212dd2cc383e1ab932bdb13e5af231"
+      }
+    },
+    {
+      "id": "diland",
+      "title": "Diland",
+      "text": "The region of Sparseland where Tron cluster size 2 is the most probable (connected groups of 2 distinct Trons).",
+      "equations": [
+        "2\\in\\operatorname*{arg\\,max}_n P_n(\\theta)"
+      ],
+      "note": "This classification uses the probability for a randomly sampled Tron to belong to a cluster of the specified size. Other sizes may occur, and tied modes share a boundary.",
+      "route": "/wiki/sparseland#diland",
+      "illustration": {
+        "src": "/definition-art/plate-diland-sparseland-20261230.svg",
+        "alt": "Five disjoint clusters, each containing 2 Trons.",
+        "caption": "A pure size-2 example. In a general Diland, cluster size 2 is the most probable under the stated sample convention; other sizes may occur.",
+        "sha256": "60e11552d2455fc67cd762b3fed4f899bd8b0e9730c3e8146dd5ab3257d09f2b"
+      }
+    },
+    {
+      "id": "triland",
+      "title": "Triland",
+      "text": "The region of Sparseland where Tron cluster size 3 is the most probable (connected groups of 3 distinct Trons).",
+      "equations": [
+        "3\\in\\operatorname*{arg\\,max}_n P_n(\\theta)"
+      ],
+      "note": "This classification uses the probability for a randomly sampled Tron to belong to a cluster of the specified size. Other sizes may occur, and tied modes share a boundary.",
+      "route": "/wiki/sparseland#triland",
+      "illustration": {
+        "src": "/definition-art/plate-triland-sparseland-20261230.svg",
+        "alt": "Five disjoint clusters, each containing 3 Trons.",
+        "caption": "A pure size-3 example. In a general Triland, cluster size 3 is the most probable under the stated sample convention; other sizes may occur.",
+        "sha256": "eb75e0860b4f4039ab38e951292b08075eb11855dd5a6656d37eaf0fae07dcb7"
+      }
+    },
+    {
+      "id": "tetraland",
+      "title": "Tetraland",
+      "text": "The region of Sparseland where Tron cluster size 4 is the most probable (connected groups of 4 distinct Trons).",
+      "equations": [
+        "4\\in\\operatorname*{arg\\,max}_n P_n(\\theta)"
+      ],
+      "note": "This classification uses the probability for a randomly sampled Tron to belong to a cluster of the specified size. Other sizes may occur, and tied modes share a boundary.",
+      "route": "/wiki/sparseland#tetraland",
+      "illustration": {
+        "src": "/definition-art/plate-tetraland-sparseland-20261230.svg",
+        "alt": "Five disjoint clusters, each containing 4 Trons.",
+        "caption": "A pure size-4 example. In a general Tetraland, cluster size 4 is the most probable under the stated sample convention; other sizes may occur.",
+        "sha256": "2c45dbb76fd434c815cf3e4602dcc21756b55d9307a4c2d6cae2cbf052dbc4f2"
+      }
+    }
+  ],
+  "redirects": {
+    "/wiki/subpercoland": "/wiki/sparseland",
+    "/wiki/monoland": "/wiki/sparseland#monoland",
+    "/wiki/sololand": "/wiki/sparseland#monoland"
+  }
+}

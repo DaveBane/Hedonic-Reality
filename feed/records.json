@@ -1,6 +1,126 @@
 [
   {
     "category": "Terms",
+    "title": "Sparseland",
+    "summary": "Sparseland is the principal nonpercolating land, absorbing Subpercoland.",
+    "route": "/wiki/sparseland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Monoland",
+    "summary": "The region of Sparseland where Tron cluster size 1 is the most probable (Monotrons, or isolated Trons).",
+    "route": "/wiki/sparseland#monoland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Diland",
+    "summary": "The region of Sparseland where Tron cluster size 2 is the most probable (connected groups of 2 distinct Trons).",
+    "route": "/wiki/sparseland#diland",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Triland",
+    "summary": "The region of Sparseland where Tron cluster size 3 is the most probable (connected groups of 3 distinct Trons).",
+    "route": "/wiki/sparseland#triland",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Tetraland",
+    "summary": "The region of Sparseland where Tron cluster size 4 is the most probable (connected groups of 4 distinct Trons).",
+    "route": "/wiki/sparseland#tetraland",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Clusterland",
+    "summary": "Clusterland is retained as a Sparseland subdivision with a majority of Trons in groups.",
+    "route": "/wiki/clusterland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Multiverse Lands",
+    "summary": "Sparseland replaces Subpercoland in the six principal lands.",
+    "route": "/wiki/tron-multiverse-lands",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Multiverse",
+    "summary": "Updated the six-land classification and dominance-region sublands.",
+    "route": "/wiki/tron-multiverse",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Tron Cluster Probability Field",
+    "summary": "Linked named sublands to the most probable cluster size.",
+    "route": "/wiki/tron-cluster-probability-field",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Badlands",
+    "summary": "Updated the neighboring sector to Sparseland.",
+    "route": "/wiki/badlands",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Percoland",
+    "summary": "Updated the neighboring sector to Sparseland.",
+    "route": "/wiki/percoland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
+    "title": "Subpercoland",
+    "summary": "Merged into Sparseland; the old URL redirects.",
+    "route": "/wiki/sparseland",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/sparseland-sectorization-20261230.json",
+    "sha256": "27e9d349efd9d53ead968f50b1fb2dc9b9b2c88d83a29d79ca318ca4bf93d911"
+  },
+  {
+    "category": "Terms",
     "title": "Tron Multiverse Lands",
     "summary": "The six principal sectors of the Tron Multiverse: Badlands, Subpercoland, Percoland, Satureland, Crystaland and Maxland.",
     "route": "/wiki/tron-multiverse-lands",
