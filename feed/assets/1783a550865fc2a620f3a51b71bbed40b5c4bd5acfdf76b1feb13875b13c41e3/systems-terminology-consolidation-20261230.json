@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-30",
+  "standaloneRemoved": [
+    "system",
+    "systems-hierarchy",
+    "quartasystem",
+    "quintasystem",
+    "sextasystem",
+    "infosphere",
+    "particlesphere",
+    "hadrosphere",
+    "atosphere",
+    "moleculosphere",
+    "biosphere",
+    "normabiosphere",
+    "technosphere",
+    "normatechnosphere",
+    "qusphere"
+  ],
+  "standaloneAdded": [],
+  "standaloneRetained": [
+    "cosmosystem",
+    "metasystem",
+    "system-theory",
+    "tronverse",
+    "tronsphere",
+    "computron-sphere",
+    "observohedron-obsergraph-duality"
+  ],
+  "aliasConsolidated": {
+    "qusphere": "/wiki/metasystem#infosphere"
+  },
+  "sections": {
+    "system-theory": [
+      {
+        "id": "system",
+        "title": "System",
+        "text": "A whole whose constituents are organized through their relations.",
+        "equations": [],
+        "note": "Systems Theory describes a system through its program and process. Its place in the Systems Hierarchy depends on which whole is under consideration.",
+        "illustration": {
+          "src": "/definition-art/systems-system.svg",
+          "alt": "Program · System · Process",
+          "caption": "A whole whose constituents are organized through their relations.",
+          "sha256": "3aa5b4fdd75c7473acc535eacdea58a78d44ce95309f18cdec1880a7ca0bcec5"
+        }
+      },
+      {
+        "id": "systems-hierarchy",
+        "title": "Systems Hierarchy",
+        "text": "A classification of systems by their position within an observerse and their role in an integrated whole.",
+        "equations": [],
+        "note": "Choose an epoch and locate its metasystem. A person belongs to a workgroup within a technosphere. The planet that hosts that technosphere occupies an external level. Hosting alone does not establish coordination.",
+        "illustration": {
+          "src": "/definition-art/systems-systems-hierarchy.svg",
+          "alt": "Cosmosystem · Metasystem · Primasystem",
+          "caption": "A classification of systems by their position within an observerse and their role in an integrated whole.",
+          "sha256": "a40261251b2a949fddb39801a0e7c48e5d7349bca3658ee483561e7c88cb42e9"
+        }
+      },
+      {
+        "id": "quartasystem",
+        "title": "Quartasystem",
+        "text": "The level 4 steps below a metasystem in the Systems Hierarchy.",
+        "equations": [],
+        "note": "The Tron example places a computron at this level.",
+        "illustration": {
+          "src": "/definition-art/systems-quartasystem.svg",
+          "alt": "Local computron lattice · Computron · Computing module",
+          "caption": "The level 4 steps below a metasystem in the Systems Hierarchy.",
+          "sha256": "22451af4b5d7d08b68a30d92d70d19ca88a9a393d9241e0d4853eccd16f20d0a"
+        }
+      },
+      {
+        "id": "quintasystem",
+        "title": "Quintasystem",
+        "text": "The level 5 steps below a metasystem in the Systems Hierarchy.",
+        "equations": [],
+        "note": "The Tron example places a computing module at this level.",
+        "illustration": {
+          "src": "/definition-art/systems-quintasystem.svg",
+          "alt": "Computron · Computing module · Computing device",
+          "caption": "The level 5 steps below a metasystem in the Systems Hierarchy.",
+          "sha256": "177fbcd1ee012933e95c4a9b8ab4998ce0b39d9a86afa0bbee96b2f61dc4be81"
+        }
+      },
+      {
+        "id": "sextasystem",
+        "title": "Sextasystem",
+        "text": "The level 6 steps below a metasystem in the Systems Hierarchy.",
+        "equations": [],
+        "note": "The Tron example places a computing device at this level.",
+        "illustration": {
+          "src": "/definition-art/systems-sextasystem.svg",
+          "alt": "Computing module · Computing device · Control record",
+          "caption": "The level 6 steps below a metasystem in the Systems Hierarchy.",
+          "sha256": "e53e43527161c0731aaa9506fdb00b51a3362b3e4a59ac024f6387c16e66e8bc"
+        }
+      }
+    ],
+    "metasystem": [
+      {
+        "id": "infosphere",
+        "title": "Infosphere",
+        "text": "The metasystem of the Information epoch.",
+        "equations": [],
+        "note": "Its corresponding cosmosystem is the Infoverse. Qusphere was the earlier name for the quantum-system level of organization. It is retained as an alternative name rather than a standalone entry.",
+        "illustration": {
+          "src": "/definition-art/systems-infosphere.svg",
+          "alt": "Infoverse · Infosphere · Bit",
+          "caption": "The metasystem of the Information epoch.",
+          "sha256": "915ca25da5fcee1666db18ea43c6401c8af35b7a727cb597b9dd442f7350cda0"
+        }
+      },
+      {
+        "id": "particlesphere",
+        "title": "Particlesphere",
+        "text": "The particle-level system or layer in the proposed Systems Hierarchy.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-particlesphere.svg",
+          "alt": "Particlesphere — Particles linked with Particle level.",
+          "sha256": "9ced140bc52eb35009d3349f08fa3e440fb0edd7c45171fc10dd4f16c03be8de"
+        }
+      },
+      {
+        "id": "hadrosphere",
+        "title": "Hadrosphere",
+        "text": "The metasystem of the Composite particles epoch.",
+        "equations": [],
+        "note": "Its corresponding cosmosystem is the Hadroverse.",
+        "illustration": {
+          "src": "/definition-art/systems-hadrosphere.svg",
+          "alt": "Hadroverse · Hadrosphere · Composite particle",
+          "caption": "The metasystem of the Composite particles epoch.",
+          "sha256": "b3a229e947c660415228db85b812e8d9fe42dbe61fc812b7b27fabc7f674ad7e"
+        }
+      },
+      {
+        "id": "atosphere",
+        "title": "Atosphere",
+        "text": "The atomic layer of organization in the proposed Systems Hierarchy.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-atosphere.svg",
+          "alt": "Atosphere — Atoms linked with Atomic level.",
+          "sha256": "12045baba87fef3f0c8238da5f97e2870082af55c8d8ee38520f781ef84be89a"
+        }
+      },
+      {
+        "id": "moleculosphere",
+        "title": "Moleculosphere",
+        "text": "The molecular layer of organization in the proposed Systems Hierarchy.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-moleculosphere.svg",
+          "alt": "Moleculosphere — Molecules linked with Molecular level.",
+          "sha256": "e3fca56c9c98c4fd63c22b7358a7f6f1082895167d6b4d5aeddc6de4f3e05ece"
+        }
+      },
+      {
+        "id": "biosphere",
+        "title": "Biosphere",
+        "text": "The living systems of a world considered together with the environments they inhabit and influence.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-biosphere.svg",
+          "alt": "Biosphere — Living systems corresponds to Environment.",
+          "sha256": "cac4b27fc1b08b1ac4c75ae37042816c53e5272f8f21550bce97ff4d61e89fb1"
+        }
+      },
+      {
+        "id": "normabiosphere",
+        "title": "Normabiosphere",
+        "text": "A representative average biosphere under a specified measure.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-normabiosphere.svg",
+          "alt": "Normabiosphere — Biospheres leads to Average biosphere.",
+          "sha256": "e5900a23e5957571f7299dc68cd36b1604d99fb0cb5e186b2a0788660113087b"
+        }
+      },
+      {
+        "id": "technosphere",
+        "title": "Technosphere",
+        "text": "The technological systems of a world considered together as an organized layer.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-technosphere.svg",
+          "alt": "Technosphere — Technologies leads to Organized layer.",
+          "sha256": "08e47a586382080bda725728c79b523bc9c671008885e798968253051e90b164"
+        }
+      },
+      {
+        "id": "normatechnosphere",
+        "title": "Normatechnosphere",
+        "text": "A representative average technosphere under a specified measure.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-normatechnosphere.svg",
+          "alt": "Normatechnosphere — Technospheres leads to Average system.",
+          "sha256": "89587444453ce27ea8c7eaaf5b54d3c82ca9f5204f4a3c9c1a253c26419c14ca"
+        }
+      }
+    ],
+    "cosmosystem": [
+      {
+        "id": "infoverse",
+        "title": "Infoverse",
+        "text": "A cosmosystem whose highest attained epoch of universal evolution is Information.",
+        "equations": [],
+        "note": "The corresponding metasystem is the Infosphere.",
+        "illustration": {
+          "src": "/definition-art/verse-infoverse-20261230.svg",
+          "alt": "Infoverse is the cosmosystem class for the Information epoch; its corresponding metasystem is Infosphere.",
+          "sha256": "a5d01d8b7f14fa9dd9ff5eef93870d8c04dc9c20ab1ccfc435996ba6ae861f70"
+        }
+      },
+      {
+        "id": "particleverse",
+        "title": "Particleverse",
+        "text": "A cosmosystem whose highest attained epoch of universal evolution is Elementary particles.",
+        "equations": [],
+        "note": "The corresponding metasystem is the Particlesphere.",
+        "illustration": {
+          "src": "/definition-art/verse-particleverse-20261230.svg",
+          "alt": "Particleverse is the cosmosystem class for the Elementary particles epoch; its corresponding metasystem is Particlesphere.",
+          "sha256": "a706995c10153d0d9d308c9bf65f91aff20f0572bf92d8dc9e8ab0827e6d939a"
+        }
+      },
+      {
+        "id": "hadroverse",
+        "title": "Hadroverse",
+        "text": "A cosmosystem whose highest attained epoch of universal evolution is Composite particles.",
+        "equations": [],
+        "note": "The corresponding metasystem is the Hadrosphere.",
+        "illustration": {
+          "src": "/definition-art/verse-hadroverse-20261230.svg",
+          "alt": "Hadroverse is the cosmosystem class for the Composite particles epoch; its corresponding metasystem is Hadrosphere.",
+          "sha256": "bde28bba41eabc63c287162b303b6683d7d8a336d5173b041f0c6658df1d0343"
+        }
+      },
+      {
+        "id": "atoverse",
+        "title": "Atoverse",
+        "text": "A cosmosystem whose highest attained epoch of universal evolution is Atoms.",
+        "equations": [],
+        "note": "The corresponding metasystem is the Atosphere.",
+        "illustration": {
+          "src": "/definition-art/verse-atoverse-20261230.svg",
+          "alt": "Atoverse is the cosmosystem class for the Atoms epoch; its corresponding metasystem is Atosphere.",
+          "sha256": "82bf58b286996356de6cf43daea9c18c1657cf997ae1951096f20df77cfb8a3a"
+        }
+      },
+      {
+        "id": "moleculoverse",
+        "title": "Moleculoverse",
+        "text": "A cosmosystem whose highest attained epoch of universal evolution is Chemistry.",
+        "equations": [],
+        "note": "The corresponding metasystem is the Moleculosphere.",
+        "illustration": {
+          "src": "/definition-art/verse-moleculoverse-20261230.svg",
+          "alt": "Moleculoverse is the cosmosystem class for the Chemistry epoch; its corresponding metasystem is Moleculosphere.",
+          "sha256": "f2967696d848bbe0395065f4bb24e327d7c90b05237959c695cf409cef5796f1"
+        }
+      },
+      {
+        "id": "bioverse",
+        "title": "Bioverse",
+        "text": "A cosmosystem whose highest attained epoch of universal evolution is Life.",
+        "equations": [],
+        "note": "The corresponding metasystem is the Biosphere.",
+        "illustration": {
+          "src": "/definition-art/verse-bioverse-20261230.svg",
+          "alt": "Bioverse is the cosmosystem class for the Life epoch; its corresponding metasystem is Biosphere.",
+          "sha256": "651ecc0fbd4ad101019343205862c3de87c278af755db3e4175c032ce11b17ab"
+        }
+      },
+      {
+        "id": "technoverse",
+        "title": "Technoverse",
+        "text": "A cosmosystem whose highest attained epoch of universal evolution is Civilization.",
+        "equations": [],
+        "note": "The corresponding metasystem is the Technosphere.",
+        "illustration": {
+          "src": "/definition-art/verse-technoverse-20261230.svg",
+          "alt": "Technoverse is the cosmosystem class for the Civilization epoch; its corresponding metasystem is Technosphere.",
+          "sha256": "972177dff3c87b70c46818dd5ec8c461f099021343e3842c94dc3d05a5c70d75"
+        }
+      }
+    ]
+  },
+  "table": [
+    [
+      "Epoch",
+      "Information",
+      "Elementary particles",
+      "Composite particles",
+      "Atoms",
+      "Chemistry",
+      "Life",
+      "Civilization",
+      "Tron"
+    ],
+    [
+      "Cosmosystem",
+      "Infoverse",
+      "Particleverse",
+      "Hadroverse",
+      "Atoverse",
+      "Moleculoverse",
+      "Bioverse",
+      "Technoverse",
+      "Tronverse"
+    ],
+    [
+      "+6",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Cosmic web",
+      "Cosmic web",
+      ""
+    ],
+    [
+      "+5",
+      "",
+      "",
+      "",
+      "",
+      "Cosmic web",
+      "Supercluster",
+      "Supercluster",
+      ""
+    ],
+    [
+      "+4",
+      "",
+      "",
+      "",
+      "Cosmic web",
+      "Supercluster",
+      "Galaxy cluster",
+      "Galaxy cluster",
+      "Cosmic web"
+    ],
+    [
+      "+3",
+      "",
+      "",
+      "",
+      "Supercluster",
+      "Galaxy",
+      "Galaxy",
+      "Galaxy",
+      "Supercluster"
+    ],
+    [
+      "+2",
+      "",
+      "",
+      "",
+      "Galaxy",
+      "Stellar system",
+      "Stellar system",
+      "Stellar system",
+      "Galaxy cluster"
+    ],
+    [
+      "+1",
+      "",
+      "",
+      "",
+      "Star or atomic cloud",
+      "Planet",
+      "Planet",
+      "Planet",
+      "Galaxy"
+    ],
+    [
+      "Metasystem",
+      "Infosphere",
+      "Particlesphere",
+      "Hadrosphere",
+      "Atosphere",
+      "Moleculosphere",
+      "Biosphere",
+      "Technosphere",
+      "Tronsphere"
+    ],
+    [
+      "−1 Primasystem",
+      "",
+      "",
+      "Composite particle",
+      "Atomic population",
+      "Chemical reservoir",
+      "Biome",
+      "Technological sector",
+      "Primary computron network"
+    ],
+    [
+      "−2 Secusystem",
+      "",
+      "",
+      "",
+      "Atom or ion",
+      "Reaction network",
+      "Species population",
+      "Regional infrastructure",
+      "Regional computron network"
+    ],
+    [
+      "−3 Tertiasystem",
+      "",
+      "",
+      "",
+      "",
+      "Molecule",
+      "Organism",
+      "Institution",
+      "Local computron lattice"
+    ],
+    [
+      "−4 Quartasystem",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Cell",
+      "Workgroup",
+      "Computron"
+    ],
+    [
+      "−5 Quintasystem",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Person",
+      "Computing module"
+    ],
+    [
+      "−6 Sextasystem",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Computing device"
+    ],
+    [
+      "Infon",
+      "Bit",
+      "Particle-state unit",
+      "Composite-state unit",
+      "Atomic-state unit",
+      "Molecular-state unit",
+      "Gene",
+      "Meme",
+      "Control record"
+    ],
+    [
+      "Infome",
+      "Information structure",
+      "Particle-state profile",
+      "Composite-state profile",
+      "Atomic-state profile",
+      "Molecular-state profile",
+      "Genome",
+      "Memome",
+      "Control model"
+    ],
+    [
+      "Physical continuation",
+      "Obserbit",
+      "Elementary particle",
+      "Elementary particle",
+      "Nucleus → nucleon → elementary particle",
+      "Atom → nucleus → nucleon → elementary particle",
+      "Biomolecule → atom → nucleus → nucleon → elementary particle",
+      "Cell → biomolecule → atom → nucleus → nucleon → elementary particle",
+      "Material component → atom → nucleus → nucleon → elementary particle"
+    ]
+  ]
+}

@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Systems terminology consolidation",
+    "summary": "Organized sphere names under Metasystem, verse names under Cosmosystem, and System and rank labels under Systems Theory. Retained independent Tronverse, Tronsphere and Computron Sphere entries and preserved the full table.",
+    "route": "/wiki/system-theory",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/systems-terminology-consolidation-20261230.json",
+    "sha256": "1783a550865fc2a620f3a51b71bbed40b5c4bd5acfdf76b1feb13875b13c41e3"
+  },
+  {
+    "category": "Terms",
     "title": "Observohedron–Obsergraph Duality",
     "summary": "The conjectured canonical correspondence between an observerse’s boundary polytope and its conscious bulk graph.",
     "route": "/wiki/observohedron-obsergraph-duality",
