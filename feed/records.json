@@ -1,6 +1,26 @@
 [
   {
     "category": "Terms",
+    "title": "Infon terminology consolidation",
+    "summary": "Grouped Pere, Tome, Mole, Gene, Meme and Hede under Infon, preserving their existing definitions and illustrations.",
+    "route": "/wiki/infon",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/metaspace-infon-consolidation-20261230.json",
+    "sha256": "d05af1d1bce44bbf182d6c704aea629884fa6b1541b9904904b9c09135ebf023"
+  },
+  {
+    "category": "Terms",
+    "title": "Metaspace terminology consolidation",
+    "summary": "Grouped Quspace, Atospace, Moleculospace, Biospace, Technospace and Evospace under Metaspace; retained Tronspace as a separate entry.",
+    "route": "/wiki/metaspace",
+    "action": "Updated",
+    "date": "2026-12-30",
+    "asset": "/metaspace-infon-consolidation-20261230.json",
+    "sha256": "d05af1d1bce44bbf182d6c704aea629884fa6b1541b9904904b9c09135ebf023"
+  },
+  {
+    "category": "Terms",
     "title": "Systems terminology consolidation",
     "summary": "Organized sphere names under Metasystem, verse names under Cosmosystem, and System and rank labels under Systems Theory. Retained independent Tronverse, Tronsphere and Computron Sphere entries and preserved the full table.",
     "route": "/wiki/system-theory",

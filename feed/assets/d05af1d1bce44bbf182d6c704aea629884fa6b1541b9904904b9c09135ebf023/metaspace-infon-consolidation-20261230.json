@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-30",
+  "standaloneRemoved": [
+    "quspace",
+    "atospace",
+    "moleculospace",
+    "biospace",
+    "technospace",
+    "evospace",
+    "pere",
+    "tome",
+    "mole",
+    "gene",
+    "meme",
+    "hede"
+  ],
+  "standaloneAdded": [],
+  "standaloneRetained": [
+    "metaspace",
+    "infon",
+    "tronspace",
+    "qubit",
+    "genetic-space",
+    "memespace",
+    "cosmosystem",
+    "metasystem",
+    "system-theory",
+    "tronverse",
+    "tronsphere",
+    "computron-sphere",
+    "observohedron-obsergraph-duality"
+  ],
+  "sections": {
+    "metaspace": [
+      {
+        "id": "quspace",
+        "title": "Quspace",
+        "text": "The space of all quantum systems in the proposed Systems Hierarchy.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-quspace.svg",
+          "alt": "Quspace — Quantum system within All quantum systems.",
+          "sha256": "e83bad22ad4a2e4b2071f5e35cb029b6e3e72ca42bf0cae4e3440d0f582a236c"
+        }
+      },
+      {
+        "id": "atospace",
+        "title": "Atospace",
+        "text": "The space of all atoms or composite particles in the proposed hierarchy.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-atospace.svg",
+          "alt": "Atospace — An atom within Possible systems.",
+          "sha256": "a84e165f50859c7bd1839a472f67c1df62f6be2924eddb1b73543fd895013781"
+        }
+      },
+      {
+        "id": "moleculospace",
+        "title": "Moleculospace",
+        "text": "The space of all molecular systems in the proposed Systems Hierarchy.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-moleculospace.svg",
+          "alt": "Moleculospace — One molecule within Molecular systems.",
+          "sha256": "494c11ca577845d8c39eb7790975372d3a324e558ac44bfbb53afa65eb6272ef"
+        }
+      },
+      {
+        "id": "biospace",
+        "title": "Biospace",
+        "text": "The space of all biospheres.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-biospace.svg",
+          "alt": "Biospace — One biosphere within All biospheres.",
+          "sha256": "0bde8c607123e87fe6125e95eafc3a2e5b069b6de69b0412d5448eb196e48264"
+        }
+      },
+      {
+        "id": "technospace",
+        "title": "Technospace",
+        "text": "The space of all technospheres.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-technospace.svg",
+          "alt": "Technospace — One technosphere within All technospheres.",
+          "sha256": "407d3fc22799e91e3dbe3980b8d83a186cc652a700fefdbae9f2c2045b24729f"
+        }
+      },
+      {
+        "id": "evospace",
+        "title": "Evospace",
+        "text": "The space of all metasystems that are not Trons.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-evospace.svg",
+          "alt": "Evospace — Non-Tron systems linked with Possible variations.",
+          "sha256": "02c12b2179643f49a0aa5b4b14e2a354a7d866d79cd429b09562f11dd559013a"
+        }
+      }
+    ],
+    "infon": [
+      {
+        "id": "pere",
+        "title": "Pere",
+        "text": "A proposed element of a Particlesphere.",
+        "equations": [],
+        "note": "The draft does not specify whether this is a particle, a relation, or a different unit.",
+        "illustration": {
+          "src": "/definition-art/diagram-pere.svg",
+          "alt": "Pere — One pere within Particlesphere.",
+          "sha256": "6d6e997cad7be547c48d46fc3addafd67a12a721493e27cb1bb36e8add027c33"
+        }
+      },
+      {
+        "id": "tome",
+        "title": "Tome",
+        "text": "A proposed element of an Atosphere.",
+        "equations": [],
+        "note": "Whether the term includes all composite particles or only atoms is open.",
+        "illustration": {
+          "src": "/definition-art/diagram-tome.svg",
+          "alt": "Tome — One tome within Atosphere.",
+          "sha256": "d50da7536114f576a2124f3661128d57ddbba2ba283dd37b81a5093107bc01f1"
+        }
+      },
+      {
+        "id": "mole",
+        "title": "Mole",
+        "text": "A proposed element of a Moleculosphere.",
+        "equations": [],
+        "note": "This is distinct from the standard unit for amount of substance.",
+        "illustration": {
+          "src": "/definition-art/diagram-mole.svg",
+          "alt": "Mole — One mole within Moleculosphere.",
+          "sha256": "3cdf6958b846350b769cf4e9aca814ea48027d551918f36fde02f3cf750fb625"
+        }
+      },
+      {
+        "id": "gene",
+        "title": "Gene",
+        "text": "A heritable unit of genetic information.",
+        "equations": [],
+        "note": "In the Systems Hierarchy, genes are the biological counterpart to memes at the technological or cultural level.",
+        "illustration": {
+          "src": "/definition-art/diagram-gene.svg",
+          "alt": "Gene — Genetic information leads to Inheritance.",
+          "sha256": "5d41024f11d3006b608febd9c70c2184084491f8c3f4c2b5649dbfef4b2936d1"
+        }
+      },
+      {
+        "id": "meme",
+        "title": "Meme",
+        "text": "An item of cultural information transmitted or reproduced among people or other cultural agents.",
+        "equations": [],
+        "note": "",
+        "illustration": {
+          "src": "/definition-art/diagram-meme.svg",
+          "alt": "Meme — Cultural source leads to New hosts.",
+          "sha256": "0b07e1c258134936ac00750973a63b790056f945f2c96e74dd82b3c0e4dc1ebb"
+        }
+      },
+      {
+        "id": "hede",
+        "title": "Hede",
+        "text": "A proposed element of a Tronsphere.",
+        "equations": [],
+        "note": "Its granularity and relationship to an individual Hedonian experience have not been specified.",
+        "illustration": {
+          "src": "/definition-art/systems-diagram-hede.svg",
+          "alt": "Hede — One hede within Tronsphere.",
+          "sha256": "9c54a91efcf42474ab75c15331253c0e19dc76ad8c1e350b5aeffd88bdc7808b"
+        }
+      }
+    ]
+  }
+}
