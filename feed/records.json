@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Rochetron",
+    "summary": "Consolidates Rocheon and Lagrangeon as illustrated components of Rochetron; Rocheon’s existing definition is preserved.",
+    "route": "/wiki/rochetron",
+    "action": "Updated",
+    "date": "2026-12-31",
+    "asset": "/rochetron-components-20261231.json",
+    "sha256": "5063c89f18abe2dccc72e323d742b047ea70a779cd4e0ce95d4caa1648eebbba"
+  },
+  {
+    "category": "Terms",
     "title": "Jettron",
     "summary": "Introduces the speculative black-hole-jet Transportron with bipolar and asymmetric concept illustrations.",
     "route": "/wiki/jettron",

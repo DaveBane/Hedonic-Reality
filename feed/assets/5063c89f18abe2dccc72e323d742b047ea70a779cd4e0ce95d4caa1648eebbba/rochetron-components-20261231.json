@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "standaloneRemoved": [
+    "rocheon"
+  ],
+  "standaloneAdded": [],
+  "standaloneRetained": [
+    "rochetron",
+    "roche-mining",
+    "jettron"
+  ],
+  "sections": {
+    "rochetron": [
+      {
+        "id": "rocheon",
+        "title": "Rocheon",
+        "text": "A massive object whose tidal field is used for Roche mining.",
+        "equations": [],
+        "note": "A black hole is a candidate for an optimal compact Rocheon because it supplies a strong gravitational field without a material surface. Its preferred mass depends on the donor’s density, orbital configuration, and whether the objective is to recover matter rather than accrete it. Increasing the mass indefinitely is not necessarily beneficial: the tidal-disruption radius grows much more slowly than the horizon radius, and sufficiently massive black holes can swallow a star before disrupting it externally (the Hills mass). A merged Rocheon and a collection of separate Rocheons are therefore alternative architectures rather than one universal optimum.",
+        "illustration": {
+          "src": "/definition-art/plate-rocheon.svg",
+          "alt": "A small body experiences a larger inward pull on the side nearer the massive green Rocheon.",
+          "caption": "The difference in gravitational acceleration across the smaller body produces tidal stress.",
+          "sha256": "0a584be4fa1044724ae910362a7d92a5dfab2e8401a3de877de1c6a14ef78b4b"
+        }
+      },
+      {
+        "id": "lagrangeon",
+        "title": "Lagrangeon",
+        "text": "A proposed plasma-harvesting component of a Rochetron that collects the donor’s mass-transfer stream at the inner Lagrange point (L1).",
+        "equations": [],
+        "note": "The collector disk in the point-collection Rochetron illustration represents the Lagrangeon.",
+        "illustration": {
+          "src": "/definition-art/rochetron-black-hole-20261231.jpg",
+          "alt": "The collector disk at L1 between the donor star and the black-hole Rocheon represents the Lagrangeon.",
+          "caption": "The Lagrangeon is the proposed plasma collector at the inner Lagrange point in this Rochetron concept.",
+          "sha256": "3894769c1f9ab35089a00ebde9c9de1d58c7b10fba7f5facc3d55a98d5861c0d"
+        }
+      }
+    ]
+  },
+  "parentDefinition": "A proposed machine optimized for Roche mining."
+}
