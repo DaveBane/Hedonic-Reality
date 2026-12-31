@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Tronsphere",
+    "summary": "The complete spacetime domain of a Tron, encompassing its integrated constituents and everything it can observe or affect.",
+    "route": "/wiki/tronsphere",
+    "action": "Updated",
+    "date": "2026-12-31",
+    "asset": "/tronsphere-20261231.json",
+    "sha256": "1f272c87ba774ea2cadec14cd59dfcc76e49ba100ffecf262fdf6c4aa62fdde0"
+  },
+  {
+    "category": "Terms",
     "title": "Tron Transportation Field Theory",
     "summary": "Adds the illustrated Tron Radiation Recapture Efficiency (TRRE) parameter and the original model’s total-efficiency relation.",
     "route": "/wiki/tron-transportation-field-theory",
