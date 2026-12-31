@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "standaloneAdded": [],
+  "standaloneRemoved": [],
+  "parent": {
+    "id": "tron-transportation-field-theory",
+    "name": "Tron Transportation Field Theory",
+    "definition": "A proposed theory of how matter flows through a Tron as Transportrons collect, merge, and deliver it to Computrons to maximize total future hedonic value.",
+    "description": "The theory describes flow across the whole Tron. The Computron Cell Transportron Function describes these routing and merger decisions within a single cell.",
+    "status": "Tron Theory research concept",
+    "route": "/wiki/tron-transportation-field-theory"
+  },
+  "embeddedSections": [
+    {
+      "id": "tron-radiation-recapture-efficiency",
+      "title": "Tron Radiation Recapture Efficiency (TRRE)",
+      "text": "The fraction of emitted radiation energy that a Tron recaptures.",
+      "equations": [
+        "\\eta_{\\mathrm{TRRE}}=\\frac{E_{\\mathrm{recaptured}}}{E_{\\mathrm{emitted}}},\\quad 0\\le\\eta_{\\mathrm{TRRE}}\\le1",
+        "\\mathcal E_{\\mathrm{total}}=(1-\\alpha)+\\alpha\\eta_{\\mathrm{TRRE}}"
+      ],
+      "note": "In David Banik’s Tron Transportation Field Theory (January 23, 2026, §6.1, equation 9), α is the radiation mass fraction in the simplified transport model, with recaptured radiation counted in the total retained fraction. Compare emitted and recaptured energy using the same accounting convention, over a specified region and time interval with nonzero emitted energy. TRRE = 0 means no recapture; TRRE = 1 means full recapture. This is a model parameter, not a demonstrated efficiency.",
+      "illustration": {
+        "src": "/definition-art/diagram-trre-20261231.svg",
+        "alt": "An emitted radiation stream splits into recaptured radiation and escaped radiation. The recaptured fraction defines TRRE.",
+        "caption": "TRRE compares the energy recaptured by a Tron with the total emitted radiation energy, using the same accounting interval and convention.",
+        "sha256": "61503254da3ccaddb05f493630239ce9d9155cf76fbe94a3a90c67339df8d3ec"
+      }
+    }
+  ],
+  "source": {
+    "title": "Tron Transportation Field Theory",
+    "date": "2026-01-23",
+    "section": "6.1, equation 9"
+  }
+}

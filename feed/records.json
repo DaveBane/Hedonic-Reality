@@ -1,6 +1,16 @@
 [
   {
     "category": "Terms",
+    "title": "Tron Transportation Field Theory",
+    "summary": "Adds the illustrated Tron Radiation Recapture Efficiency (TRRE) parameter and the original model’s total-efficiency relation.",
+    "route": "/wiki/tron-transportation-field-theory",
+    "action": "Updated",
+    "date": "2026-12-31",
+    "asset": "/trre-20261231.json",
+    "sha256": "7280a92b388a11befcbead135c82d11481fff409c799198bd09f358f2045ac9d"
+  },
+  {
+    "category": "Terms",
     "title": "Hedonic Axiarchism",
     "summary": "Hedonic Axiarchism: reality exists because its total hedonic value is positive; classical Axiarchism is preserved as an embedded concept.",
     "route": "/wiki/hedonic-axiarchism",
