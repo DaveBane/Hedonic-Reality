@@ -1,6 +1,36 @@
 [
   {
     "category": "Terms",
+    "title": "Hedonic Axiarchism",
+    "summary": "Hedonic Axiarchism: reality exists because its total hedonic value is positive; classical Axiarchism is preserved as an embedded concept.",
+    "route": "/wiki/hedonic-axiarchism",
+    "action": "Added",
+    "date": "2026-12-31",
+    "asset": "/hedonic-axiarchism-tst-20261231.json",
+    "sha256": "05ea789aa319a780b883653aa8395536cfcf304a068a2ac3f5bbe0061a378b57"
+  },
+  {
+    "category": "Terms",
+    "title": "Axiom of Reality",
+    "summary": "Makes Hedonic Axiarchism explicit as a subaxiom; preserves the structural and metaphysical formulations.",
+    "route": "/wiki/axiom-of-reality",
+    "action": "Updated",
+    "date": "2026-12-31",
+    "asset": "/hedonic-axiarchism-tst-20261231.json",
+    "sha256": "05ea789aa319a780b883653aa8395536cfcf304a068a2ac3f5bbe0061a378b57"
+  },
+  {
+    "category": "Terms",
+    "title": "Tronverse Saturation",
+    "summary": "Adds Tronverse Saturation Time (TST), distinct from possible saturation times, as an illustrated subterm.",
+    "route": "/wiki/tronverse-saturation",
+    "action": "Updated",
+    "date": "2026-12-31",
+    "asset": "/hedonic-axiarchism-tst-20261231.json",
+    "sha256": "05ea789aa319a780b883653aa8395536cfcf304a068a2ac3f5bbe0061a378b57"
+  },
+  {
+    "category": "Terms",
     "title": "Rochetron",
     "summary": "Consolidates Rocheon and Lagrangeon as illustrated components of Rochetron; Rocheon’s existing definition is preserved.",
     "route": "/wiki/rochetron",

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-31",
+  "standaloneAdded": [
+    "hedonic-axiarchism"
+  ],
+  "standaloneRemoved": [
+    "axiarchism"
+  ],
+  "terms": [
+    {
+      "id": "hedonic-axiarchism",
+      "name": "Hedonic Axiarchism",
+      "domain": "hedonic-reality",
+      "definition": "Reality exists because its total hedonic value is positive.",
+      "description": "A subaxiom of the Axiom of Hedonic Reality (AHR): reality is good in the hedonic sense that its total positive valence exceeds its total negative valence. Hedonic Axiarchism specializes classical axiarchism by identifying intrinsic goodness with positive conscious experience and intrinsic badness with negative conscious experience. It is an explicit foundational commitment, not a theorem derived from hedonic weighting alone.\n\nAxiom of Goodness — Valence determines hedonic amplitude.\n\nHedonic Reality gives axiarchism a specific interpretation. An observation’s intrinsic goodness or badness determines its amplitude. The proposed geometric realization is the Valence–Amplitude Correspondence. A quantitative law connecting valence to amplitude remains open.\n\nThe local valence–amplitude correspondence and positive total hedonic value are distinct claims. The former concerns the weighting of observations; the latter concerns the net value of reality as a whole.",
+      "status": "Foundational principle of Hedonic Reality",
+      "related": [
+        "axiom-of-reality",
+        "idealism",
+        "mathematical-universalism",
+        "valence",
+        "hedonic-amplitudes",
+        "hedonic-idealism",
+        "hedohedron"
+      ],
+      "route": "/wiki/hedonic-axiarchism",
+      "equation": null,
+      "sources": [],
+      "inventionDate": "2026-12-31",
+      "image": null,
+      "illustration": {
+        "src": "/definition-art/plate-hedonic-axiarchism.svg",
+        "alt": "A conceptual comparison shows total pleasure exceeding total pain, with net positive value proposed as the ground of reality.",
+        "caption": "Hedonic Axiarchism asserts positive total hedonic value; the bars illustrate the claim, not measured cosmic quantities.",
+        "sha256": "509f035e7d2c7ec87b9ab872519eef0246d2e70b6ff5e4ac0e2f885a8a5a15ae"
+      }
+    },
+    {
+      "id": "axiom-of-reality",
+      "name": "Axiom of Reality",
+      "domain": "hedonic-reality",
+      "definition": "Reality is the structure of hedonically weighted observable bounded discernible dependence.",
+      "description": "Metaphysical formulation — Reality is a hedonically weighted conscious mathematical universe.\n\nThe structural formulation above and the metaphysical formulation express one proposed axiom. Its six principles are Dependencism, Discernism, Boundism, Idealism, Hedonic Axiarchism, and Mathematical Universalism. The three named axioms within Mathematical Universalism, Idealism and Hedonic Axiarchism express aspects of that single commitment.\n\nEstablishing formal equivalence between the formulations and deriving physical consequences from them remain research objectives.\n\nHedonic Axiarchism — Reality exists because its total hedonic value is positive. In particular, its positive valence exceeds its negative valence overall. This is an explicit subaxiom alongside the Axiom of Mathematical Existence and the Axiom of Observability; positive total hedonic value is not implied merely by assigning hedonic weights.",
+      "status": "Proposed foundational axiom",
+      "related": [
+        "dependencism",
+        "discernism",
+        "boundism",
+        "idealism",
+        "hedonic-axiarchism",
+        "mathematical-universalism",
+        "hedonic-reality",
+        "axiomatic-monism",
+        "observerse",
+        "obserspace"
+      ],
+      "route": "/wiki/axiom-of-reality",
+      "equation": null,
+      "sources": [],
+      "inventionDate": null,
+      "image": null,
+      "illustration": {
+        "src": "/definition-art/plate-axiom-of-reality-20261231.svg",
+        "alt": "Six labeled symbols pair the foundational principles with relations, distinctions, limits, consciousness, goodness and structure.",
+        "caption": "The six principles describe distinct aspects of one proposed reality, including Hedonic Axiarchism.",
+        "sha256": "9ab68bd85d60e6f93700452cd1f90355a879f0e5faa3828590b316e55943ba17"
+      }
+    },
+    {
+      "id": "tronverse-saturation",
+      "name": "Tronverse Saturation",
+      "definition": "The universe becomes entirely filled by Trons, with no gaps.",
+      "description": "If any region remains unfilled, the universe has not reached Tronverse Saturation. If new births stop being possible because Trons fill all the available space, the cutoff is due to saturation, not Tronverse Senescence.",
+      "illustration": {
+        "src": "/definition-art/tronverse-saturation.svg",
+        "alt": "Adjacent colored Tron domains fill a disk without gaps.",
+        "sha256": "52dbf7773b8d287f92549aad570b3b509c6d143dc5c59f0379e99398e6c18a90"
+      }
+    }
+  ],
+  "sections": {
+    "hedonic-axiarchism": [
+      {
+        "id": "axiarchism",
+        "title": "Axiarchism",
+        "text": "The philosophical position that goodness explains the existence or structure of reality.",
+        "equations": [],
+        "note": "Classical axiarchism is a philosophical position associated with John Leslie and does not require a specifically hedonic theory of goodness. Hedonic Axiarchism is the specialization adopted in Hedonic Reality. It is a proposed metaphysical account, not an established physical result.",
+        "illustration": {
+          "src": "/definition-art/plate-axiarchism.svg",
+          "alt": "An arrow labeled “explains” leads from goodness to reality.",
+          "caption": "Axiarchism proposes that goodness explains why reality exists or why it has its particular structure.",
+          "sha256": "7fea0f2385e3b16b5cc83863098ab1c44e75f0ceb1b758fa112b4295079a6d77"
+        }
+      }
+    ],
+    "tronverse-saturation": [
+      {
+        "id": "tronverse-saturation-time",
+        "title": "Tronverse Saturation Time (TST)",
+        "text": "The cosmic time at which a Tronverse first reaches complete Tron coverage, with no gaps.",
+        "equations": [
+          "t_{\\mathrm{TST}}=\\min\\{t:f_{\\mathrm{Tron}}(t)=1\\}"
+        ],
+        "note": "Here f_Tron(t) is the fraction of the reference universe covered by Trons at cosmic time t. TST is the actual saturation time, not the earliest or latest possible saturation time. A Tronverse that never reaches full coverage has no finite TST.",
+        "illustration": {
+          "src": "/definition-art/diagram-tronverse-saturation-time.svg",
+          "alt": "Three schematic universe cross sections show gaps, first full coverage at TST, and later full coverage.",
+          "caption": "TST marks the actual first instant of complete Tron coverage.",
+          "sha256": "bd2dcb9b26b840670e8ba670f03550282883658f498f57a7f987727ec710413a"
+        }
+      }
+    ]
+  },
+  "unchangedStructuralFormulation": "Reality is the structure of hedonically weighted observable bounded discernible dependence."
+}
