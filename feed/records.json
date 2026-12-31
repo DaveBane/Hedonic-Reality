@@ -1,5 +1,25 @@
 [
   {
+    "category": "Terms",
+    "title": "Qubitope",
+    "summary": "A convex polytope whose vertices are qubits and whose faces encode the quantum relations among their constituent qubits.",
+    "route": "/wiki/qubitope",
+    "action": "Added",
+    "date": "2026-12-31",
+    "asset": "/qubitope-assembly-space-20261231.json",
+    "sha256": "8ecfd24adb321daeed29c8fd82c5559cbc2ef587ef37b72cf8cdb161a68798d6"
+  },
+  {
+    "category": "Terms",
+    "title": "Polytope Assembly Space",
+    "summary": "The space of admissible ways a polytope can be assembled from its constituent faces.",
+    "route": "/wiki/polytope-assembly-space",
+    "action": "Added",
+    "date": "2026-12-31",
+    "asset": "/qubitope-assembly-space-20261231.json",
+    "sha256": "8ecfd24adb321daeed29c8fd82c5559cbc2ef587ef37b72cf8cdb161a68798d6"
+  },
+  {
     "category": "Models",
     "title": "Tron Theory Zoom",
     "summary": "Explore sparse Trons or the Metatron Lattice, zoom into a computron and a Hedonian Cell, then see Hedonia through a Hedonian’s eyes.",

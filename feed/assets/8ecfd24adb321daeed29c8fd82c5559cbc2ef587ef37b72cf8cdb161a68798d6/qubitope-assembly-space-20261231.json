@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-31",
+  "terms": [
+    {
+      "id": "qubitope",
+      "name": "Qubitope",
+      "domain": "hedohedral-geometry",
+      "definition": "A convex polytope whose vertices are qubits and whose faces encode the quantum relations among their constituent qubits.",
+      "description": "A Qubitope (qubit polytope) can have nonsimplicial faces; the simplicial case is a subclass. Its face lattice records the qubit subsystems and their inclusions, with singleton qubits as vertices, higher-dimensional faces as composite subsystems, and the whole polytope as the integrated system. For an N-qubit simplex, every subset occurs as a face and the lattice has 2^N elements, including the empty face. An edge can encode a pair relation in the context of the whole; it need not imply that the isolated two-qubit reduced state is entangled. The four-qubit W state provides an explicit tetrahedral example in which all six pairs and all four triples are entangled.\n\nThe bare face lattice is not a complete quantum state: GHZ and linear cluster states have different integer Schmidt ranks despite sharing binary genuine-entanglement patterns. A discrete enrichment labels subsystems with their logarithmic Schmidt ranks, or more fully with signed compatible binary correlation relations. The latter determines stabilizer states exactly, without spatial axes. In ordinary quantum mechanics, the full abstract operator-expectation data indexed by all qubit subsets reconstructs an arbitrary state, but those values are generally real rather than ternary. The hypothesis that physically admissible correlations are discrete, and the exact structures allowed, remain open.\n\nQubitopal Reality Conjecture (within the Polytopal Reality Conjecture): Reality is a Qubitope whose face lattice constitutes the structure of all observations and whose discrete quantum relations determine all physical phenomena. In this candidate, the Realityhedron is the universal Qubitope and the bulk obsergraph is conjecturally its assembly/integration dual. The existing polytope isms also describe candidate local and global Qubitope families: Simplicialism (simplicial Qubitopes), Permutohedronism (permutohedral and generalized-permutohedral candidates), and Associahedronism (associahedral candidates). They are alternative or overlapping restrictions, not established physical equivalences; a general Qubitope need not be simplicial, and an associahedron of dimension at least three is not simplicial. Whether the universal and individual observerse Qubitopes must lie in one polytope family remains open. Deriving spacetime, physical dynamics and the canonical bulk from the Qubitope is the research target.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "qubit",
+        "quantum-dependence-structure",
+        "entanglement-dependence",
+        "face-lattice",
+        "polytope-assembly-space",
+        "realityhedron",
+        "polytopal-reality-conjecture",
+        "simplicialism",
+        "permutohedronism",
+        "associahedronism",
+        "observohedron-obsergraph-duality",
+        "entropohedron"
+      ],
+      "status": "Definition",
+      "inventionDate": "2026-12-31",
+      "route": "/wiki/qubitope",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "aliases": [
+        "Qubit Polytope"
+      ],
+      "formulation": {
+        "label": "Face lattice and discrete correlation data",
+        "equations": [
+          "V(Q)=\\{q_1,\\ldots,q_N\\},\\quad |\\mathcal F(\\Delta^{N-1})|=2^N",
+          "r(A)=\\log_2\\operatorname{SchmidtRank}(A\\mid A^c)",
+          "\\rho=2^{-N}\\sum_{g\\in G}g,\\quad |G|=2^N\\ \\text{for a pure stabilizer state}"
+        ],
+        "note": "The first equality describes the simplex case only. The rank profile is integer-valued for graph states. For stabilizer states the complete signed stabilizer group G determines the state exactly; the bare face lattice or ranks alone need not determine general states. The operators have an abstract algebraic meaning independent of spacetime axes.",
+        "references": [
+          {
+            "title": "Multipartite entanglement in graph states",
+            "href": "https://arxiv.org/abs/quant-ph/0307130"
+          },
+          {
+            "title": "Probing multipartite entanglement through persistent homology",
+            "href": "https://arxiv.org/abs/2307.07492"
+          },
+          {
+            "title": "Interpreting Multipartite Entanglement through Topological Summaries",
+            "href": "https://arxiv.org/abs/2505.00642"
+          },
+          {
+            "title": "Local Equivalences of Graph States",
+            "href": "https://arxiv.org/abs/2511.22271"
+          }
+        ]
+      },
+      "illustration": {
+        "src": "/definition-art/qubitope-w4-20261231.png",
+        "alt": "Four qubits arranged as a tetrahedron with the complete 16-element face lattice labeled by qubit subsets. All six pairs and four triples of the W state are entangled.",
+        "caption": "Four-qubit W-state example. The tetrahedral geometry displays genuine correlation relations, not a unique physical embedding.",
+        "sha256": "5855db90719ba2a53d278b38194db36fc24c4eabf968e5748d8b77739d487860"
+      }
+    },
+    {
+      "id": "polytope-assembly-space",
+      "name": "Polytope Assembly Space",
+      "domain": "hedohedral-geometry",
+      "definition": "The space of admissible ways a polytope can be assembled from its constituent faces.",
+      "description": "The face lattice records distinct faces and inclusion relations, whereas the assembly space records their assembly histories. For the face-inclusion construction, each maximal flag is one complete nested history. Unfolding the face lattice from its top element gives an occurrence graph: a shared face may appear separately in every parent chain through which it is reached. Reversing the paths gives disassembly. The order complex of the face lattice records all chains; the illustrated unfolding retains occurrences. A tetrahedron has 24 maximal flags: four choices of facet, three choices of edge in it, and two endpoints. Its unfolding has 41 nonempty face occurrences, while its face lattice has 16 elements including the empty face and 32 cover relations.\n\nIn Observerse Theory, the assembly/integration dual of a boundary Qubitope is conjectured to be its bulk obsergraph. Identifying repeated occurrences by a valid criterion of indiscernibility can recover the face lattice in a Leibnizian Quotient. The bare symmetric unfolding does not itself establish a valid physical bulk: forgetting face labels can collapse symmetry-related branches, and additional intrinsic quantum dependence data are needed. A verified mixed-arity MERA-like combinatorial tetrahedron realization uses 84 boundary qubits, 12 paired disentanglers and 125 coarse-site occurrences, with an exact 16-element, 32-cover quotient by rooted-dependence isomorphism. This is an existence construction, not a unique canonical physical reconstruction.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "face-lattice",
+        "polytope-stratification",
+        "qubitope",
+        "observerse-assembly",
+        "observerse-disassembly",
+        "assembly-obserposet",
+        "observohedron-obsergraph-duality",
+        "leibniz-transformation",
+        "leibnizian-quotient",
+        "cosmic-mera"
+      ],
+      "status": "Definition",
+      "inventionDate": "2026-12-31",
+      "route": "/wiki/polytope-assembly-space",
+      "image": null,
+      "imageHint": "Geometric diagram",
+      "formulation": {
+        "label": "Complete nested assembly histories",
+        "equations": [
+          "\\mathcal A(P)=\\{(F_0,\\ldots,F_d):F_0\\prec\\cdots\\prec F_d=P,\\ \\dim F_i=i\\}",
+          "|\\mathcal A(\\Delta^3)|=4\\cdot3\\cdot2=24",
+          "\\mathsf L(G_{\\mathcal O})\\cong\\mathcal F(P_{\\mathcal O})"
+        ],
+        "note": "The first formula is the maximal-flag model of assembly histories (nonempty faces). The last expression is the existing OOD compatibility condition, not a proof that the unadorned flag unfolding is its canonical physical inverse."
+      },
+      "illustration": {
+        "src": "/definition-art/polytope-assembly-space-20261231.png",
+        "alt": "A tetrahedron face lattice unfolds into four facet branches, twelve edge occurrences and twenty-four vertex occurrences.",
+        "caption": "The 24 maximal flags of the tetrahedron form a recursive disassembly unfolding. Read upward for nested assembly histories.",
+        "sha256": "be51c77ab18b2a2d4f1c6b16c9fbb2fafb8a6a123ea72743f98420d62bf41a0d"
+      }
+    }
+  ],
+  "embeddedSections": [
+    {
+      "id": "entanglement-complex",
+      "title": "Entanglement Complex",
+      "text": "An established simplicial representation of correlations in a multipartite quantum state, with qubits as vertices and subsets as simplices. In the total-correlation filtration, the nonnegative total correlation C(A) determines when a subset A enters the complex. Monotonicity under restriction guarantees downward closure. A simplicial Qubitope may correspond to a polytopal boundary realization of such a complex, while general Qubitopes need not be simplicial. This is distinct from an entanglement polytope of local spectra.",
+      "equations": [
+        "C(A)=\\sum_{i\\in A}S(\\rho_i)-S(\\rho_A)",
+        "K_\\varepsilon=\\{A:C(A)\\leq\\varepsilon\\}"
+      ],
+      "note": "See Hamilton and Leditzky, Probing multipartite entanglement through persistent homology (2023), and Banka, Hagan and Wiebe, Interpreting Multipartite Entanglement through Topological Summaries (2025). The filtration is a mathematical data representation, not a claim that each simplex is a genuinely entangled reduced state.",
+      "parent": "qubitope",
+      "illustration": {
+        "src": "/definition-art/entanglement-complex-20261231.svg",
+        "alt": "Three-qubit GHZ correlation filtration: three vertices enter at zero, all three edges at one bit, and the triangular face at three bits.",
+        "caption": "GHZ total-correlation filtration. Simplicial faces encode the chosen correlation threshold, not isolated pairwise entanglement.",
+        "sha256": "8c2cb229ae82cec9d6b1d32565f960f9e13515fc433c17149e3359a22a364d98"
+      }
+    }
+  ],
+  "examples": {
+    "tetrahedralFaceLattice": {
+      "rankCounts": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "covers": 32,
+      "maximalFlags": 24,
+      "nonemptyUnfoldedOccurrences": 41
+    },
+    "verifiedBulk": {
+      "boundaryQubits": 84,
+      "coarseSiteWidths": [
+        84,
+        24,
+        12,
+        4,
+        1
+      ],
+      "pairedDisentanglers": 12,
+      "quotientRanks": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ]
+    }
+  }
+}

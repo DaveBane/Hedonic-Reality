@@ -1,0 +1,6 @@
+{
+  "id": "qubitope",
+  "name": "Qubitope",
+  "definition": "A convex polytope whose vertices are qubits and whose faces encode the quantum relations among their constituent qubits.",
+  "route": "/wiki/qubitope"
+}

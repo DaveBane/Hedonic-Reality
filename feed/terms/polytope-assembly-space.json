@@ -1,0 +1,6 @@
+{
+  "id": "polytope-assembly-space",
+  "name": "Polytope Assembly Space",
+  "definition": "The space of admissible ways a polytope can be assembled from its constituent faces.",
+  "route": "/wiki/polytope-assembly-space"
+}
