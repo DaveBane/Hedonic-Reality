@@ -1,5 +1,15 @@
 [
   {
+    "category": "Models",
+    "title": "Tron Theory Zoom",
+    "summary": "Explore sparse Trons or the Metatron Lattice, zoom into a computron and a Hedonian Cell, then see Hedonia through a Hedonian’s eyes.",
+    "route": "/tron-theory-zoom",
+    "action": "Added",
+    "date": "2026-12-30",
+    "asset": "/tron-zoom-20261230.zip",
+    "sha256": "8f97475d05da0d366ac7f4f784f430aa2d9627dd68b3187e6eb7807fb5433428"
+  },
+  {
     "category": "Terms",
     "title": "Infon terminology consolidation",
     "summary": "Grouped Pere, Tome, Mole, Gene, Meme and Hede under Infon, preserving their existing definitions and illustrations.",
