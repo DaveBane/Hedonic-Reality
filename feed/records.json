@@ -1,6 +1,36 @@
 [
   {
     "category": "Terms",
+    "title": "Jettron",
+    "summary": "Introduces the speculative black-hole-jet Transportron with bipolar and asymmetric concept illustrations.",
+    "route": "/wiki/jettron",
+    "action": "Added",
+    "date": "2026-12-31",
+    "asset": "/jettron-rochetron-20261231.json",
+    "sha256": "6171af62dee7039a85349a002fc7ba8944dffb7d4713dff752c7f7ee62f109b9"
+  },
+  {
+    "category": "Terms",
+    "title": "Rocheon",
+    "summary": "Black hole as a candidate compact Rocheon; discusses the tidal-disruption limit.",
+    "route": "/wiki/rocheon",
+    "action": "Updated",
+    "date": "2026-12-31",
+    "asset": "/jettron-rochetron-20261231.json",
+    "sha256": "6171af62dee7039a85349a002fc7ba8944dffb7d4713dff752c7f7ee62f109b9"
+  },
+  {
+    "category": "Terms",
+    "title": "Rochetron",
+    "summary": "Black-hole point collection and one-to-one, one-to-many and many-to-one mining regimes.",
+    "route": "/wiki/rochetron",
+    "action": "Updated",
+    "date": "2026-12-31",
+    "asset": "/jettron-rochetron-20261231.json",
+    "sha256": "6171af62dee7039a85349a002fc7ba8944dffb7d4713dff752c7f7ee62f109b9"
+  },
+  {
+    "category": "Terms",
     "title": "Qubitope",
     "summary": "A convex polytope whose vertices are qubits and whose faces encode the quantum relations among their constituent qubits.",
     "route": "/wiki/qubitope",

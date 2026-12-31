@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-31",
+  "terms": [
+    {
+      "id": "jettron",
+      "name": "Jettron",
+      "domain": "tron-theory",
+      "definition": "A Transportron propelled by black hole jets.",
+      "description": "A Jettron is a proposed transportation Xtron that uses relativistic jets associated with a rotating black hole for propulsion. David Banik described the earlier black hole jet engine concept in Theoretical Literature III (2023), pp. 26–28. The later Jettron concept includes both bipolar and asymmetric architectures. In the bipolar concept, one jet is intercepted by the craft while the other escapes. An asymmetric Jettron would instead use an intrinsically unequal or ideally one-sided jet, with light or particle inflow proposed as a feeding mechanism.\n\nThe jet originates in the surrounding plasma and electromagnetic fields rather than inside the event horizon. Strong outflow asymmetries have been found in relativistic accretion simulations, but stable, controllable unipolar emission has not been demonstrated. Neither propulsion architecture is a validated or optimized spacecraft design. Sustained feeding, thermal management, and keeping the black hole and cargo moving together remain open physical questions.",
+      "equation": null,
+      "sources": [],
+      "related": [
+        "transportron",
+        "xtron",
+        "tron",
+        "black-hole",
+        "rochetron",
+        "rocheon"
+      ],
+      "status": "Speculative concept",
+      "inventionDate": "2026-12-30",
+      "route": "/wiki/jettron",
+      "image": null,
+      "imageHint": "Concept illustration",
+      "illustration": {
+        "src": "/definition-art/jettron-20261231.png",
+        "alt": "Concept illustration of a cosmic cargo spacecraft with an exposed black hole and a luminous jet.",
+        "caption": "Jettron, a speculative black-hole-jet-powered Transportron.",
+        "sha256": "fe62097352d427910dddafbae0d74f40c3d71d933f718c0dbb70651aeddac71c"
+      }
+    },
+    {
+      "id": "rocheon",
+      "name": "Rocheon",
+      "definition": "A massive object whose tidal field is used for Roche mining.",
+      "description": "A black hole is a candidate for an optimal compact Rocheon because it supplies a strong gravitational field without a material surface. Its preferred mass depends on the donor’s density, orbital configuration, and whether the objective is to recover matter rather than accrete it. Increasing the mass indefinitely is not necessarily beneficial: the tidal-disruption radius grows much more slowly than the horizon radius, and sufficiently massive black holes can swallow a star before disrupting it externally (the Hills mass). A merged Rocheon and a collection of separate Rocheons are therefore alternative architectures rather than one universal optimum.",
+      "domain": "tron-theory",
+      "route": "/wiki/rocheon",
+      "illustration": {
+        "src": "/definition-art/plate-rocheon.svg",
+        "alt": "A small body experiences a larger inward pull on the side nearer the massive green Rocheon.",
+        "caption": "The difference in gravitational acceleration across the smaller body produces tidal stress.",
+        "sha256": "0a584be4fa1044724ae910362a7d92a5dfab2e8401a3de877de1c6a14ef78b4b"
+      }
+    },
+    {
+      "id": "rochetron",
+      "name": "Rochetron",
+      "definition": "A proposed machine optimized for Roche mining.",
+      "description": "A Rochetron uses a Rocheon’s tidal field to extract or disrupt material. The black-hole Rocheon concept illustrates a donor star undergoing Roche-lobe overflow, with a proposed collection region near the inner Lagrange point. Planetary and other objects are also candidates; solid fragmentation, fluid overflow, and tidal disruption are physically different processes, and harvesting the escaping matter rather than losing it into the black hole is a separate engineering challenge.\n\nThe Rochetron can be considered in three architecture regimes, written Rocheons : donors. One-to-one (1:1) pairs a Rocheon with one donor and offers the simplest binary geometry. One-to-many (1:N) uses a shared Rocheon in a multi-donor mining arrangement, potentially sharing infrastructure. Many-to-one (N:1) uses multiple Rocheons around one donor, a speculative way to create multiple extraction channels but with more complicated gravitational and material-flow dynamics. Independent one-to-one stations can also operate in parallel. Which regime is most efficient is a proposed architecture phase-diagram problem depending on mass ratios, donor density, orbital stability, material recovery, and infrastructure costs. No global optimum, controllable multibody configuration, or complete collection efficiency is established.",
+      "domain": "tron-theory",
+      "route": "/wiki/rochetron",
+      "illustration": {
+        "src": "/definition-art/rochetron-black-hole-20261231.jpg",
+        "alt": "A main-sequence star and a black-hole Rocheon with proposed collection at the inner Lagrange point.",
+        "caption": "Black-hole Rochetron point-collection concept. Complete collection of donor material is an idealized design objective, not an established efficiency.",
+        "sha256": "3894769c1f9ab35089a00ebde9c9de1d58c7b10fba7f5facc3d55a98d5861c0d"
+      }
+    }
+  ],
+  "embeddedSections": [
+    {
+      "id": "bipolar-jettron",
+      "title": "Bipolar Jettron",
+      "text": "The earlier black hole jet engine uses opposing jets, with one jet intercepted or redirected by a craft while the other escapes. The proposed illustrations distinguish the jet source, cargo ship and collection region. The full co-accelerating system and its stability remain conjectural.",
+      "equations": [],
+      "note": "Concept only; no demonstrated propulsion design.",
+      "parent": "jettron",
+      "illustration": {
+        "src": "/definition-art/bipolar-jettron-20261231.png",
+        "alt": "Concept illustration of a cargo spacecraft and an external black hole with two opposite jets.",
+        "caption": "Bipolar Jettron concept. Not a validated engineering design.",
+        "sha256": "6a9839f88f0bd572730a3faa383a4b09687827ecf42158d2f02444bb0b9ba1f1"
+      }
+    },
+    {
+      "id": "asymmetric-jettron",
+      "title": "Asymmetric Jettron",
+      "text": "A proposed Jettron with intrinsically unequal opposing outflows, ideally a single dominant exhaust jet. Optical or particle feeding of the black hole is illustrated as a conceptual input, not a proven way to produce asymmetric emission.",
+      "equations": [],
+      "note": "Strong persistent asymmetry in accretion outflows has been simulated; sustained controllable one-sided propulsion is unestablished. See Palit et al., Equatorially Asymmetric Magnetic Fields and Their Impact on Black Hole Accretion Dynamics (2026).",
+      "parent": "jettron",
+      "illustration": {
+        "src": "/definition-art/asymmetric-jettron-20261231.png",
+        "alt": "A speculative cargo spacecraft with a single dominant blue-black-hole jet and gold optical or particle feeding streams.",
+        "caption": "Asymmetric Jettron concept. The artwork depicts intended one-sided outflow, not demonstrated physics.",
+        "sha256": "d6c14b38118d144024b7e401821749032943ce5e551c950b55e65be586358cc9"
+      }
+    }
+  ],
+  "rochetronRegimes": {
+    "orientation": "Rocheons : donors",
+    "cases": [
+      "1:1",
+      "1:N",
+      "N:1"
+    ],
+    "status": "Proposed alternative architectures; optimum not established"
+  },
+  "references": [
+    {
+      "title": "Equatorially Asymmetric Magnetic Fields and Their Impact on Black Hole Accretion Dynamics",
+      "href": "https://arxiv.org/abs/2601.22894"
+    },
+    {
+      "title": "The maximum mass of a black hole which can tidally disrupt a star",
+      "href": "https://arxiv.org/abs/2312.00557"
+    },
+    {
+      "title": "Quantifying Roche Lobe Overflow in the Formation of Merging Black Hole Binaries",
+      "href": "https://arxiv.org/abs/2412.09172"
+    }
+  ]
+}
